@@ -1,0 +1,264 @@
+{
+  "headline": "DIYORBEK TV",
+  "background": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1920&q=80",
+  "menu": [
+    {
+      "label": "Барча Каналлар (46)",
+      "data": {
+        "type": "pages",
+        "pages": [
+          {
+            "headline": "DIYORBEK TV — Саҳифа 1",
+            "items": [
+              {
+                "title": "1. Синема RU (TAS-IX)",
+                "layout": "0,0,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "2. BIZ TV (TAS-IX)",
+                "layout": "6,0,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "3. BIZ Cinema HD",
+                "layout": "0,1,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8"
+              },
+              {
+                "title": "4. BIZ Music (TAS-IX)",
+                "layout": "6,1,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "5. Нурафшон ТВ (TAS-IX)",
+                "layout": "0,2,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1215/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "6. Kinoteatr UZ (TAS-IX)",
+                "layout": "6,2,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1008/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "7. Navo TV (Концерт)",
+                "layout": "0,3,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1011/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "8. MUZ TV UZ (Концерт)",
+                "layout": "6,3,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "9. Макка ТВ (24/7 Прямой эфир)",
+                "layout": "0,4,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://win.holol.com/live/quran/playlist.m3u8"
+              },
+              {
+                "title": "10. Мадина ТВ (24/7 Прямой эфир)",
+                "layout": "6,4,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://win.holol.com/live/sunnah/playlist.m3u8"
+              },
+              {
+                "title": "11. Кинохит (TAS-IX)",
+                "layout": "0,5,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1221/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "12. Кинопремьера (TAS-IX)",
+                "layout": "6,5,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1222/tracks-v1a1/mono.m3u8"
+              }
+            ]
+          },
+          {
+            "headline": "DIYORBEK TV — Саҳифа 2",
+            "items": [
+              {
+                "title": "13. Кинокомедия (TAS-IX)",
+                "layout": "0,0,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1223/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "14. Наше новое кино (TAS-IX)",
+                "layout": "6,0,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1224/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "15. Русский бестселлер (TAS-IX)",
+                "layout": "0,1,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "16. Дом Кино (TAS-IX)",
+                "layout": "6,1,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "17. Россия 24 (Новости)",
+                "layout": "0,2,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/index.m3u8"
+              },
+              {
+                "title": "18. РБК ТВ (Новости)",
+                "layout": "6,2,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://online-video.rbc.ru/spb/rbctv_spb/index.m3u8"
+              },
+              {
+                "title": "19. Euronews Русский",
+                "layout": "0,3,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://euronews-euronews-rus-1-ru.plex.wurl.tv/playlist.m3u8"
+              },
+              {
+                "title": "20. Al Jazeera English",
+                "layout": "6,3,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://live-hls-web-aje.getaj.net/AJE/index.m3u8"
+              },
+              {
+                "title": "21. DW English (Новости)",
+                "layout": "0,4,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+              },
+              {
+                "title": "22. BBC News",
+                "layout": "6,4,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://d2vnbkvjbims7j.cloudfront.net/containerA/LTN/playlist.m3u8"
+              },
+              {
+                "title": "23. France 24 English",
+                "layout": "0,5,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master.m3u8"
+              },
+              {
+                "title": "24. ABC News Live (США)",
+                "layout": "6,5,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://content.uplynk.com/channel/3324f2467c414329b3b0cc5cd987b6be.m3u8"
+              }
+            ]
+          },
+          {
+            "headline": "DIYORBEK TV — Саҳифа 3",
+            "items": [
+              {
+                "title": "25. Наука 2.0 (TAS-IX)",
+                "layout": "0,0,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "26. Discovery Channel (TAS-IX)",
+                "layout": "6,0,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1232/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "27. National Geographic (TAS-IX)",
+                "layout": "0,1,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1233/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "28. NASA TV (Космос)",
+                "layout": "6,1,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8"
+              },
+              {
+                "title": "29. Моя Планета (Путешествия)",
+                "layout": "0,2,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1234/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "30. Travel+Adventure",
+                "layout": "6,2,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "31. WildEarth (Сафари 24/7)",
+                "layout": "0,3,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://wildearth-plex.amagi.tv/playlist.m3u8"
+              },
+              {
+                "title": "32. Кухня ТВ (Кулинария)",
+                "layout": "6,3,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "33. Еда HD (Кулинария)",
+                "layout": "0,4,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1237/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "34. Tastemade (Еда и Путешествия)",
+                "layout": "6,4,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://tastemade-int16-rakuten.amagi.tv/playlist.m3u8"
+              },
+              {
+                "title": "35. Bon Appétit (Кулинария)",
+                "layout": "0,5,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://bonappetit-samsung.amagi.tv/playlist.m3u8"
+              },
+              {
+                "title": "36. Sport UZ (TAS-IX)",
+                "layout": "6,5,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1007/tracks-v1a1/mono.m3u8"
+              }
+            ]
+          },
+          {
+            "headline": "DIYORBEK TV — Саҳифа 4",
+            "items": [
+              {
+                "title": "37. Futbol TV (TAS-IX)",
+                "layout": "0,0,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1018/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "38. Eurosport 1 (TAS-IX)",
+                "layout": "6,0,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1241/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "39. Eurosport 2 (TAS-IX)",
+                "layout": "0,1,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "40. Setanta Sports 1 (TAS-IX)",
+                "layout": "6,1,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://stream8.cinerama.uz/1243/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "title": "41. B4U Movies (Индия)",
+                "layout": "0,2,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://cdnb4u.wiseplayout.com/B4U_Movies/master.m3u8"
+              },
+              {
+                "title": "42. B4U Music (Индия)",
+                "layout": "6,2,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://cdnb4u.wiseplayout.com/B4U_Music/master.m3u8"
+              },
+              {
+                "title": "43. CGTN Русский (Китай)",
+                "layout": "0,3,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://live.cgtn.com/1000r/prog_index.m3u8"
+              },
+              {
+                "title": "44. CCTV-4 (Китай)",
+                "layout": "6,3,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://livedoc.cgtn.com/500d/prog_index.m3u8"
+              },
+              {
+                "title": "45. ARTE Europe",
+                "layout": "0,4,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://artesimulcast.akamaized.net/hls/live/2031003/artelive_de/index.m3u8"
+              },
+              {
+                "title": "46. Bloomberg TV (США)",
+                "layout": "6,4,6,1",
+                "action": "video:plugin:http://msx.benzac.de/interaction/html5x.html?url=https://bloomberg.com/media-manifest/streams/us.m3u8"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
