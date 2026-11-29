@@ -31,7 +31,8 @@ async function ol(nomi, lat, lon) {
   document.getElementById('harorat').innerText = 'Юкланмоқда...';
   document.getElementById('shamol').innerText = '';
   try {
-    let r = await fetch(`https://open-meteo.com{lat}&longitude=${lon}&current_weather=true`);
+    let manzil = 'https://open-meteo.com' + lat + '&longitude=' + lon + '&current_weather=true';
+    let r = await fetch(manzil);
     let d = await r.json();
     document.getElementById('shahar').innerText = nomi + ' (Ҳозирги ҳолат)';
     document.getElementById('harorat').innerText = d.current_weather.temperature + ' °C';
