@@ -2,292 +2,1845 @@
   "headline": "DIYORBEK TV",
   "menu": [
     {
-      "label": "Sahifa 1",
-      "data": "https://diyorbektv.github.io/msx/page_1.json"
-    },
-    {
-      "label": "Sahifa 2",
-      "data": "https://diyorbektv.github.io/msx/page_2.json"
-    },
-    {
-      "label": "Sahifa 3",
-      "data": "https://diyorbektv.github.io/msx/page_3.json"
-    },
-    {
-      "label": "Sahifa 4",
-      "data": "https://diyorbektv.github.io/msx/page_4.json"
-    },
-    {
-      "label": "Sahifa 5",
-      "data": "https://diyorbektv.github.io/msx/page_5.json"
-    },
-    {
-      "label": "Sahifa 6",
-      "data": "https://diyorbektv.github.io/msx/page_6.json"
-    },
-    {
-      "label": "Sahifa 7",
-      "data": "https://diyorbektv.github.io/msx/page_7.json"
-    },
-    {
-      "label": "Sahifa 8",
-      "data": "https://diyorbektv.github.io/msx/page_8.json"
-    },
-    {
-      "label": "Sahifa 9",
-      "data": "https://diyorbektv.github.io/msx/page_9.json"
-    },
-    {
-      "label": "Sahifa 10",
-      "data": "https://diyorbektv.github.io/msx/page_10.json"
-    },
-    {
-      "label": "Sahifa 11",
-      "data": "https://diyorbektv.github.io/msx/page_11.json"
-    },
-    {
-      "label": "Sahifa 12",
-      "data": "https://diyorbektv.github.io/msx/page_12.json"
-    },
-    {
-      "label": "Sahifa 13",
-      "data": "https://diyorbektv.github.io/msx/page_13.json"
-    },
-    {
-      "label": "Sahifa 14",
-      "data": "https://diyorbektv.github.io/msx/page_14.json"
-    },
-    {
-      "label": "Sahifa 15",
-      "data": "https://diyorbektv.github.io/msx/page_15.json"
-    },
-    {
-      "label": "Sahifa 16",
-      "data": "https://diyorbektv.github.io/msx/page_16.json"
-    },
-    {
-      "label": "Sahifa 17",
-      "data": "https://diyorbektv.github.io/msx/page_17.json"
-    },
-    {
-      "label": "Sahifa 18",
-      "data": "https://diyorbektv.github.io/msx/page_18.json"
-    },
-    {
-      "label": "Sahifa 19",
-      "data": "https://diyorbektv.github.io/msx/page_19.json"
-    },
-    {
-      "label": "Sahifa 20",
-      "data": "https://diyorbektv.github.io/msx/page_20.json"
-    },
-    {
-      "label": "Sahifa 21",
-      "data": "https://diyorbektv.github.io/msx/page_21.json"
-    },
-    {
-      "label": "Sahifa 22",
-      "data": "https://diyorbektv.github.io/msx/page_22.json"
-    },
-    {
-      "label": "Sahifa 23",
-      "data": "https://diyorbektv.github.io/msx/page_23.json"
-    },
-    {
-      "label": "Sahifa 24",
-      "data": "https://diyorbektv.github.io/msx/page_24.json"
-    },
-    {
-      "label": "Sahifa 25",
-      "data": "https://diyorbektv.github.io/msx/page_25.json"
-    },
-    {
-      "label": "Sahifa 26",
-      "data": "https://diyorbektv.github.io/msx/page_26.json"
-    },
-    {
-      "label": "Sahifa 27",
-      "data": "https://diyorbektv.github.io/msx/page_27.json"
-    },
-    {
-      "label": "Sahifa 28",
-      "data": "https://diyorbektv.github.io/msx/page_28.json"
-    },
-    {
-      "label": "Sahifa 29",
-      "data": "https://diyorbektv.github.io/msx/page_29.json"
-    },
-    {
-      "label": "Sahifa 30",
-      "data": "https://diyorbektv.github.io/msx/page_30.json"
-    },
-    {
-      "label": "Sahifa 31",
-      "data": "https://diyorbektv.github.io/msx/page_31.json"
-    },
-    {
-      "label": "Sahifa 32",
-      "data": "https://diyorbektv.github.io/msx/page_32.json"
-    },
-    {
-      "label": "Sahifa 33",
-      "data": "https://diyorbektv.github.io/msx/page_33.json"
-    },
-    {
-      "label": "Sahifa 34",
-      "data": "https://diyorbektv.github.io/msx/page_34.json"
-    },
-    {
-      "label": "Sahifa 35",
-      "data": "https://diyorbektv.github.io/msx/page_35.json"
-    },
-    {
-      "label": "Sahifa 36",
-      "data": "https://diyorbektv.github.io/msx/page_36.json"
-    },
-    {
-      "label": "Sahifa 37",
-      "data": "https://diyorbektv.github.io/msx/page_37.json"
-    },
-    {
-      "label": "Sahifa 38",
-      "data": "https://diyorbektv.github.io/msx/page_38.json"
-    },
-    {
-      "label": "Sahifa 39",
-      "data": "https://diyorbektv.github.io/msx/page_39.json"
-    },
-    {
-      "label": "Sahifa 40",
-      "data": "https://diyorbektv.github.io/msx/page_40.json"
-    },
-    {
-      "label": "Sahifa 41",
-      "data": "https://diyorbektv.github.io/msx/page_41.json"
-    },
-    {
-      "label": "Sahifa 42",
-      "data": "https://diyorbektv.github.io/msx/page_42.json"
-    },
-    {
-      "label": "Sahifa 43",
-      "data": "https://diyorbektv.github.io/msx/page_43.json"
-    },
-    {
-      "label": "Sahifa 44",
-      "data": "https://diyorbektv.github.io/msx/page_44.json"
-    },
-    {
-      "label": "Sahifa 45",
-      "data": "https://diyorbektv.github.io/msx/page_45.json"
-    },
-    {
-      "label": "Sahifa 46",
-      "data": "https://diyorbektv.github.io/msx/page_46.json"
-    },
-    {
-      "label": "Sahifa 47",
-      "data": "https://diyorbektv.github.io/msx/page_47.json"
-    },
-    {
-      "label": "Sahifa 48",
-      "data": "https://diyorbektv.github.io/msx/page_48.json"
-    },
-    {
-      "label": "Sahifa 49",
-      "data": "https://diyorbektv.github.io/msx/page_49.json"
-    },
-    {
-      "label": "Sahifa 50",
-      "data": "https://diyorbektv.github.io/msx/page_50.json"
-    },
-    {
-      "label": "Sahifa 51",
-      "data": "https://diyorbektv.github.io/msx/page_51.json"
-    },
-    {
-      "label": "Sahifa 52",
-      "data": "https://diyorbektv.github.io/msx/page_52.json"
-    },
-    {
-      "label": "Sahifa 53",
-      "data": "https://diyorbektv.github.io/msx/page_53.json"
-    },
-    {
-      "label": "Sahifa 54",
-      "data": "https://diyorbektv.github.io/msx/page_54.json"
-    },
-    {
-      "label": "Sahifa 55",
-      "data": "https://diyorbektv.github.io/msx/page_55.json"
-    },
-    {
-      "label": "Sahifa 56",
-      "data": "https://diyorbektv.github.io/msx/page_56.json"
-    },
-    {
-      "label": "Sahifa 57",
-      "data": "https://diyorbektv.github.io/msx/page_57.json"
-    },
-    {
-      "label": "Sahifa 58",
-      "data": "https://diyorbektv.github.io/msx/page_58.json"
-    },
-    {
-      "label": "Sahifa 59",
-      "data": "https://diyorbektv.github.io/msx/page_59.json"
-    },
-    {
-      "label": "Sahifa 60",
-      "data": "https://diyorbektv.github.io/msx/page_60.json"
-    },
-    {
-      "label": "Sahifa 61",
-      "data": "https://diyorbektv.github.io/msx/page_61.json"
-    },
-    {
-      "label": "Sahifa 62",
-      "data": "https://diyorbektv.github.io/msx/page_62.json"
-    },
-    {
-      "label": "Sahifa 63",
-      "data": "https://diyorbektv.github.io/msx/page_63.json"
-    },
-    {
-      "label": "Sahifa 64",
-      "data": "https://diyorbektv.github.io/msx/page_64.json"
-    },
-    {
-      "label": "Sahifa 65",
-      "data": "https://diyorbektv.github.io/msx/page_65.json"
-    },
-    {
-      "label": "Sahifa 66",
-      "data": "https://diyorbektv.github.io/msx/page_66.json"
-    },
-    {
-      "label": "Sahifa 67",
-      "data": "https://diyorbektv.github.io/msx/page_67.json"
-    },
-    {
-      "label": "Sahifa 68",
-      "data": "https://diyorbektv.github.io/msx/page_68.json"
-    },
-    {
-      "label": "Sahifa 69",
-      "data": "https://diyorbektv.github.io/msx/page_69.json"
-    },
-    {
-      "label": "Sahifa 70",
-      "data": "https://diyorbektv.github.io/msx/page_70.json"
-    },
-    {
-      "label": "Sahifa 71",
-      "data": "https://diyorbektv.github.io/msx/page_71.json"
-    },
-    {
-      "label": "Sahifa 72",
-      "data": "https://diyorbektv.github.io/msx/page_72.json"
+      "title": "DIYORBEK TV (1)",
+      "items": [
+        {
+          "label": "Ob-havo — DiyorbekTV",
+          "action": "web:https://diyorbektv.github.io/obhavo.html"
+        },
+        {
+          "label": "BIZ TV (TAS-IX)",
+          "action": "video:https://stream8.cinerama.uz/1211/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "BIZ Music (TAS-IX)",
+          "action": "video:https://fl.biztv.media/bizmusic_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8"
+        },
+        {
+          "label": "BIZ Cinema HD",
+          "action": "video:https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8"
+        },
+        {
+          "label": "РБК ТВ",
+          "action": "video:https://online-video.rbc.ru/online/rbctv_480p/index.m3u8"
+        },
+        {
+          "label": "Euronews Русский",
+          "action": "video:https://rakuten-euronews-1-ru.samsung.wurl.tv/playlist.m3u8"
+        },
+        {
+          "label": "CGTN Русский",
+          "action": "video:https://live-rus.cgtn.com/1000r/prog_index.m3u8"
+        },
+        {
+          "label": "Qazaqstan TV",
+          "action": "video:https://qazaqstantv-stream.kaztrk.kz/qazaqstantv/qazaqstantv/playlist.m3u8"
+        },
+        {
+          "label": "24KZ (Хабар 24)",
+          "action": "video:https://24kz-stream.kaztrk.kz/24kz/24kz/playlist.m3u8"
+        },
+        {
+          "label": "Ала-Тоо 24",
+          "action": "video:https://live.ktrk.kg/alatoo24/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (2)",
+      "items": [
+        {
+          "label": "Cinema (Russia) (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Silk Way Cinema (1080p) [Geo-blocked]",
+          "action": "video:https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8"
+        },
+        {
+          "label": "Star Cinema (576p)",
+          "action": "video:http://s7.merlive.am/starsinema/index.m3u8"
+        },
+        {
+          "label": "Aqlvoy (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Bolajon (576p)",
+          "action": "video:https://stream8.cinerama.uz/1007/playlist.m3u8"
+        },
+        {
+          "label": "Dasturxon TV (576p)",
+          "action": "video:https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Dunyo bo'ylab (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Farg'ona MTRK (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "FTV (Uzbekistan) (576p)",
+          "action": "video:https://stream8.cinerama.uz/1018/playlist.m3u8"
+        },
+        {
+          "label": "Futbol TV (1080p)",
+          "action": "video:http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (3)",
+      "items": [
+        {
+          "label": "Kinoteatr (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Madaniyat va ma'rifat (576p)",
+          "action": "video:https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Mahalla (576p)",
+          "action": "video:https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Makon TV (576i)",
+          "action": "video:https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Milliy (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Muz TV Uzbekistan (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "MY5 (576p)",
+          "action": "video:https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Navo (576p)",
+          "action": "video:https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Navoiy MTRK (576i)",
+          "action": "video:https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Nurafshon TV (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (4)",
+      "items": [
+        {
+          "label": "O'zbekiston 24 (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "O'zbekiston (576p)",
+          "action": "video:https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "O'zbekiston Tarixi (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Qaraqalpaqstan (720p)",
+          "action": "video:https://stream8.cinerama.uz/1467/playlist.m3u8"
+        },
+        {
+          "label": "Renessans TV (576p)",
+          "action": "video:https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Sevimli TV (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Sport (Uzbekistan) (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Taraqqiyot TV (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Toshkent (576p)",
+          "action": "video:https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "UzReport TV (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (5)",
+      "items": [
+        {
+          "label": "Yoshlar (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8"
+        },
+        {
+          "label": "Zo'r TV (576p)",
+          "action": "video:https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "RTG int.",
+          "action": "video:http://213.91.179.28:8000/play/a0bw"
+        },
+        {
+          "label": "TV1.KG (1080p)",
+          "action": "video:http://212.2.225.30:1935/live/site.stream/playlist.m3u8"
+        },
+        {
+          "label": "1HD Music Television (1080p)",
+          "action": "video:http://176.118.197.101/1HD/index.m3u8"
+        },
+        {
+          "label": "2x2 (576p)",
+          "action": "video:http://176.118.197.101/2x2/index.m3u8"
+        },
+        {
+          "label": "3ABN Russia (720p)",
+          "action": "video:https://hls.tv.3angels.ru/stream.m3u8"
+        },
+        {
+          "label": "5 minut tishiny (1080p)",
+          "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8"
+        },
+        {
+          "label": "6 TV Gorlovka (720p) [Geo-blocked]",
+          "action": "video:http://91.214.48.158:4022/udp/224.2.2.4:10000"
+        },
+        {
+          "label": "86 (1080p) [Not 24/7]",
+          "action": "video:https://sitv.ru/hls/s86.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (6)",
+      "items": [
+        {
+          "label": "100% NEWS (576p)",
+          "action": "video:http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8"
+        },
+        {
+          "label": "360° (1080p)",
+          "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
+        },
+        {
+          "label": "360° News (1080p)",
+          "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
+        },
+        {
+          "label": "555 (720p)",
+          "action": "video:http://trk555.tv:8888/live"
+        },
+        {
+          "label": ".red HD (1080p)",
+          "action": "video:http://178.134.1.158:8081/red/index.m3u8"
+        },
+        {
+          "label": ".sci-fi (576p)",
+          "action": "video:http://s7.merlive.am/Sci-Fi/index.m3u8"
+        },
+        {
+          "label": "A1 (576p)",
+          "action": "video:http://s7.merlive.am/Amedia1/index.m3u8"
+        },
+        {
+          "label": "Abaza TV (1080p)",
+          "action": "video:https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8"
+        },
+        {
+          "label": "AIST TV (1080p)",
+          "action": "video:http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8"
+        },
+        {
+          "label": "Angel TV Russian (720p)",
+          "action": "video:https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (7)",
+      "items": [
+        {
+          "label": "Apsua TV (1080p)",
+          "action": "video:https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null"
+        },
+        {
+          "label": "Aris 24 (720p) [Not 24/7]",
+          "action": "video:http://serv25.vintera.tv:8081/test/aris/playlist.m3u8"
+        },
+        {
+          "label": "Arkhyz 24 (1080p)",
+          "action": "video:https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8"
+        },
+        {
+          "label": "Arsenal (576p)",
+          "action": "video:https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "ART (Russia) (576p)",
+          "action": "video:http://89.104.114.24:8080/art/index.m3u8"
+        },
+        {
+          "label": "Astrahan 24 (720p)",
+          "action": "video:https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8"
+        },
+        {
+          "label": "Astrahan.Ru Sport (720p)",
+          "action": "video:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+        },
+        {
+          "label": "Astrahan.Ru TV (480p)",
+          "action": "video:https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8"
+        },
+        {
+          "label": "Auto Plus (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Avto24 (576p)",
+          "action": "video:http://s7.merlive.am/avto24/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (8)",
+      "items": [
+        {
+          "label": "Baby Time (576p)",
+          "action": "video:http://178.134.1.158:8081/babytime/index.m3u8"
+        },
+        {
+          "label": "BabyFirst (720p)",
+          "action": "video:https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+        },
+        {
+          "label": "Balabol (1080p)",
+          "action": "video:https://cdn-dvr.ntv.ru/Balabol/index.m3u8"
+        },
+        {
+          "label": "Belarus-1 (1080p)",
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8"
+        },
+        {
+          "label": "Belarus-1 HD (1080p)",
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8"
+        },
+        {
+          "label": "Belarus-2 HD (1080p)",
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8"
+        },
+        {
+          "label": "Belarus-3 HD (1080p) [Not 24/7]",
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8"
+        },
+        {
+          "label": "Belarus-4 Gomel (1080p)",
+          "action": "video:https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8"
+        },
+        {
+          "label": "Belarus-4 Vitebsk (1080p)",
+          "action": "video:https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8"
+        },
+        {
+          "label": "Belarus-5 (1080p) [Not 24/7]",
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (9)",
+      "items": [
+        {
+          "label": "Belarus-5 Internet (1080p) [Not 24/7]",
+          "action": "video:https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8"
+        },
+        {
+          "label": "Belarus-24 (576p)",
+          "action": "video:http://ott-7.sevstar.net/belarus24/index.m3u8"
+        },
+        {
+          "label": "Belarus-24 HD (1080p)",
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8"
+        },
+        {
+          "label": "Belgorod 24 (1080p)",
+          "action": "video:https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8"
+        },
+        {
+          "label": "Big Asia (720p)",
+          "action": "video:http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8"
+        },
+        {
+          "label": "Black Sea TV",
+          "action": "video:https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8"
+        },
+        {
+          "label": "Bollywood HD (576p)",
+          "action": "video:http://176.118.197.101/Bollywood_HD/index.m3u8"
+        },
+        {
+          "label": "Bollywood HD Russia (576p)",
+          "action": "video:https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8"
+        },
+        {
+          "label": "BRIDGE (576p)",
+          "action": "video:http://178.134.1.158:8081/BRIDGE/index.m3u8"
+        },
+        {
+          "label": "BRIDGE Rock (576p)",
+          "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (10)",
+      "items": [
+        {
+          "label": "BST (1080p)",
+          "action": "video:http://bst.bratsk.ru/hls/bst2/index.m3u8"
+        },
+        {
+          "label": "Carousel (1080p)",
+          "action": "video:http://s7.merlive.am/Karusel/index.m3u8"
+        },
+        {
+          "label": "Carousel +4 (720p)",
+          "action": "video:http://185.37.150.46/Karusel/index.m3u8"
+        },
+        {
+          "label": "Cartoon Classics (Russia)",
+          "action": "video:http://88.218.242.237:8001/Cartoon_Classics"
+        },
+        {
+          "label": "Cartoon Network CEE Russia (576p)",
+          "action": "video:http://s7.merlive.am/CartoonNetwork/index.m3u8"
+        },
+        {
+          "label": "Cartoon Network CEE Ukraine (576p)",
+          "action": "video:http://45.132.87.69:8080/cartoon_network/index.m3u8"
+        },
+        {
+          "label": "CGTN Russian (1080p)",
+          "action": "video:https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
+        },
+        {
+          "label": "Channel 4 (Russia) (1080p)",
+          "action": "video:https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8"
+        },
+        {
+          "label": "Channel 5 (Russia) (576p)",
+          "action": "video:http://31.148.5.241/kanal_5/index.m3u8"
+        },
+        {
+          "label": "Channel 5 International (576i)",
+          "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (11)",
+      "items": [
+        {
+          "label": "Channel 8 (Russia) (576p)",
+          "action": "video:http://45.11.139.43:8555/8kanal/index.m3u8"
+        },
+        {
+          "label": "Channel 8 International (576p) [Geo-blocked]",
+          "action": "video:http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8"
+        },
+        {
+          "label": "Channel 8 Novosibirsk (480i)",
+          "action": "video:https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8"
+        },
+        {
+          "label": "Channel 9 (Israel) (1080p)",
+          "action": "video:https://contact.gostreaming.tv/Con-11/index.m3u8"
+        },
+        {
+          "label": "Channel 10 (Russia) (576i)",
+          "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
+        },
+        {
+          "label": "Channel 12 (1080p)",
+          "action": "video:https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8"
+        },
+        {
+          "label": "Channel One (Russia) Europa (480p)",
+          "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
+        },
+        {
+          "label": "Channel-16 (406p) [Not 24/7]",
+          "action": "video:http://serv25.vintera.tv:8081/test/k16/playlist.m3u8"
+        },
+        {
+          "label": "Chasse & Peche (540p)",
+          "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8"
+        },
+        {
+          "label": "Crimea 24 (576p)",
+          "action": "video:https://streaming.televizor-24-tochka.ru/live/28.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (12)",
+      "items": [
+        {
+          "label": "Current Time TV (1080p)",
+          "action": "video:https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8"
+        },
+        {
+          "label": "Da Vinci (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Dacha (1080p)",
+          "action": "video:https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8"
+        },
+        {
+          "label": "Dagestan (1080p)",
+          "action": "video:https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8"
+        },
+        {
+          "label": "DanceHits80",
+          "action": "video:http://dancehits80.denvs.ru:8080/index.m3u8"
+        },
+        {
+          "label": "Detski mir (576p)",
+          "action": "video:http://s7.merlive.am/DetskiMir/index.m3u8"
+        },
+        {
+          "label": "Detskiy (576p)",
+          "action": "video:https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Dikij (576p)",
+          "action": "video:https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Dom kino (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Domashniy (576p)",
+          "action": "video:http://31.148.5.241/kanal_14/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (13)",
+      "items": [
+        {
+          "label": "Dorama (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Drive (576i)",
+          "action": "video:https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Duma TV (720p)",
+          "action": "video:http://185.23.80.23:8080/DumaTV/index.m3u8"
+        },
+        {
+          "label": "DW Russian (1080p)",
+          "action": "video:https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8"
+        },
+        {
+          "label": "Enisey (576p)",
+          "action": "video:http://tshift-1.telecoma.tv/enisei/index.m3u8"
+        },
+        {
+          "label": "ETV+ (720p)",
+          "action": "video:https://sb.err.ee/live/etvpluss.m3u8"
+        },
+        {
+          "label": "Eurasia (720p)",
+          "action": "video:https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8"
+        },
+        {
+          "label": "Euronews Russian (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Eurosport 1 Russia (1080p)",
+          "action": "video:https://s7.iptv-24.net/1439/playlist.m3u8"
+        },
+        {
+          "label": "Eurosport 2 Russia (1080p)",
+          "action": "video:https://s7.iptv-24.net/1452/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (14)",
+      "items": [
+        {
+          "label": "Evrokino (576p)",
+          "action": "video:http://176.118.197.101/Evrokino/index.m3u8"
+        },
+        {
+          "label": "FilmUADrama",
+          "action": "video:https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8"
+        },
+        {
+          "label": "First Music Channel (1080p)",
+          "action": "video:http://rtmp.one.by:1300"
+        },
+        {
+          "label": "First Music Channel Russia (1080p)",
+          "action": "video:http://rtmp.one.by:2300"
+        },
+        {
+          "label": "FON Music (576p)",
+          "action": "video:http://s7.merlive.am/TNTMusic/index.m3u8"
+        },
+        {
+          "label": "FON TV (1080p)",
+          "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8"
+        },
+        {
+          "label": "FREEDOM (1080p)",
+          "action": "video:https://dash4.antik.sk/live/test_uatv/playlist.m3u8"
+        },
+        {
+          "label": "Friday! (576p)",
+          "action": "video:http://31.148.5.241/kanal_16/index.m3u8"
+        },
+        {
+          "label": "Gagsnetwork (576p)",
+          "action": "video:http://s7.merlive.am/gagsnetwork/index.m3u8"
+        },
+        {
+          "label": "Glazami Turista (1080p)",
+          "action": "video:http://s7.merlive.am/glazamituristahd/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (15)",
+      "items": [
+        {
+          "label": "Govorit Moskva (720p)",
+          "action": "video:https://video.govoritmoskva.ru/rufm/index.m3u8"
+        },
+        {
+          "label": "Groznyj (720p)",
+          "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8"
+        },
+        {
+          "label": "Gubernia Samara (576p)",
+          "action": "video:http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8"
+        },
+        {
+          "label": "Gulli Girl (720p)",
+          "action": "video:https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Hit FM (1080p)",
+          "action": "video:https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8"
+        },
+        {
+          "label": "Home 4K",
+          "action": "video:http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8"
+        },
+        {
+          "label": "Hope Channel Russia (720p)",
+          "action": "video:https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8"
+        },
+        {
+          "label": "Horoshee Kino (720p)",
+          "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8"
+        },
+        {
+          "label": "Huzur TV (1080p) [Not 24/7]",
+          "action": "video:https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8"
+        },
+        {
+          "label": "Illusion+ (576p)",
+          "action": "video:http://176.118.197.101/Illuzion+/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (16)",
+      "items": [
+        {
+          "label": "Indiyskoye Kino (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Ingushetia (1080p)",
+          "action": "video:https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8"
+        },
+        {
+          "label": "Inter+ HD",
+          "action": "video:https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8"
+        },
+        {
+          "label": "Istoki (1080p)",
+          "action": "video:https://istoki.tv/live/stream1/playlist.m3u8"
+        },
+        {
+          "label": "Istoriya (576p)",
+          "action": "video:http://s7.merlive.am/History2/index.m3u8"
+        },
+        {
+          "label": "Izvestia (1080p)",
+          "action": "video:http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8"
+        },
+        {
+          "label": "Jibek Joly HD (1080p)",
+          "action": "video:https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
+        },
+        {
+          "label": "Kineko HD (1080p)",
+          "action": "video:http://s7.merlive.am/kineko/index.m3u8"
+        },
+        {
+          "label": "Kino 1 (Russia) [Not 24/7]",
+          "action": "video:http://kino-1.catcast.tv/content/38617/index.m3u8"
+        },
+        {
+          "label": "Kino TV HD (1080p)",
+          "action": "video:http://176.118.197.101/KinoTvHD/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (17)",
+      "items": [
+        {
+          "label": "KinoHit (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Kinokomedija (576p)",
+          "action": "video:http://s7.merlive.am/Kinokomedia/index.m3u8"
+        },
+        {
+          "label": "Kinomix (576p)",
+          "action": "video:http://93.170.254.17/Kinomiks/index.m3u8"
+        },
+        {
+          "label": "Kinomix HD (1080p)",
+          "action": "video:http://s7.merlive.am/Kinomix/index.m3u8"
+        },
+        {
+          "label": "Kinopokaz (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Kinopremyera (1080p)",
+          "action": "video:http://s7.merlive.am/Kinopremera/index.m3u8"
+        },
+        {
+          "label": "Kinosemja (576p)",
+          "action": "video:http://s7.merlive.am/Kinosemya/index.m3u8"
+        },
+        {
+          "label": "Kinoseriya (576p)",
+          "action": "video:http://s7.merlive.am/Kinoseria/index.m3u8"
+        },
+        {
+          "label": "Kinosvidanie (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Kinouzhas (1080p)",
+          "action": "video:http://s7.merlive.am/Kinoujas/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (18)",
+      "items": [
+        {
+          "label": "Klukva TV (1080p)",
+          "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8"
+        },
+        {
+          "label": "Komedia (576p)",
+          "action": "video:http://176.118.197.101/Komediya/index.m3u8"
+        },
+        {
+          "label": "Krik-TV (1080p)",
+          "action": "video:http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8"
+        },
+        {
+          "label": "KTK HD (720p) [Not 24/7]",
+          "action": "video:http://89.218.30.37/ktklive/live.hq/playlist.m3u8"
+        },
+        {
+          "label": "Kto est kto (576p)",
+          "action": "video:http://s7.merlive.am/ktoestkto/index.m3u8"
+        },
+        {
+          "label": "KTOKUDA (576p)",
+          "action": "video:http://s7.merlive.am/ktokuda/index.m3u8"
+        },
+        {
+          "label": "Kuban 24 (480p) [Geo-blocked]",
+          "action": "video:http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8"
+        },
+        {
+          "label": "Kuban 24 SD [Geo-blocked]",
+          "action": "video:https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8"
+        },
+        {
+          "label": "Kulinar TV (576p)",
+          "action": "video:https://api.alpaca.t62a.com/hls/9110/stream0.m3u8"
+        },
+        {
+          "label": "Kuraj-TV (576p)",
+          "action": "video:https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (19)",
+      "items": [
+        {
+          "label": "LenTV24",
+          "action": "video:https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657"
+        },
+        {
+          "label": "Life TV (Estonia) (432p) [Not 24/7]",
+          "action": "video:http://lifetv.bitflip.ee/live/stream1_1/index.m3u8"
+        },
+        {
+          "label": "Love Nature (1080p)",
+          "action": "video:https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8"
+        },
+        {
+          "label": "Love Nature HD (1080p)",
+          "action": "video:https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8"
+        },
+        {
+          "label": "Lugansk 24 (576p)",
+          "action": "video:https://streaming.televizor-24-tochka.ru/live/29.m3u8"
+        },
+        {
+          "label": "Magnat (1080p)",
+          "action": "video:https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8"
+        },
+        {
+          "label": "Maidan (720p)",
+          "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8"
+        },
+        {
+          "label": "Mana Tserkov' Onlayn (1080p) [Not 24/7]",
+          "action": "video:https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8"
+        },
+        {
+          "label": "Match! Premier (576p)",
+          "action": "video:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
+        },
+        {
+          "label": "Match! Ultra (1080p)",
+          "action": "video:http://31.148.5.241/kanal_3/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (20)",
+      "items": [
+        {
+          "label": "Mir 24 (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Mir (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Mir HD (1080p) [Not 24/7]",
+          "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8"
+        },
+        {
+          "label": "Mir Kazakhstan (576p)",
+          "action": "video:http://tvcdn01.esilnet.kz/tv/mir/index.m3u8"
+        },
+        {
+          "label": "Mir Belogorya (720p) [Geo-blocked]",
+          "action": "video:http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8"
+        },
+        {
+          "label": "Mir Seriala (576p)",
+          "action": "video:http://176.118.197.101/MirSeriala/index.m3u8"
+        },
+        {
+          "label": "MMA-TV.com (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Moldova 1 (1080p)",
+          "action": "video:https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8"
+        },
+        {
+          "label": "Moldova 2 (1080p)",
+          "action": "video:https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8"
+        },
+        {
+          "label": "Moskva 24 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (21)",
+      "items": [
+        {
+          "label": "Moskva. Doveriye (576p)",
+          "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8"
+        },
+        {
+          "label": "Moy mir (720p)",
+          "action": "video:https://moymir.ru/hls/onair.m3u8"
+        },
+        {
+          "label": "MTV Volgograd (720p) [Not 24/7]",
+          "action": "video:http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8"
+        },
+        {
+          "label": "Mult HD (576p)",
+          "action": "video:http://s7.merlive.am/Mult/index.m3u8"
+        },
+        {
+          "label": "Multilandia (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Muz Soyuz (576p)",
+          "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8"
+        },
+        {
+          "label": "Muz-TV (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Muzhskoy HD (1080p)",
+          "action": "video:https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8"
+        },
+        {
+          "label": "Muzyka 1 [Not 24/7]",
+          "action": "video:https://kino-1.catcast.tv/content/37745/index.m3u8"
+        },
+        {
+          "label": "Muzyka Kino [Not 24/7]",
+          "action": "video:https://kino-1.catcast.tv/content/37739/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (22)",
+      "items": [
+        {
+          "label": "Muzyka Pervogo (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "MyZen TV (720p)",
+          "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8"
+        },
+        {
+          "label": "Nano HD (1080p)",
+          "action": "video:http://185.23.80.23:8080/NANO_HD/index.m3u8"
+        },
+        {
+          "label": "Nasha Tema (1080p)",
+          "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8"
+        },
+        {
+          "label": "Nashe Lubimoe Kino (576p)",
+          "action": "video:http://s7.merlive.am/lubimoekino/index.m3u8"
+        },
+        {
+          "label": "Nashe Novoe Kino (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Nevskiy (1080p)",
+          "action": "video:https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8"
+        },
+        {
+          "label": "Nickelodeon (Russia) (576p)",
+          "action": "video:http://s7.merlive.am/Nickelodeon/index.m3u8"
+        },
+        {
+          "label": "Nickelodeon CIS (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1500/playlist.m3u8"
+        },
+        {
+          "label": "Nicktoons CIS (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1502/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (23)",
+      "items": [
+        {
+          "label": "Nika TV (576p) [Not 24/7]",
+          "action": "video:https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8"
+        },
+        {
+          "label": "Nostalgia (Russia) (576p)",
+          "action": "video:http://176.118.197.101/Nostalgiya/index.m3u8"
+        },
+        {
+          "label": "NovgorOblTV [Geo-blocked]",
+          "action": "video:https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8"
+        },
+        {
+          "label": "Novorossiya TV (1080p) [Geo-blocked]",
+          "action": "video:http://31.131.139.253:9002/novoros/index.m3u8"
+        },
+        {
+          "label": "NTK 21 [Geo-blocked]",
+          "action": "video:https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8"
+        },
+        {
+          "label": "NTM (720p) [Not 24/7]",
+          "action": "video:https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8"
+        },
+        {
+          "label": "NTV (Russia) (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "NTV (Russia) +1 (576p)",
+          "action": "video:https://cdn.ntv.ru/ntv1/playlist.m3u8"
+        },
+        {
+          "label": "NTV (Russia) +2 (576p)",
+          "action": "video:https://cdn.ntv.ru/ntv2/playlist.m3u8"
+        },
+        {
+          "label": "NTV (Russia) +4 (576p)",
+          "action": "video:https://cdn.ntv.ru/ntv4/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (24)",
+      "items": [
+        {
+          "label": "NTV (Russia) +7 (576p)",
+          "action": "video:https://cdn.ntv.ru/ntv7/playlist.m3u8"
+        },
+        {
+          "label": "NTV Series (576p)",
+          "action": "video:http://s7.merlive.am/NTVSerial/index.m3u8"
+        },
+        {
+          "label": "NTV Sledstviye veli (1080p) [Geo-blocked]",
+          "action": "video:https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8"
+        },
+        {
+          "label": "NTV Style (576p)",
+          "action": "video:https://cdn.ntv.ru/th_style/playlist.m3u8"
+        },
+        {
+          "label": "NTV Vitrina (720p)",
+          "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8"
+        },
+        {
+          "label": "NTV-Hit (576p)",
+          "action": "video:http://178.134.1.158:8081/ntvhit/index.m3u8"
+        },
+        {
+          "label": "NVK Sakha (1080p) [Not 24/7]",
+          "action": "video:https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8"
+        },
+        {
+          "label": "Obshchestvennoe Nezavisimoe Televidenie (576p)",
+          "action": "video:http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8"
+        },
+        {
+          "label": "Ohotnik i rybolov (576i)",
+          "action": "video:https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Okhota i rybalka (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (25)",
+      "items": [
+        {
+          "label": "Oplot 2 (720p) [Geo-blocked]",
+          "action": "video:http://91.224.16.9:7779/Oplot_2/index.m3u8"
+        },
+        {
+          "label": "Oplot TV (1080p) [Geo-blocked]",
+          "action": "video:http://31.131.141.195:8000/play/a006/index.m3u8"
+        },
+        {
+          "label": "Oplot TV SD (1080p) [Geo-blocked]",
+          "action": "video:http://31.131.139.253:9002/oplot_hd/index.m3u8"
+        },
+        {
+          "label": "OSN (1080p)",
+          "action": "video:http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8"
+        },
+        {
+          "label": "Otkritiy mir. Zdorove (576p)",
+          "action": "video:https://v4.proofix.ru/0mir/index.m3u8"
+        },
+        {
+          "label": "OTR (576p)",
+          "action": "video:http://31.148.5.241/kanal_9/index.m3u8"
+        },
+        {
+          "label": "OTV (Estonia)",
+          "action": "video:http://88.212.7.14/live/otv/playlist.m3u8"
+        },
+        {
+          "label": "OTV-Prim (720p)",
+          "action": "video:https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8"
+        },
+        {
+          "label": "Perviy Informationniy HD (1080p)",
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8"
+        },
+        {
+          "label": "Perviy otdel (1080p)",
+          "action": "video:https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (26)",
+      "items": [
+        {
+          "label": "Pervyy gorodskoy. Odessa (576p)",
+          "action": "video:http://91.194.79.46:8081/stream2/channel2/playlist.m3u8"
+        },
+        {
+          "label": "Pervyy Respublikanskiy (576p)",
+          "action": "video:https://streaming.televizor-24-tochka.ru/live/27.m3u8"
+        },
+        {
+          "label": "Pes (1080p)",
+          "action": "video:https://cdn-dvr.ntv.ru/Pes/index.m3u8"
+        },
+        {
+          "label": "Pobeda (576p)",
+          "action": "video:https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8"
+        },
+        {
+          "label": "Priklyucheniya (576p)",
+          "action": "video:https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Prima (Russia) (1080p)",
+          "action": "video:https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8"
+        },
+        {
+          "label": "Pro Business (720p)",
+          "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8"
+        },
+        {
+          "label": "Prodvizhenie (1080p)",
+          "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8"
+        },
+        {
+          "label": "Prosveshchenie (576p)",
+          "action": "video:http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8"
+        },
+        {
+          "label": "Qazaqstan International (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (27)",
+      "items": [
+        {
+          "label": "Rada TV (720p)",
+          "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8"
+        },
+        {
+          "label": "Radio 1 (Russia) (720p) [Geo-blocked]",
+          "action": "video:https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8"
+        },
+        {
+          "label": "Radio Mir (720p)",
+          "action": "video:https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8"
+        },
+        {
+          "label": "Radio Rossii (720p)",
+          "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8"
+        },
+        {
+          "label": "RAZ 3 International",
+          "action": "video:https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8"
+        },
+        {
+          "label": "RBK-TV (1080p)",
+          "action": "video:http://online-video.rbc.ru/online2/rbctv.m3u8"
+        },
+        {
+          "label": "Red Line (480p)",
+          "action": "video:http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8"
+        },
+        {
+          "label": "REN TV (576p)",
+          "action": "video:http://31.148.5.241/kanal_11/index.m3u8"
+        },
+        {
+          "label": "Retro (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Rika TV (480p)",
+          "action": "video:https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (28)",
+      "items": [
+        {
+          "label": "Rodnoe Kino (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Rossiya 1 Vainah (576i)",
+          "action": "video:https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8"
+        },
+        {
+          "label": "RT Balkan (1080p)",
+          "action": "video:https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8"
+        },
+        {
+          "label": "RT Documentary Russian (1080p)",
+          "action": "video:https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8"
+        },
+        {
+          "label": "RTR-Planeta (720p) [Geo-blocked]",
+          "action": "video:https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410"
+        },
+        {
+          "label": "RTR-Planeta Asia (576p)",
+          "action": "video:https://streaming.televizor-24-tochka.ru/live/211.m3u8"
+        },
+        {
+          "label": "RTR-Planeta Europe (720p) [Geo-blocked]",
+          "action": "video:https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d"
+        },
+        {
+          "label": "RTVi (576p)",
+          "action": "video:https://shift03.isp.bg/RTVi/index.m3u8"
+        },
+        {
+          "label": "RTVi US (1080p)",
+          "action": "video:https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8"
+        },
+        {
+          "label": "RU.TV (1080p)",
+          "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (29)",
+      "items": [
+        {
+          "label": "Rus (576p)",
+          "action": "video:http://31.148.5.241/kanal_21/index.m3u8"
+        },
+        {
+          "label": "Russia-1 (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Russia-1 +1 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-1 +2 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-1 +3 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-1 +4 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-1 +5 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-1 +6 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-1 +7 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-1 +8 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (30)",
+      "items": [
+        {
+          "label": "Russia-1 +9 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-1 HD (1080p)",
+          "action": "video:http://176.118.197.101/RossiyaHD/index.m3u8"
+        },
+        {
+          "label": "Russia-24 (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Russia-K (576p)",
+          "action": "video:http://31.148.5.241/kanal_6/index.m3u8"
+        },
+        {
+          "label": "Russia-K +2 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-K +4 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-K +7 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8"
+        },
+        {
+          "label": "Russia-K HD (1080p)",
+          "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8"
+        },
+        {
+          "label": "Rybalka i okhota (576p)",
+          "action": "video:https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2"
+        },
+        {
+          "label": "Ryzhiy (576i)",
+          "action": "video:https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (31)",
+      "items": [
+        {
+          "label": "S1 (1080p) [Not 24/7]",
+          "action": "video:https://sitv.ru/hls/stv.m3u8"
+        },
+        {
+          "label": "Salyam (576p)",
+          "action": "video:https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8"
+        },
+        {
+          "label": "Samara-GIS (1080p) [Not 24/7]",
+          "action": "video:https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Sankt-Peterburg HD (720p)",
+          "action": "video:https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8"
+        },
+        {
+          "label": "Sarafan (576p)",
+          "action": "video:http://s7.merlive.am/Sarafan/index.m3u8"
+        },
+        {
+          "label": "Sever (1080p)",
+          "action": "video:https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8"
+        },
+        {
+          "label": "Shchyolkovskoe TV (576p) [Not 24/7]",
+          "action": "video:http://stream0.tv41.ru/live.m3u8"
+        },
+        {
+          "label": "Shef (1080p)",
+          "action": "video:https://cdn-dvr.ntv.ru/Shef/index.m3u8"
+        },
+        {
+          "label": "Shopping Live (720p)",
+          "action": "video:https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8"
+        },
+        {
+          "label": "Shot TV (576p)",
+          "action": "video:http://s7.merlive.am/SHOTTV/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (32)",
+      "items": [
+        {
+          "label": "Silk Way (1080p)",
+          "action": "video:https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8"
+        },
+        {
+          "label": "Simon (720p) [Geo-blocked]",
+          "action": "video:https://hls.simon.ua/live-HD/live/playlist.m3u8"
+        },
+        {
+          "label": "Skoraya pomoshch (1080p)",
+          "action": "video:https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8"
+        },
+        {
+          "label": "Smotrim 100% Detskoe (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8"
+        },
+        {
+          "label": "Smotrim 100% Fakty (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8"
+        },
+        {
+          "label": "Smotrim 100% Gorkogo (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8"
+        },
+        {
+          "label": "Smotrim 100% k 1 (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8"
+        },
+        {
+          "label": "Smotrim 100% Klassika (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8"
+        },
+        {
+          "label": "Smotrim 100% Lyubov (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8"
+        },
+        {
+          "label": "Smotrim 100% Muzhskoe (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (33)",
+      "items": [
+        {
+          "label": "Smotrim 100% Prazdnik (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8"
+        },
+        {
+          "label": "Smotrim 100% Talk-show (1080p)",
+          "action": "video:https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8"
+        },
+        {
+          "label": "Smotrim Chestnyy Detektiv (1080p)",
+          "action": "video:https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8"
+        },
+        {
+          "label": "Sochi24 (720p)",
+          "action": "video:http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8"
+        },
+        {
+          "label": "Sochi Live (720p) [Not 24/7]",
+          "action": "video:http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8"
+        },
+        {
+          "label": "SONGTV Russia",
+          "action": "video:https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8"
+        },
+        {
+          "label": "Soyuz (576p)",
+          "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8"
+        },
+        {
+          "label": "Spas (576p)",
+          "action": "video:http://31.148.5.241/kanal_12/index.m3u8"
+        },
+        {
+          "label": "Sportivnyy (1080p)",
+          "action": "video:https://live-3.otcnet.ru/sportivny/index.m3u8"
+        },
+        {
+          "label": "Star Family (1080p)",
+          "action": "video:https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (34)",
+      "items": [
+        {
+          "label": "START Air (1080p)",
+          "action": "video:http://176.118.197.101/START_AIR/index.m3u8"
+        },
+        {
+          "label": "Strana FM (720p)",
+          "action": "video:https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8"
+        },
+        {
+          "label": "STS (576p)",
+          "action": "video:http://31.148.5.241/kanal_13/index.m3u8"
+        },
+        {
+          "label": "STS Love (576i)",
+          "action": "video:https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8"
+        },
+        {
+          "label": "STV (Belarus) (720p)",
+          "action": "video:http://86.57.147.236/HLS/ctvby/playlist.m3u8"
+        },
+        {
+          "label": "STV (Belarus) HD (720p)",
+          "action": "video:https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8"
+        },
+        {
+          "label": "Subbota! (1080p)",
+          "action": "video:https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https"
+        },
+        {
+          "label": "Surgut 24",
+          "action": "video:https://sitv.ru/vgtrk/stv.m3u8"
+        },
+        {
+          "label": "Svoyo TV (1080p)",
+          "action": "video:https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8"
+        },
+        {
+          "label": "T24 (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (35)",
+      "items": [
+        {
+          "label": "Tavriya (576p)",
+          "action": "video:https://streaming.televizor-24-tochka.ru/live/24.m3u8"
+        },
+        {
+          "label": "Tayny Galaktiki (576p)",
+          "action": "video:http://s7.merlive.am/tainigalaktiki/index.m3u8"
+        },
+        {
+          "label": "TBN Baltia (1080p)",
+          "action": "video:http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8"
+        },
+        {
+          "label": "TDK 42 (720p)",
+          "action": "video:https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8"
+        },
+        {
+          "label": "Telecafe (Russia) (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "TeleDom",
+          "action": "video:https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8"
+        },
+        {
+          "label": "Telekanal Krasnodar (1080p)",
+          "action": "video:https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8"
+        },
+        {
+          "label": "Telplus (360p) [Not 24/7]",
+          "action": "video:https://streaming.astrakhan.ru/telplushd/playlist.m3u8"
+        },
+        {
+          "label": "TERRA (1080p)",
+          "action": "video:http://s7.merlive.am/TerraHD/index.m3u8"
+        },
+        {
+          "label": "The Explorers (1080p)",
+          "action": "video:https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (36)",
+      "items": [
+        {
+          "label": "TKR (1080p) [Not 24/7]",
+          "action": "video:http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8"
+        },
+        {
+          "label": "TNT (Russia) (576p)",
+          "action": "video:http://31.148.5.241/kanal_19/index.m3u8"
+        },
+        {
+          "label": "TNV-Planet (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "TNV-Tatarstan (720p)",
+          "action": "video:https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8"
+        },
+        {
+          "label": "Tochka otryva (576p)",
+          "action": "video:http://s7.merlive.am/tochkaotriva/index.m3u8"
+        },
+        {
+          "label": "Tochka.rf (1080p)",
+          "action": "video:http://s7.merlive.am/HDLife/index.m3u8"
+        },
+        {
+          "label": "Tolk (720p)",
+          "action": "video:http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8"
+        },
+        {
+          "label": "Tonus (576p)",
+          "action": "video:http://194.143.148.28:8080/Mir24/index.m3u8"
+        },
+        {
+          "label": "Tooku (1080p)",
+          "action": "video:http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8"
+        },
+        {
+          "label": "Top Secret (576p)",
+          "action": "video:http://s7.merlive.am/sovershennosekretno/index.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (37)",
+      "items": [
+        {
+          "label": "Trace Sport Stars Russia (720p)",
+          "action": "video:https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Tsargrad TV (1080p) [Geo-blocked]",
+          "action": "video:https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https"
+        },
+        {
+          "label": "TSV (1080p)",
+          "action": "video:https://tsv.md/stream/hls/tsv-online/index.m3u8"
+        },
+        {
+          "label": "Turkmenistan (406p) [Not 24/7]",
+          "action": "video:https://alpha.tv.online.tm/hls/ch007.m3u8"
+        },
+        {
+          "label": "TV 21 (576p)",
+          "action": "video:http://178.134.1.158:8081/TVXXI/index.m3u8"
+        },
+        {
+          "label": "TV1000 Russian Kino Global",
+          "action": "video:http://213.91.179.28:8000/play/a0bx"
+        },
+        {
+          "label": "TV BRICS Russian (1080p)",
+          "action": "video:http://185.23.80.23:8080/TVBRICS/index.m3u8"
+        },
+        {
+          "label": "TV Centr (576p)",
+          "action": "video:http://31.148.5.241/kanal_10/index.m3u8"
+        },
+        {
+          "label": "TV Centr International (576p)",
+          "action": "video:https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "TV Mana Russkiy (1080p)",
+          "action": "video:https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (38)",
+      "items": [
+        {
+          "label": "TV PRO",
+          "action": "video:http://rtmp.tvpro-online.ru/hls/ch1.m3u8"
+        },
+        {
+          "label": "TV Rain (1080p) [Geo-blocked]",
+          "action": "video:https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8"
+        },
+        {
+          "label": "TV-3 (576p)",
+          "action": "video:http://31.148.5.241/kanal_15/index.m3u8"
+        },
+        {
+          "label": "Tvoe TV (1080p)",
+          "action": "video:http://tvoetv.space:8080/tvoetv/index.m3u8"
+        },
+        {
+          "label": "Tvoye TV Yumor (1080p)",
+          "action": "video:http://tvoetv.space:8080/tvoetv_humor/index.m3u8"
+        },
+        {
+          "label": "TVRUS",
+          "action": "video:http://213.91.179.28:8000/play/a082"
+        },
+        {
+          "label": "U (720p)",
+          "action": "video:https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https"
+        },
+        {
+          "label": "Ugra-TV (1080p)",
+          "action": "video:https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8"
+        },
+        {
+          "label": "Ulytau (720p)",
+          "action": "video:https://ulytau.tv/hls/master.m3u8"
+        },
+        {
+          "label": "Univer TV (1080p)",
+          "action": "video:https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (39)",
+      "items": [
+        {
+          "label": "Unknown Russia (1080p)",
+          "action": "video:https://cdn.ntv.ru/unknown_russia/playlist.m3u8"
+        },
+        {
+          "label": "Unknown Russia HD (1080p)",
+          "action": "video:http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8"
+        },
+        {
+          "label": "V gostyakh u skazki (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Vesti FM (720p)",
+          "action": "video:https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8"
+        },
+        {
+          "label": "Vetta 24 (576p) [Not 24/7]",
+          "action": "video:http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8"
+        },
+        {
+          "label": "Viasat Epic Drama Ukraine (576p)",
+          "action": "video:http://195.189.60.253/118/index.m3u8"
+        },
+        {
+          "label": "Viasat Kino Comedy",
+          "action": "video:http://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ=="
+        },
+        {
+          "label": "Viasat Kino World",
+          "action": "video:http://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ=="
+        },
+        {
+          "label": "Viasat Serial",
+          "action": "video:http://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw=="
+        },
+        {
+          "label": "viju Nature (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (40)",
+      "items": [
+        {
+          "label": "viju TV1000 action (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "viju TV1000 russkoe (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "viju+ Sport (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Vitebsk (720p)",
+          "action": "video:https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8"
+        },
+        {
+          "label": "Vitrina TV (720p)",
+          "action": "video:https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8"
+        },
+        {
+          "label": "VIVA Russia (1080p)",
+          "action": "video:https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8"
+        },
+        {
+          "label": "Vkus (576p)",
+          "action": "video:http://178.134.1.158:8081/vkus/index.m3u8"
+        },
+        {
+          "label": "Vmeste-RF (1080p)",
+          "action": "video:https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8"
+        },
+        {
+          "label": "Volga",
+          "action": "video:http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8"
+        },
+        {
+          "label": "Volleyball (1080p)",
+          "action": "video:https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "title": "DIYORBEK TV (41)",
+      "items": [
+        {
+          "label": "Vremya (720p)",
+          "action": "video:https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8"
+        },
+        {
+          "label": "Yuvelirochka (576p)",
+          "action": "video:http://s7.merlive.am/uvelirochka/index.m3u8"
+        },
+        {
+          "label": "Zagorodnaya Zhizn (1080p)",
+          "action": "video:https://stream8.cinerama.uz/1044/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Zdorovoe TV (576p)",
+          "action": "video:https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Zhivaya Planeta (576p)",
+          "action": "video:https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "label": "Zoopark (576p)",
+          "action": "video:http://s7.merlive.am/zoopark/index.m3u8"
+        },
+        {
+          "label": "Zvezda +4 (576p)",
+          "action": "video:http://s7.merlive.am/Zvezda/index.m3u8"
+        },
+        {
+          "label": "Zvezda HD (1080p)",
+          "action": "video:https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8"
+        },
+        {
+          "label": "Zvezda Plus HD (1080p)",
+          "action": "video:http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8"
+        }
+      ]
     }
   ]
 }
