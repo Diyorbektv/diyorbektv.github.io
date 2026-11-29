@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """MSX menu.json автоматик генератори (DIYORBEK TV).
 
-Плейлистлардан каналларни олиб, менюни қуйидаги бўлимлар билан ясайди:
-  1. Сараланганлар  - FAVORITES рўйхатидаги каналлар
-  2. group-title бўйича алоҳида бўлимлар
-  3. Барчаси А-Я    - ҳамма каналлар алифбо тартибида (қидирув ўрнига)
+Нима қилади:
+  1. msx/channels.m3u (сизнинг каналларингиз) ва диний каналларни олади.
+  2. iptv-org (очиқ каналлар базаси) дан янги каналларни ўзи топиб қўшади.
+  3. Ташқи манбадан келган каналларни ишлашга текширади, ишламаганларини олмайди.
+  4. Такрорий каналларни қўшмайди, категорияларни ўзбекчага ўгиради.
+  5. Менюни ясайди: Сараланганлар, гуруҳлар, Барчаси А-Я.
 
-Ташқи манбалардан (CHECK=True) олинган каналлар ишлаш-ишламаслигига
-текширилади, ишламаганлари менюга киритилмайди.
+Workflow ҳар 6 соатда ишлайди, шунинг учун янги каналлар ўзи пайдо бўлади,
+ўчиб кетганлари ўзи йўқолади.
 
 Ишлатиш (репозиторий илдизидан):
     python3 generate_menu.py msx/menu.json
@@ -19,9 +21,12 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 from collections import OrderedDict
 from concurrent.futures import ThreadPoolExecutor
+
+IPTV = "https://iptv-org.github.io/iptv"
 
 # Доим бор каналлар: (номи, линк, гуруҳ)
 PINNED = [
@@ -29,12 +34,59 @@ PINNED = [
     ("Мадина ТВ (24/7)", "https://win.holol.com/live/sunnah/playlist.m3u8", "Диний"),
 ]
 
-# Плейлист манбалари: (йўл ёки URL, гуруҳ бўлмаса қўйиладиган ном, текширилсинми)
-# Ўз файлингиз (msx/channels.m3u) ишончли, шунинг учун текширилмайди.
+# Манбалар. Ҳар бири учун:
+#   url   - файл йўли ёки интернет линки
+#   group - канал гуруҳсиз бўлса, қайси бўлимга тушиши
+#   auto  - True бўлса: ишлашга текширилади, такрорийлари олинмайди,
+#           категориялар ўзбекчага ўгирилади
+#   limit - шу манбадан максимал нечта канал олиниши (None = чегарасиз)
 SOURCES = [
-    ("msx/channels.m3u", "Бошқа", False),
-    ("https://iptv-org.github.io/iptv/countries/uz.m3u", "Ўзбекистон", True),  # керак бўлмаса ўчиринг
+    # Сизнинг файлингиз: ишончли, текширилмайди, чегарасиз
+    {"url": "msx/channels.m3u", "group": "Бошқа", "auto": False, "limit": None},
+
+    # Автоматик топиладиган каналлар (iptv-org)
+    {"url": f"{IPTV}/countries/uz.m3u", "group": "Ўзбекистон", "auto": True, "limit": 60},
+    {"url": f"{IPTV}/languages/uzb.m3u", "group": "Ўзбекистон", "auto": True, "limit": 60},
+
+    # Қўшимча манбалар: керак бўлса, олдидаги # белгисини олиб ташланг.
+    # Давлат учун:  countries/<2 ҳарфли код>.m3u   (kz, ru, tr, kg, tj ...)
+    # Категория учун: categories/<ном>.m3u  (news, sports, movies, music, kids, documentary ...)
+    # Тил учун:     languages/<3 ҳарфли код>.m3u  (rus, tur, kaz ...)
+    # {"url": f"{IPTV}/countries/kz.m3u", "group": "Қозоғистон", "auto": True, "limit": 30},
+    # {"url": f"{IPTV}/categories/documentary.m3u", "group": "Бошқа", "auto": True, "limit": 20},
 ]
+
+# iptv-org категорияларининг ўзбекча номи. Рўйхатда йўқлари "Бошқа" га тушади.
+CATEGORY_MAP = {
+    "news": "Янгиликлар",
+    "sports": "Спорт",
+    "sport": "Спорт",
+    "movies": "Кино",
+    "series": "Кино",
+    "classic": "Кино",
+    "music": "Мусиқа",
+    "kids": "Болалар",
+    "animation": "Болалар",
+    "family": "Болалар",
+    "documentary": "Наука ва Саёхат",
+    "science": "Наука ва Саёхат",
+    "travel": "Наука ва Саёхат",
+    "outdoor": "Наука ва Саёхат",
+    "cooking": "Ошхона",
+    "religious": "Диний",
+    "education": "Таълим",
+    "culture": "Маданият",
+    "entertainment": "Кўнгилочар",
+    "comedy": "Кўнгилочар",
+    "lifestyle": "Кўнгилочар",
+    "general": "Умумий",
+    "public": "Умумий",
+    "business": "Бизнес",
+}
+DEFAULT_AUTO_GROUP = "Бошқа"
+
+# Бу сўзлар гуруҳ номида бўлса, канал умуман олинмайди
+BLOCK_WORDS = ("xxx", "adult")
 
 # "Сараланганлар" бўлимига тушадиган каналлар (номидан калит сўз, катта-кичик ҳарф аҳамиятсиз).
 # Ҳар бир калит сўз учун биринчи топилган канал олинади.
@@ -48,7 +100,7 @@ FAVORITES = [
 ]
 
 SKIP_MARKS = ("[Geo-blocked]", "[Not 24/7]")   # ишламайдиганлари
-MAX_CHANNELS = 300
+MAX_CHANNELS = 400
 PER_PAGE = 12
 
 # Текширув созламалари
@@ -59,7 +111,7 @@ MIN_ALIVE_RATIO = 0.3    # ишлайдиганлар бундан кам бўл
 
 HEAD = OrderedDict([
     ("name", "DIYORBEK TV"),
-    ("version", "1.0.26"),
+    ("version", "1.0.27"),
     ("parameter", "menu:https://diyorbektv.github.io/msx/menu.json"),
     ("background", "https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=1920&q=80"),
 ])
@@ -91,6 +143,18 @@ def parse_m3u(text, default_group):
     return out
 
 
+def norm(name):
+    """Номни таққослаш учун: (1080p), [Not 24/7] каби қўшимчалар ва белгилар олиб ташланади."""
+    name = re.sub(r"[\(\[].*?[\)\]]", "", name)
+    return re.sub(r"[\W_]+", "", name.lower())
+
+
+def translate_group(group):
+    """iptv-org категориясини ўзбекчага ўгиради (биринчи категория олинади)."""
+    first = group.split(";")[0].strip().lower()
+    return CATEGORY_MAP.get(first, DEFAULT_AUTO_GROUP)
+
+
 def is_alive(url):
     """Линк очилса ва жавоб #EXTM3U билан бошланса, канал ишлайди деб ҳисобланади."""
     try:
@@ -100,6 +164,9 @@ def is_alive(url):
                 return False
             head = r.read(2048).decode("utf-8", "replace")
             return "#EXTM3U" in head
+    except urllib.error.HTTPError as e:
+        # 401/403/451 одатда гео-блок: бошқа мамлакатдан ишламайди, лекин Ўзбекистонда ишлаши мумкин
+        return e.code in (401, 403, 451)
     except Exception:
         return False
 
@@ -121,31 +188,60 @@ def find_dead(urls):
 
 
 def collect():
-    seen, chans, to_check = set(), [], set()
+    seen_urls, seen_names = set(), set()
+    cands = []  # (манба рақами, номи, линк, гуруҳ, auto)
+    found = {}  # манба рақами -> топилган каналлар сони
 
-    def add(n, u, g, check=False):
-        if u in seen or ".m3u8" not in u.lower():
-            return
-        seen.add(u)
-        chans.append((n, u, g))
-        if check:
-            to_check.add(u)
+    def add(idx, n, u, g, auto):
+        if u in seen_urls or ".m3u8" not in u.lower():
+            return False
+        key = norm(n)
+        if auto and key and key in seen_names:   # бор канални такрор қўшмаймиз
+            return False
+        seen_urls.add(u)
+        seen_names.add(key)
+        cands.append((idx, n, u, g, auto))
+        return True
 
     for n, u, g in PINNED:
-        add(n, u, g)
-    for url, default_group, check in SOURCES:
+        add(-1, n, u, g, False)
+
+    for idx, src in enumerate(SOURCES):
         try:
-            items = parse_m3u(fetch(url), default_group)
+            items = parse_m3u(fetch(src["url"]), src["group"])
         except Exception as e:
-            print("ХАТО манба:", url, e, file=sys.stderr)
+            print("ХАТО манба:", src["url"], e, file=sys.stderr)
             continue
+        found[idx] = 0
         for n, u, g in items:
             if any(m in n for m in SKIP_MARKS):
                 continue
-            add(n, u, g, check)
+            if any(b in g.lower() for b in BLOCK_WORDS):
+                continue
+            if src["auto"]:
+                g = translate_group(g)
+            if add(idx, n, u, g, src["auto"]):
+                found[idx] += 1
 
-    dead = find_dead(to_check)
-    chans = [c for c in chans if c[1] not in dead]
+    dead = find_dead({u for _, _, u, _, auto in cands if auto})
+
+    chans, taken = [], {}
+    for idx, n, u, g, auto in cands:
+        if u in dead:
+            continue
+        if idx >= 0:
+            limit = SOURCES[idx]["limit"]
+            if limit is not None and taken.get(idx, 0) >= limit:
+                continue
+            taken[idx] = taken.get(idx, 0) + 1
+        chans.append((n, u, g))
+
+    for idx, src in enumerate(SOURCES):
+        if idx in found:
+            print(f"Манба: {src['url']} -> топилди {found[idx]}, қўшилди {taken.get(idx, 0)}")
+
+    if len(chans) > MAX_CHANNELS:
+        print(f"ОГОҲЛАНТИРИШ: {len(chans)} канал топилди, фақат {MAX_CHANNELS} таси олинди.", file=sys.stderr)
     return chans[:MAX_CHANNELS]
 
 
