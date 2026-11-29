@@ -7,19 +7,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Setup Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: 'temurin'
-          java-version: '17'
-
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Build WebView APK
         run: |
-          mkdir -p app/src/main/java/uz/diyorbektv/obhavo app/src/main/res/values
-          sdkmanager "platforms;android-34" "build-tools;34.0.0"
+          mkdir -p app/src/main/java/uz/diyorbektv/obhavo build/classes build/dex
 
           cat << 'EOF' > app/src/main/AndroidManifest.xml
           <?xml version="1.0" encoding="utf-8"?>
@@ -70,20 +60,17 @@ jobs:
           }
           EOF
 
-          AAPT2=$ANDROID_HOME/build-tools/34.0.0/aapt2
-          JAR=$ANDROID_HOME/platforms/android-34/android.jar
-          D8=$ANDROID_HOME/build-tools/34.0.0/d8
-          ZIPALIGN=$ANDROID_HOME/build-tools/34.0.0/zipalign
-          APKSIGNER=$ANDROID_HOME/build-tools/34.0.0/apksigner
+          PLATFORM=$(ls -d $ANDROID_HOME/platforms/android-* | sort -V | tail -n 1)
+          BUILD_TOOLS=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -n 1)
+          JAR="$PLATFORM/android.jar"
 
-          mkdir -p build/classes build/dex
-          javac -source 1.8 -target 1.8 -bootclasspath $JAR -d build/classes app/src/main/java/uz/diyorbektv/obhavo/MainActivity.java
-          $D8 --lib $JAR --output build/dex $(find build/classes -name "*.class")
-          $AAPT2 link -o build/unsigned.apk -I $JAR --manifest app/src/main/AndroidManifest.xml
+          javac -source 1.8 -target 1.8 -bootclasspath "$JAR" -d build/classes app/src/main/java/uz/diyorbektv/obhavo/MainActivity.java
+          "$BUILD_TOOLS/d8" --lib "$JAR" --output build/dex $(find build/classes -name "*.class")
+          "$BUILD_TOOLS/aapt2" link -o build/unsigned.apk -I "$JAR" --manifest app/src/main/AndroidManifest.xml
           cd build/dex && zip -u ../unsigned.apk classes.dex && cd ../..
-          $ZIPALIGN -f 4 build/unsigned.apk build/aligned.apk
+          "$BUILD_TOOLS/zipalign" -f 4 build/unsigned.apk build/aligned.apk
           keytool -genkeypair -v -keystore build/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=DiyorbekTV,O=Android,C=UZ"
-          $APKSIGNER sign --ks build/debug.keystore --ks-pass pass:android --out DiyorbekTV.apk build/aligned.apk
+          "$BUILD_TOOLS/apksigner" sign --ks build/debug.keystore --ks-pass pass:android --out DiyorbekTV.apk build/aligned.apk
 
       - name: Upload Clean APK
         uses: actions/upload-artifact@v4
