@@ -1,0 +1,92 @@
+name: Build Clean APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Build WebView APK
+        run: |
+          mkdir -p app/src/main/java/uz/diyorbektv/obhavo app/src/main/res/values
+          sdkmanager "platforms;android-34" "build-tools;34.0.0"
+
+          cat << 'EOF' > app/src/main/AndroidManifest.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <manifest xmlns:android="http://android.com"
+              package="uz.diyorbektv.obhavo"
+              android:versionCode="1"
+              android:versionName="1.0">
+              <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34" />
+              <uses-permission android:name="android.permission.INTERNET" />
+              <application android:label="DiyorbekTV" android:usesCleartextTraffic="true">
+                  <activity android:name=".MainActivity" android:exported="true"
+                      android:theme="@android:style/Theme.NoTitleBar">
+                      <intent-filter>
+                          <action android:name="android.intent.action.MAIN" />
+                          <category android:name="android.intent.category.LAUNCHER" />
+                      </intent-filter>
+                  </activity>
+              </application>
+          </manifest>
+          EOF
+
+          cat << 'EOF' > app/src/main/java/uz/diyorbektv/obhavo/MainActivity.java
+          package uz.diyorbektv.obhavo;
+          import android.app.Activity;
+          import android.os.Bundle;
+          import android.webkit.WebSettings;
+          import android.webkit.WebView;
+          import android.webkit.WebViewClient;
+
+          public class MainActivity extends Activity {
+              private WebView wv;
+              @Override
+              protected void onCreate(Bundle savedInstanceState) {
+                  super.onCreate(savedInstanceState);
+                  wv = new WebView(this);
+                  WebSettings s = wv.getSettings();
+                  s.setJavaScriptEnabled(true);
+                  s.setDomStorageEnabled(true);
+                  wv.setWebViewClient(new WebViewClient());
+                  wv.loadUrl("https://github.io");
+                  setContentView(wv);
+              }
+              @Override
+              public void onBackPressed() {
+                  if (wv.canGoBack()) wv.goBack();
+                  else super.onBackPressed();
+              }
+          }
+          EOF
+
+          AAPT2=$ANDROID_HOME/build-tools/34.0.0/aapt2
+          JAR=$ANDROID_HOME/platforms/android-34/android.jar
+          D8=$ANDROID_HOME/build-tools/34.0.0/d8
+          ZIPALIGN=$ANDROID_HOME/build-tools/34.0.0/zipalign
+          APKSIGNER=$ANDROID_HOME/build-tools/34.0.0/apksigner
+
+          mkdir -p build/classes build/dex
+          javac -source 1.8 -target 1.8 -bootclasspath $JAR -d build/classes app/src/main/java/uz/diyorbektv/obhavo/MainActivity.java
+          $D8 --lib $JAR --output build/dex $(find build/classes -name "*.class")
+          $AAPT2 link -o build/unsigned.apk -I $JAR --manifest app/src/main/AndroidManifest.xml
+          cd build/dex && zip -u ../unsigned.apk classes.dex && cd ../..
+          $ZIPALIGN -f 4 build/unsigned.apk build/aligned.apk
+          keytool -genkeypair -v -keystore build/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=DiyorbekTV,O=Android,C=UZ"
+          $APKSIGNER sign --ks build/debug.keystore --ks-pass pass:android --out DiyorbekTV.apk build/aligned.apk
+
+      - name: Upload Clean APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: DiyorbekTV-APK
+          path: DiyorbekTV.apk
