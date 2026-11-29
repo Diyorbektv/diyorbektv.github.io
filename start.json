@@ -1,5 +1,5 @@
 {
   "name": "Diyorbek TV",
   "version": "1.0.1",
-  "parameter": "content:https://diyorbektv.github.io/msx/menu.json"
+  "parameter": "menu:https://diyorbektv.github.io/msx/menu.json"
 }
