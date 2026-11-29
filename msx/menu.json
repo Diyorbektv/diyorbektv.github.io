@@ -1,6 +1,6 @@
 {
   "name": "DIYORBEK TV",
-  "version": "1.0.26",
+  "version": "1.0.27",
   "parameter": "menu:https://diyorbektv.github.io/msx/menu.json",
   "background": "https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=1920&q=80",
   "menu": [
@@ -105,7 +105,7 @@
       }
     },
     {
-      "label": "Янгиликлар (6)",
+      "label": "Янгиликлар (8)",
       "data": {
         "pages": [
           {
@@ -158,6 +158,22 @@
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,3,6,1",
+                "title": "7. O'zbekiston 24 (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,3,6,1",
+                "title": "8. UzReport TV (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8"
               }
             ]
           }
@@ -165,7 +181,7 @@
       }
     },
     {
-      "label": "Наука ва Саёхат (2)",
+      "label": "Наука ва Саёхат (3)",
       "data": {
         "pages": [
           {
@@ -186,6 +202,14 @@
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://wildearth-samsungau.amagi.tv/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,1,6,1",
+                "title": "3. O'zbekiston Tarixi (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
               }
             ]
           }
@@ -297,11 +321,11 @@
       }
     },
     {
-      "label": "Kids (2)",
+      "label": "Болалар (4)",
       "data": {
         "pages": [
           {
-            "headline": "Kids — Саҳифа 1",
+            "headline": "Болалар — Саҳифа 1",
             "items": [
               {
                 "type": "button",
@@ -318,6 +342,22 @@
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1007/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,1,6,1",
+                "title": "3. MiMi TV (720p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://fl.biztv.media/MiMiTV_720/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,1,6,1",
+                "title": "4. Sevimli TV (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8"
               }
             ]
           }
@@ -325,11 +365,99 @@
       }
     },
     {
-      "label": "General (14)",
+      "label": "Мусиқа (3)",
       "data": {
         "pages": [
           {
-            "headline": "General — Саҳифа 1",
+            "headline": "Мусиқа — Саҳифа 1",
+            "items": [
+              {
+                "type": "button",
+                "layout": "0,0,6,1",
+                "title": "1. BIZ Music (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,0,6,1",
+                "title": "2. FTV (Uzbekistan) (576p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1018/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,1,6,1",
+                "title": "3. Muz TV Uzbekistan (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Кўнгилочар (5)",
+      "data": {
+        "pages": [
+          {
+            "headline": "Кўнгилочар — Саҳифа 1",
+            "items": [
+              {
+                "type": "button",
+                "layout": "0,0,6,1",
+                "title": "1. BIZ TV (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,0,6,1",
+                "title": "2. Cheksiz TV",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,1,6,1",
+                "title": "3. Makon TV (576i)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,1,6,1",
+                "title": "4. MY5 (576p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,1",
+                "title": "5. Zo'r TV (576p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Умумий (14)",
+      "data": {
+        "pages": [
+          {
+            "headline": "Умумий — Саҳифа 1",
             "items": [
               {
                 "type": "button",
@@ -430,7 +558,7 @@
             ]
           },
           {
-            "headline": "General — Саҳифа 2",
+            "headline": "Умумий — Саҳифа 2",
             "items": [
               {
                 "type": "button",
@@ -454,39 +582,11 @@
       }
     },
     {
-      "label": "Music (2)",
+      "label": "Спорт (2)",
       "data": {
         "pages": [
           {
-            "headline": "Music — Саҳифа 1",
-            "items": [
-              {
-                "type": "button",
-                "layout": "0,0,6,1",
-                "title": "1. FTV (Uzbekistan) (576p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1018/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,0,6,1",
-                "title": "2. Muz TV Uzbekistan (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "label": "Sports (2)",
-      "data": {
-        "pages": [
-          {
-            "headline": "Sports — Саҳифа 1",
+            "headline": "Спорт — Саҳифа 1",
             "items": [
               {
                 "type": "button",
@@ -510,11 +610,11 @@
       }
     },
     {
-      "label": "Movies (1)",
+      "label": "Кино (1)",
       "data": {
         "pages": [
           {
-            "headline": "Movies — Саҳифа 1",
+            "headline": "Кино — Саҳифа 1",
             "items": [
               {
                 "type": "button",
@@ -530,11 +630,11 @@
       }
     },
     {
-      "label": "Undefined (1)",
+      "label": "Бошқа (1)",
       "data": {
         "pages": [
           {
-            "headline": "Undefined — Саҳифа 1",
+            "headline": "Бошқа — Саҳифа 1",
             "items": [
               {
                 "type": "button",
@@ -550,123 +650,7 @@
       }
     },
     {
-      "label": "Entertainment (2)",
-      "data": {
-        "pages": [
-          {
-            "headline": "Entertainment — Саҳифа 1",
-            "items": [
-              {
-                "type": "button",
-                "layout": "0,0,6,1",
-                "title": "1. Makon TV (576i)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,0,6,1",
-                "title": "2. MY5 (576p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "label": "News (2)",
-      "data": {
-        "pages": [
-          {
-            "headline": "News — Саҳифа 1",
-            "items": [
-              {
-                "type": "button",
-                "layout": "0,0,6,1",
-                "title": "1. O'zbekiston 24 (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,0,6,1",
-                "title": "2. UzReport TV (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "label": "Documentary (1)",
-      "data": {
-        "pages": [
-          {
-            "headline": "Documentary — Саҳифа 1",
-            "items": [
-              {
-                "type": "button",
-                "layout": "0,0,6,1",
-                "title": "1. O'zbekiston Tarixi (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "label": "Family (1)",
-      "data": {
-        "pages": [
-          {
-            "headline": "Family — Саҳифа 1",
-            "items": [
-              {
-                "type": "button",
-                "layout": "0,0,6,1",
-                "title": "1. Sevimli TV (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "label": "Entertainment;Music (1)",
-      "data": {
-        "pages": [
-          {
-            "headline": "Entertainment;Music — Саҳифа 1",
-            "items": [
-              {
-                "type": "button",
-                "layout": "0,0,6,1",
-                "title": "1. Zo'r TV (576p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "label": "Барчаси А-Я (50)",
+      "label": "Барчаси А-Я (54)",
       "data": {
         "pages": [
           {
@@ -731,42 +715,42 @@
               {
                 "type": "button",
                 "layout": "6,3,6,1",
-                "title": "8. Bloomberg TV (Америка)",
+                "title": "8. BIZ Music (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,4,6,1",
+                "title": "9. BIZ TV (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,4,6,1",
+                "title": "10. Bloomberg TV (Америка)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,4,6,1",
-                "title": "9. Bolajon (576p)",
+                "layout": "0,5,6,1",
+                "title": "11. Bolajon (576p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1007/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,4,6,1",
-                "title": "10. Bon Appetit",
+                "layout": "6,5,6,1",
+                "title": "12. Bon Appetit",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://bonappetit-samsung.amagi.tv/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "0,5,6,1",
-                "title": "11. CBS News (Америка)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,5,6,1",
-                "title": "12. CCTV-4 (Хитой)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://cctv4-hls.akamaized.net/hls/live/2018508/cctv4/master.m3u8"
               }
             ]
           },
@@ -776,98 +760,98 @@
               {
                 "type": "button",
                 "layout": "0,0,6,1",
-                "title": "13. CGTN Русский (Хитой)",
+                "title": "13. CBS News (Америка)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,0,6,1",
+                "title": "14. CCTV-4 (Хитой)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://cctv4-hls.akamaized.net/hls/live/2018508/cctv4/master.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,1,6,1",
+                "title": "15. CGTN Русский (Хитой)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://live-rus.cgtn.com/1000r/prog_index.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,0,6,1",
-                "title": "14. Dasturxon TV (576p)",
+                "layout": "6,1,6,1",
+                "title": "16. Cheksiz TV",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,1",
+                "title": "17. Dasturxon TV (576p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,1,6,1",
-                "title": "15. Dunyo bo'ylab (1080p)",
+                "layout": "6,2,6,1",
+                "title": "18. Dunyo bo'ylab (1080p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,1,6,1",
-                "title": "16. DW English",
+                "layout": "0,3,6,1",
+                "title": "19. DW English",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,2,6,1",
-                "title": "17. Euronews Русский",
+                "layout": "6,3,6,1",
+                "title": "20. Euronews Русский",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://rakuten-euronews-1-ru.samsung.wurl.tv/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,2,6,1",
-                "title": "18. Farg'ona MTRK (1080p)",
+                "layout": "0,4,6,1",
+                "title": "21. Farg'ona MTRK (1080p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,3,6,1",
-                "title": "19. France 24",
+                "layout": "6,4,6,1",
+                "title": "22. France 24",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,3,6,1",
-                "title": "20. FTV (Uzbekistan) (576p)",
+                "layout": "0,5,6,1",
+                "title": "23. FTV (Uzbekistan) (576p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1018/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,4,6,1",
-                "title": "21. Futbol TV (1080p)",
+                "layout": "6,5,6,1",
+                "title": "24. Futbol TV (1080p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,4,6,1",
-                "title": "22. Kinoteatr (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "0,5,6,1",
-                "title": "23. Madaniyat va ma'rifat (576p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,5,6,1",
-                "title": "24. Mahalla (576p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8"
               }
             ]
           },
@@ -877,98 +861,98 @@
               {
                 "type": "button",
                 "layout": "0,0,6,1",
-                "title": "25. Makon TV (576i)",
+                "title": "25. Kinoteatr (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,0,6,1",
+                "title": "26. Madaniyat va ma'rifat (576p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,1,6,1",
+                "title": "27. Mahalla (576p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,1,6,1",
+                "title": "28. Makon TV (576i)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,0,6,1",
-                "title": "26. Milliy (1080p)",
+                "layout": "0,2,6,1",
+                "title": "29. Milliy (1080p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,1,6,1",
-                "title": "27. Muz TV Uzbekistan (1080p)",
+                "layout": "6,2,6,1",
+                "title": "30. MiMi TV (720p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://fl.biztv.media/MiMiTV_720/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,3,6,1",
+                "title": "31. Muz TV Uzbekistan (1080p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,1,6,1",
-                "title": "28. MY5 (576p)",
+                "layout": "6,3,6,1",
+                "title": "32. MY5 (576p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,2,6,1",
-                "title": "29. NASA TV",
+                "layout": "0,4,6,1",
+                "title": "33. NASA TV",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,2,6,1",
-                "title": "30. Navo (576p)",
+                "layout": "6,4,6,1",
+                "title": "34. Navo (576p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,3,6,1",
-                "title": "31. Navoiy MTRK (576i)",
+                "layout": "0,5,6,1",
+                "title": "35. Navoiy MTRK (576i)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,3,6,1",
-                "title": "32. NHK World (Япония)",
+                "layout": "6,5,6,1",
+                "title": "36. NHK World (Япония)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "0,4,6,1",
-                "title": "33. Nurafshon TV (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,4,6,1",
-                "title": "34. O'zbekiston (576p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "0,5,6,1",
-                "title": "35. O'zbekiston 24 (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,5,6,1",
-                "title": "36. O'zbekiston Tarixi (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
               }
             ]
           },
@@ -978,98 +962,98 @@
               {
                 "type": "button",
                 "layout": "0,0,6,1",
-                "title": "37. Qaraqalpaqstan (720p)",
+                "title": "37. Nurafshon TV (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,0,6,1",
+                "title": "38. O'zbekiston (576p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,1,6,1",
+                "title": "39. O'zbekiston 24 (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,1,6,1",
+                "title": "40. O'zbekiston Tarixi (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,1",
+                "title": "41. Qaraqalpaqstan (720p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1467/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,0,6,1",
-                "title": "38. Renessans TV (576p)",
+                "layout": "6,2,6,1",
+                "title": "42. Renessans TV (576p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,1,6,1",
-                "title": "39. Sevimli TV (1080p)",
+                "layout": "0,3,6,1",
+                "title": "43. Sevimli TV (1080p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,1,6,1",
-                "title": "40. Sport (Uzbekistan) (1080p)",
+                "layout": "6,3,6,1",
+                "title": "44. Sport (Uzbekistan) (1080p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,2,6,1",
-                "title": "41. Taraqqiyot TV (1080p)",
+                "layout": "0,4,6,1",
+                "title": "45. Taraqqiyot TV (1080p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,2,6,1",
-                "title": "42. Tastemade",
+                "layout": "6,4,6,1",
+                "title": "46. Tastemade",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://tastemade-int16-samsung.amagi.tv/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "0,3,6,1",
-                "title": "43. Toshkent (576p)",
+                "layout": "0,5,6,1",
+                "title": "47. Toshkent (576p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,3,6,1",
-                "title": "44. UzReport TV (1080p)",
+                "layout": "6,5,6,1",
+                "title": "48. UzReport TV (1080p)",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "0,4,6,1",
-                "title": "45. WildEarth Safari",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://wildearth-samsungau.amagi.tv/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,4,6,1",
-                "title": "46. Yoshlar (1080p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "0,5,6,1",
-                "title": "47. Zo'r TV (576p)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8"
-              },
-              {
-                "type": "button",
-                "layout": "6,5,6,1",
-                "title": "48. Мадина ТВ (24/7)",
-                "alignment": "left",
-                "color": "msx-glass",
-                "action": "video:https://win.holol.com/live/sunnah/playlist.m3u8"
               }
             ]
           },
@@ -1079,15 +1063,47 @@
               {
                 "type": "button",
                 "layout": "0,0,6,1",
-                "title": "49. Макка ТВ",
+                "title": "49. WildEarth Safari",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://wildearth-samsungau.amagi.tv/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,0,6,1",
+                "title": "50. Yoshlar (1080p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,1,6,1",
+                "title": "51. Zo'r TV (576p)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "6,1,6,1",
+                "title": "52. Мадина ТВ (24/7)",
+                "alignment": "left",
+                "color": "msx-glass",
+                "action": "video:https://win.holol.com/live/sunnah/playlist.m3u8"
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,1",
+                "title": "53. Макка ТВ",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://win.holol.com/live/quran/playlist.m3u8"
               },
               {
                 "type": "button",
-                "layout": "6,0,6,1",
-                "title": "50. РБК ТВ",
+                "layout": "6,2,6,1",
+                "title": "54. РБК ТВ",
                 "alignment": "left",
                 "color": "msx-glass",
                 "action": "video:https://online-video.rbc.ru/online/rbctv_480p/index.m3u8"
