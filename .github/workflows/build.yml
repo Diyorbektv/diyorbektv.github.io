@@ -1,0 +1,138 @@
+name: Build UY-13 3D Models APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_code:
+        description: 'Versiya raqami (har yangilaganda 1 taga oshiring: 5, 6, 7...)'
+        required: true
+        default: '5'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow || python3 -m pip install --quiet --break-system-packages pillow
+
+      - name: Download Three.js, GLTFLoader & Real 3D Models (.GLB)
+        run: |
+          mkdir -p app/src/main/assets
+          cp index.html app/src/main/assets/index.html
+          curl -sL https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js -o app/src/main/assets/three.min.js
+          curl -sL https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js -o app/src/main/assets/GLTFLoader.js
+          curl -sL https://raw.githubusercontent.com/mrdoob/three.js/r128/examples/models/gltf/Soldier.glb -o app/src/main/assets/soldier.glb
+          curl -sL https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Models/master/2.0/CesiumMilkTruck/glTF-Binary/CesiumMilkTruck.glb -o app/src/main/assets/car.glb
+
+      - name: Restore or Create Persistent Keystore
+        uses: actions/cache@v4
+        with:
+          path: persistent_keystore.jks
+          key: battle-royale-3d-signing-key-v1
+
+      - name: Build & Sign UY-13 APK
+        env:
+          VER_CODE: ${{ github.event.inputs.version_code }}
+        run: |
+          python3 - << 'PY'
+          import os
+          from PIL import Image, ImageDraw, ImageFont
+
+          os.makedirs("app/src/main/java/uz/diyorbektv/br3d", exist_ok=True)
+          os.makedirs("app/src/main/res/drawable", exist_ok=True)
+          os.makedirs("build/classes", exist_ok=True)
+          os.makedirs("build/dex", exist_ok=True)
+
+          if os.path.exists("icon.png"):
+              im = Image.open("icon.png").convert("RGB").resize((192, 192))
+              im.save("app/src/main/res/drawable/icon.png")
+          else:
+              def get_font(size):
+                  for p in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                            "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"):
+                      if os.path.exists(p): return ImageFont.truetype(p, size)
+                  return ImageFont.load_default()
+              icon = Image.new("RGB", (192, 192), (5, 8, 17))
+              d = ImageDraw.Draw(icon)
+              d.rectangle([0, 176, 192, 192], fill=(56, 189, 248))
+              d.text((22, 62), "UY-13", font=get_font(48), fill=(255, 255, 255))
+              icon.save("app/src/main/res/drawable/icon.png")
+
+          vcode = os.environ.get("VER_CODE", "5")
+          manifest = f'''<?xml version="1.0" encoding="utf-8"?>
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+              package="uz.diyorbektv.br3d"
+              android:versionCode="{vcode}"
+              android:versionName="1.{vcode}">
+              <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34" />
+              <application android:label="UY-13"
+                  android:icon="@drawable/icon"
+                  android:hardwareAccelerated="true">
+                  <activity android:name=".MainActivity" android:exported="true"
+                      android:screenOrientation="landscape"
+                      android:configChanges="orientation|screenSize|keyboardHidden"
+                      android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+                      <intent-filter>
+                          <action android:name="android.intent.action.MAIN" />
+                          <category android:name="android.intent.category.LAUNCHER" />
+                      </intent-filter>
+                  </activity>
+              </application>
+          </manifest>'''
+
+          java_code = '''package uz.diyorbektv.br3d;
+          import android.app.Activity;
+          import android.os.Bundle;
+          import android.view.View;
+          import android.webkit.WebSettings;
+          import android.webkit.WebView;
+
+          public class MainActivity extends Activity {
+              @Override
+              protected void onCreate(Bundle savedInstanceState) {
+                  super.onCreate(savedInstanceState);
+                  WebView wv = new WebView(this);
+                  wv.setBackgroundColor(0xFF050811);
+                  WebSettings s = wv.getSettings();
+                  s.setJavaScriptEnabled(true);
+                  s.setDomStorageEnabled(true);
+                  s.setAllowFileAccess(true);
+                  s.setAllowFileAccessFromFileURLs(true);
+                  s.setAllowUniversalAccessFromFileURLs(true);
+                  s.setMediaPlaybackRequiresUserGesture(false);
+                  wv.loadUrl("file:///android_asset/index.html");
+                  setContentView(wv);
+                  getWindow().getDecorView().setSystemUiVisibility(
+                      View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
+              }
+          }'''
+
+          with open("app/src/main/AndroidManifest.xml", "w") as f: f.write(manifest.strip())
+          with open("app/src/main/java/uz/diyorbektv/br3d/MainActivity.java", "w") as f: f.write(java_code.strip())
+          PY
+
+          PLATFORM=$(ls -d $ANDROID_HOME/platforms/android-* | sort -V | tail -n 1)
+          BUILD_TOOLS=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -n 1)
+          JAR="$PLATFORM/android.jar"
+
+          javac -source 1.8 -target 1.8 -bootclasspath "$JAR" -d build/classes app/src/main/java/uz/diyorbektv/br3d/MainActivity.java
+          "$BUILD_TOOLS/d8" --lib "$JAR" --output build/dex $(find build/classes -name "*.class")
+          "$BUILD_TOOLS/aapt2" compile --dir app/src/main/res -o build/res.zip
+          "$BUILD_TOOLS/aapt2" link -o build/unsigned.apk -I "$JAR" --manifest app/src/main/AndroidManifest.xml -A app/src/main/assets -R build/res.zip
+          cd build/dex && zip -u ../unsigned.apk classes.dex && cd ../..
+          "$BUILD_TOOLS/zipalign" -f 4 build/unsigned.apk build/aligned.apk
+
+          if [ ! -f persistent_keystore.jks ]; then
+            keytool -genkeypair -v -keystore persistent_keystore.jks -storepass diyorbek123 -alias br3dkey -keypass diyorbek123 -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=DiyorbekTV,O=Game,C=UZ"
+          fi
+
+          "$BUILD_TOOLS/apksigner" sign --ks persistent_keystore.jks --ks-pass pass:diyorbek123 --out UY-13.apk build/aligned.apk
+
+      - name: Upload UY-13 APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: UY-13-3D-Models-v${{ github.event.inputs.version_code }}
+          path: UY-13.apk
