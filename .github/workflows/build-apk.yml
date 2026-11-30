@@ -1,0 +1,142 @@
+name: Build Clean APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow || python3 -m pip install --quiet --break-system-packages pillow
+
+      - name: Build WebView APK
+        run: |
+          python3 - << 'PY'
+          import os
+          from PIL import Image, ImageDraw, ImageFont
+
+          os.makedirs("app/src/main/java/uz/diyorbektv/obhavo", exist_ok=True)
+          os.makedirs("app/src/main/res/drawable", exist_ok=True)
+          os.makedirs("build/classes", exist_ok=True)
+          os.makedirs("build/dex", exist_ok=True)
+
+          # Android TV баннери (320x180) ва илованинг иконкаси (192x192)
+          def get_font(size):
+              for p in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"):
+                  if os.path.exists(p):
+                      return ImageFont.truetype(p, size)
+              return ImageFont.load_default()
+
+          def centered(draw, w, y, text, font, fill):
+              box = draw.textbbox((0, 0), text, font=font)
+              draw.text(((w - (box[2] - box[0])) // 2 - box[0], y), text, font=font, fill=fill)
+
+          banner = Image.new("RGB", (320, 180), (15, 23, 42))
+          d = ImageDraw.Draw(banner)
+          d.rectangle([0, 168, 320, 180], fill=(37, 99, 235))
+          centered(d, 320, 50, "DIYORBEK TV", get_font(34), (255, 255, 255))
+          centered(d, 320, 105, "Ob-havo", get_font(24), (147, 197, 253))
+          banner.save("app/src/main/res/drawable/banner.png")
+
+          icon = Image.new("RGB", (192, 192), (15, 23, 42))
+          d = ImageDraw.Draw(icon)
+          d.rectangle([0, 176, 192, 192], fill=(37, 99, 235))
+          centered(d, 192, 40, "D", get_font(96), (255, 255, 255))
+          icon.save("app/src/main/res/drawable/icon.png")
+
+          manifest = '''<?xml version="1.0" encoding="utf-8"?>
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+              package="uz.diyorbektv.obhavo"
+              android:versionCode="1"
+              android:versionName="1.0">
+              <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34" />
+              <uses-permission android:name="android.permission.INTERNET" />
+              <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+              <uses-feature android:name="android.software.leanback" android:required="false" />
+              <application android:label="DiyorbekTV"
+                  android:icon="@drawable/icon"
+                  android:banner="@drawable/banner"
+                  android:usesCleartextTraffic="true">
+                  <activity android:name=".MainActivity" android:exported="true"
+                      android:configChanges="orientation|screenSize|keyboardHidden|keyboard|navigation"
+                      android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+                      <intent-filter>
+                          <action android:name="android.intent.action.MAIN" />
+                          <category android:name="android.intent.category.LAUNCHER" />
+                          <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+                      </intent-filter>
+                  </activity>
+              </application>
+          </manifest>'''
+
+          java_code = '''package uz.diyorbektv.obhavo;
+          import android.app.Activity;
+          import android.os.Bundle;
+          import android.view.View;
+          import android.webkit.WebSettings;
+          import android.webkit.WebView;
+          import android.webkit.WebViewClient;
+
+          public class MainActivity extends Activity {
+              private WebView wv;
+              @Override
+              protected void onCreate(Bundle savedInstanceState) {
+                  super.onCreate(savedInstanceState);
+                  wv = new WebView(this);
+                  wv.setBackgroundColor(0xFF000000);
+                  wv.setFocusable(true);
+                  wv.setFocusableInTouchMode(true);
+                  WebSettings s = wv.getSettings();
+                  s.setJavaScriptEnabled(true);
+                  s.setDomStorageEnabled(true);
+                  s.setMediaPlaybackRequiresUserGesture(false);
+                  wv.setWebViewClient(new WebViewClient());
+                  wv.loadUrl("https://diyorbektv.github.io/obhavo.html");
+                  setContentView(wv);
+                  wv.requestFocus();
+                  hideSystemUi();
+              }
+              private void hideSystemUi() {
+                  getWindow().getDecorView().setSystemUiVisibility(
+                      View.SYSTEM_UI_FLAG_FULLSCREEN
+                      | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
+                      | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
+              }
+              @Override
+              public void onWindowFocusChanged(boolean hasFocus) {
+                  super.onWindowFocusChanged(hasFocus);
+                  if (hasFocus) hideSystemUi();
+              }
+              @Override
+              public void onBackPressed() {
+                  if (wv.canGoBack()) wv.goBack();
+                  else super.onBackPressed();
+              }
+          }'''
+
+          with open("app/src/main/AndroidManifest.xml", "w", encoding="utf-8") as f:
+              f.write(manifest.strip())
+          with open("app/src/main/java/uz/diyorbektv/obhavo/MainActivity.java", "w", encoding="utf-8") as f:
+              f.write(java_code.strip())
+          PY
+
+          PLATFORM=$(ls -d $ANDROID_HOME/platforms/android-* | sort -V | tail -n 1)
+          BUILD_TOOLS=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -n 1)
+          JAR="$PLATFORM/android.jar"
+
+          javac -source 1.8 -target 1.8 -bootclasspath "$JAR" -d build/classes app/src/main/java/uz/diyorbektv/obhavo/MainActivity.java
+          "$BUILD_TOOLS/d8" --lib "$JAR" --output build/dex $(find build/classes -name "*.class")
+          "$BUILD_TOOLS/aapt2" compile --dir app/src/main/res -o build/res.zip
+          "$BUILD_TOOLS/aapt2" link -o build/unsigned.apk -I "$JAR" --manifest app/src/main/AndroidManifest.xml -R build/res.zip
+          cd build/dex && zip -u ../unsigned.apk classes.dex && cd ../..
+          "$BUILD_TOOLS/zipalign" -f 4 build/unsigned.apk build/aligned.apk
+          keytool -genkeypair -v -keystore build/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=DiyorbekTV,O=Android,C=UZ"
+          "$BUILD_TOOLS/apksigner" sign --ks build/debug.keystore --ks-pass pass:android --out DiyorbekTV.apk build/aligned.apk
+
+      - name: Upload Clean APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: DiyorbekTV-APK
+          path: DiyorbekTV.apk
