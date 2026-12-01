@@ -154,3 +154,24 @@ def main():
 
 if __name__ == "__main__":
     main()
+    folders = OrderedDict([
+        ("Ўзбек ТВ", clean_list(uz)),
+        ("Рус ТВ", clean_list(ru)[:50]),
+        ("Украина ТВ", clean_list(ua)),
+        ("Спорт", clean_list(st + ft)[:50]),
+        ("YouTube", yt),
+    ])
+
+    menu = [{"type": "button", "icon": "folder", "label": big(f"{t} ({len(i)})"), "data": page(t, i)} for t, i in folders.items() if i]
+    res = {"type": "menu", "headline": big("DIYORBEK TV"), "background": BG, "menu": menu}
+    if LOGO:
+        res["logo"] = LOGO
+
+    os.makedirs("msx", exist_ok=True)
+    with open("msx/menu.json", "w", encoding="utf-8") as f:
+        json.dump(res, f, ensure_ascii=False, indent=2)
+    print("Тайёр:", len(seen))
+
+
+if __name__ == "__main__":
+    main()
