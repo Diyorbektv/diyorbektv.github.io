@@ -250,7 +250,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Спорт (41)}",
+      "label": "{col:msx-white}{txt:msx-large:Спорт (40)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Спорт}",
@@ -339,10 +339,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Match! Premier (576p)}",
             "action": "video:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Match! Ultra (1080p)}",
-            "action": "video:http://31.148.5.241/kanal_3/index.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Match! Ultra (576p)}",
