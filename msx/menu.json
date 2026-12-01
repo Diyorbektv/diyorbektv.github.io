@@ -1,26 +1,48 @@
 {
   "type": "menu",
   "name": "DIYORBEK TV",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "headline": "DIYORBEK TV",
   "background": "https://diyorbektv.github.io/msx/bg.png",
   "menu": [
     {
+      "type": "button",
       "icon": "live-tv",
-      "label": "Ўзбек ТВ (39)",
+      "label": "Ўзбек ТВ (38)",
       "data": "content:https://diyorbektv.github.io/msx/uzbek.json"
     },
     {
+      "type": "button",
       "icon": "sports-soccer",
-      "label": "Setanta Спорт (6)",
+      "label": "Setanta Спорт (40)",
       "data": "content:https://diyorbektv.github.io/msx/setanta.json"
     },
     {
+      "type": "button",
       "icon": "tv",
       "label": "Рус ТВ (180)",
       "data": "content:https://diyorbektv.github.io/msx/russian.json"
     },
     {
+      "type": "button",
+      "icon": "tv",
+      "label": "Украина ТВ (80)",
+      "data": "content:https://diyorbektv.github.io/msx/ukrainian.json"
+    },
+    {
+      "type": "button",
+      "icon": "article",
+      "label": "Янгиликлар (24)",
+      "data": "content:https://diyorbektv.github.io/msx/yt_news.json"
+    },
+    {
+      "type": "button",
+      "icon": "sports-soccer",
+      "label": "Футбол янгиликлари (40)",
+      "data": "content:https://diyorbektv.github.io/msx/yt_football.json"
+    },
+    {
+      "type": "button",
       "icon": "search",
       "label": "Қидирув",
       "data": "content:https://diyorbektv.github.io/msx/search.json"
