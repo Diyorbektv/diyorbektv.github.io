@@ -834,46 +834,46 @@
           "id": "c76",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "76. 5 minut tishiny (1080p)",
-          "alignment": "left",
-          "color": "msx-glass",
-          "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8"
-        },
-        {
-          "id": "c77",
-          "type": "button",
-          "layout": "0,3,6,1",
-          "title": "77. 360° (1080p)",
+          "title": "76. 360° (1080p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
         },
         {
-          "id": "c78",
+          "id": "c77",
           "type": "button",
-          "layout": "6,3,6,1",
-          "title": "78. 360° Новости (1080p)",
+          "layout": "0,3,6,1",
+          "title": "77. 360° Новости (1080p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
         },
         {
-          "id": "c79",
+          "id": "c78",
           "type": "button",
-          "layout": "0,4,6,1",
-          "title": "79. 365 days TV (576p)",
+          "layout": "6,3,6,1",
+          "title": "78. 365 days TV (576p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:http://stream.mcquack.net/70/index.m3u8"
         },
         {
-          "id": "c80",
+          "id": "c79",
           "type": "button",
-          "layout": "6,4,6,1",
-          "title": "80. .black (576p)",
+          "layout": "0,4,6,1",
+          "title": "79. .black (576p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:http://stream.mcquack.net/263/index.m3u8"
+        },
+        {
+          "id": "c80",
+          "type": "button",
+          "layout": "6,4,6,1",
+          "title": "80. .red HD (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://178.134.1.158:8081/red/index.m3u8"
         },
         {
           "type": "button",
@@ -900,73 +900,73 @@
           "id": "c81",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "81. .red HD (1080p)",
-          "alignment": "left",
-          "color": "msx-glass",
-          "action": "video:http://178.134.1.158:8081/red/index.m3u8"
-        },
-        {
-          "id": "c82",
-          "type": "button",
-          "layout": "6,0,6,1",
-          "title": "82. AIST TV (576p)",
+          "title": "81. AIST TV (576p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:http://194.143.148.28:8080/Aist/index.m3u8"
         },
         {
-          "id": "c83",
+          "id": "c82",
           "type": "button",
-          "layout": "0,1,6,1",
-          "title": "83. Amedia Hit (1080p)",
+          "layout": "6,0,6,1",
+          "title": "82. Amedia Hit (1080p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:http://stream.mcquack.net/162/index.m3u8"
         },
         {
-          "id": "c84",
+          "id": "c83",
           "type": "button",
-          "layout": "6,1,6,1",
-          "title": "84. Animal Planet (1080p)",
+          "layout": "0,1,6,1",
+          "title": "83. Animal Planet (1080p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:http://stream.mcquack.net/114/index.m3u8"
         },
         {
-          "id": "c85",
+          "id": "c84",
           "type": "button",
-          "layout": "0,2,6,1",
-          "title": "85. Arsenal (576p)",
+          "layout": "6,1,6,1",
+          "title": "84. Arsenal (576p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
         },
         {
-          "id": "c86",
+          "id": "c85",
           "type": "button",
-          "layout": "6,2,6,1",
-          "title": "86. ART (576p)",
+          "layout": "0,2,6,1",
+          "title": "85. ART (576p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:http://89.104.114.24:8080/art/index.m3u8"
         },
         {
-          "id": "c87",
+          "id": "c86",
           "type": "button",
-          "layout": "0,3,6,1",
-          "title": "87. Auto Plus (1080p)",
+          "layout": "6,2,6,1",
+          "title": "86. Auto Plus (1080p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8"
         },
         {
-          "id": "c88",
+          "id": "c87",
           "type": "button",
-          "layout": "6,3,6,1",
-          "title": "88. Baby Time (576p)",
+          "layout": "0,3,6,1",
+          "title": "87. Baby Time (576p)",
           "alignment": "left",
           "color": "msx-glass",
           "action": "video:http://178.134.1.158:8081/babytime/index.m3u8"
+        },
+        {
+          "id": "c88",
+          "type": "button",
+          "layout": "6,3,6,1",
+          "title": "88. Balabol (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://cdn-dvr.ntv.ru/Balabol/index.m3u8"
         },
         {
           "id": "c89",
@@ -1473,73 +1473,73 @@
           "id": "c133",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "133. Food Network (1080p)",
+          "title": "133. FON TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/298/index.m3u8"
+          "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8"
         },
         {
           "id": "c134",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "134. FoodTime (1080p)",
+          "title": "134. Food Network (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/216/index.m3u8"
+          "action": "video:http://stream.mcquack.net/298/index.m3u8"
         },
         {
           "id": "c135",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "135. Fox (576p)",
+          "title": "135. FoodTime (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/182/index.m3u8"
+          "action": "video:http://stream.mcquack.net/216/index.m3u8"
         },
         {
           "id": "c136",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "136. Fox Life (576p)",
+          "title": "136. Fox (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/129/index.m3u8"
+          "action": "video:http://stream.mcquack.net/182/index.m3u8"
         },
         {
           "id": "c137",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "137. Friday! (576p)",
+          "title": "137. Fox Life (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://31.148.5.241/kanal_16/index.m3u8"
+          "action": "video:http://stream.mcquack.net/129/index.m3u8"
         },
         {
           "id": "c138",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "138. Friday! International Kazakhstan (576p)",
+          "title": "138. Friday! (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv"
+          "action": "video:http://31.148.5.241/kanal_16/index.m3u8"
         },
         {
           "id": "c139",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "139. Groznyj (720p)",
+          "title": "139. Friday! International Kazakhstan (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8"
+          "action": "video:https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c140",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "140. Gulli Girl (720p)",
+          "title": "140. Groznyj (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8"
+          "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8"
         },
         {
           "type": "button",
@@ -1566,91 +1566,91 @@
           "id": "c141",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "141. Hit HD (1080p)",
+          "title": "141. Gulli Girl (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/363/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c142",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "142. Home 4K",
+          "title": "142. Hit HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8"
+          "action": "video:http://stream.mcquack.net/363/index.m3u8"
         },
         {
           "id": "c143",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "143. Horoshee Kino (720p)",
+          "title": "143. Home 4K",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8"
+          "action": "video:http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8"
         },
         {
           "id": "c144",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "144. India (576p)",
+          "title": "144. Horoshee Kino (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/india/mono.m3u8?token=onlinetv"
+          "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8"
         },
         {
           "id": "c145",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "145. Indiyskoye Kino (1080p)",
+          "title": "145. India (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8"
+          "action": "video:https://fs.uplink.kz/india/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c146",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "146. Insayt TV (2160p)",
+          "title": "146. Indiyskoye Kino (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c147",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "147. Investigation Discovery (1080p)",
+          "title": "147. Insayt TV (2160p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/205/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c148",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "148. Istoki (1080p)",
+          "title": "148. Investigation Discovery (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://istoki.tv/live/stream1/playlist.m3u8"
+          "action": "video:http://stream.mcquack.net/205/index.m3u8"
         },
         {
           "id": "c149",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "149. Kapitan Fantastika (1080p)",
+          "title": "149. Istoki (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/144/index.m3u8"
+          "action": "video:https://istoki.tv/live/stream1/playlist.m3u8"
         },
         {
           "id": "c150",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "150. KHL Prime (1080p)",
+          "title": "150. Kapitan Fantastika (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/178/index.m3u8"
+          "action": "video:http://stream.mcquack.net/144/index.m3u8"
         },
         {
           "type": "button",
@@ -1677,91 +1677,91 @@
           "id": "c151",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "151. Kino TV SD (576p)",
+          "title": "151. KHL Prime (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/221/index.m3u8"
+          "action": "video:http://stream.mcquack.net/178/index.m3u8"
         },
         {
           "id": "c152",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "152. KinoHit (1080p)",
+          "title": "152. Kino TV SD (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8"
+          "action": "video:http://stream.mcquack.net/221/index.m3u8"
         },
         {
           "id": "c153",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "153. Kinomix (576p)",
+          "title": "153. KinoHit (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://93.170.254.17/Kinomiks/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c154",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "154. Kinopokaz (1080p)",
+          "title": "154. Kinomix (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8"
+          "action": "video:http://93.170.254.17/Kinomiks/index.m3u8"
         },
         {
           "id": "c155",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "155. Kinopremyera HD (1080p)",
+          "title": "155. Kinopokaz (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv"
+          "action": "video:https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c156",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "156. Kinosvidanie (1080p)",
+          "title": "156. Kinopremyera HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8"
+          "action": "video:https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c157",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "157. Klukva TV (1080p)",
+          "title": "157. Kinosvidanie (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c158",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "158. Komediynoe HD (1080p)",
+          "title": "158. Klukva TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/74/index.m3u8"
+          "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8"
         },
         {
           "id": "c159",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "159. Kuhnya (576p)",
+          "title": "159. Komediynoe HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/179/index.m3u8"
+          "action": "video:http://stream.mcquack.net/74/index.m3u8"
         },
         {
           "id": "c160",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "160. Kulinar TV (576p)",
+          "title": "160. Kongress TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://api.alpaca.t62a.com/hls/9110/stream0.m3u8"
+          "action": "video:https://live-3.otcnet.ru/congresstv/index.m3u8"
         },
         {
           "type": "button",
@@ -1788,91 +1788,91 @@
           "id": "c161",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "161. Lapki Live (576p)",
+          "title": "161. Kuhnya (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv"
+          "action": "video:http://stream.mcquack.net/179/index.m3u8"
         },
         {
           "id": "c162",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "162. Law TV (1080p)",
+          "title": "162. Kulinar TV (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/406/index.m3u8"
+          "action": "video:https://api.alpaca.t62a.com/hls/9110/stream0.m3u8"
         },
         {
           "id": "c163",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "163. Maidan (720p)",
+          "title": "163. Lapki Live (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8"
+          "action": "video:https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c164",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "164. Match! Arena (576p)",
+          "title": "164. Law TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/163/index.m3u8"
+          "action": "video:http://stream.mcquack.net/406/index.m3u8"
         },
         {
           "id": "c165",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "165. Match! Boets (576p)",
+          "title": "165. Maidan (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/112/index.m3u8"
+          "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8"
         },
         {
           "id": "c166",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "166. Match! Igra (576p)",
+          "title": "166. Match! Arena (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/188/index.m3u8"
+          "action": "video:http://stream.mcquack.net/163/index.m3u8"
         },
         {
           "id": "c167",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "167. Match! Planeta (576p)",
+          "title": "167. Match! Boets (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv"
+          "action": "video:http://stream.mcquack.net/112/index.m3u8"
         },
         {
           "id": "c168",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "168. Match! Premier (576p)",
+          "title": "168. Match! Igra (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
+          "action": "video:http://stream.mcquack.net/188/index.m3u8"
         },
         {
           "id": "c169",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "169. Match! Ultra (1080p)",
+          "title": "169. Match! Planeta (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://31.148.5.241/kanal_3/index.m3u8"
+          "action": "video:https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c170",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "170. Ministerstvo idey (1080p)",
+          "title": "170. Match! Premier (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8"
+          "action": "video:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
         },
         {
           "type": "button",
@@ -1899,91 +1899,91 @@
           "id": "c171",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "171. Mir (1080p)",
+          "title": "171. Match! Ultra (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8"
+          "action": "video:http://31.148.5.241/kanal_3/index.m3u8"
         },
         {
           "id": "c172",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "172. Mir 24 (1080p)",
+          "title": "172. Ministerstvo idey (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8"
+          "action": "video:https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8"
         },
         {
           "id": "c173",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "173. Mir Kazakhstan (576p)",
+          "title": "173. Mir (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://tvcdn01.esilnet.kz/tv/mir/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c174",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "174. MMA-TV.com (1080p)",
+          "title": "174. Mir 24 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c175",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "175. Moskva 24 (1080p)",
+          "title": "175. Mir Kazakhstan (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58"
+          "action": "video:http://tvcdn01.esilnet.kz/tv/mir/index.m3u8"
         },
         {
           "id": "c176",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "176. Moskva. Doveriye (576p)",
+          "title": "176. MMA-TV.com (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c177",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "177. Moy mir (720p)",
+          "title": "177. Moskva 24 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://moymir.ru/hls/onair.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58"
         },
         {
           "id": "c178",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "178. Moya Planeta (576p)",
+          "title": "178. Moskva. Doveriye (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/124/index.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8"
         },
         {
           "id": "c179",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "179. Moya stikhiya HD (1080p)",
+          "title": "179. Moy mir (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/141/index.m3u8"
+          "action": "video:https://moymir.ru/hls/onair.m3u8"
         },
         {
           "id": "c180",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "180. Mult i muzyka (576p)",
+          "title": "180. Moya Planeta (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/82/index.m3u8"
+          "action": "video:http://stream.mcquack.net/124/index.m3u8"
         },
         {
           "type": "button",
@@ -2010,91 +2010,91 @@
           "id": "c181",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "181. Mult International (576p)",
+          "title": "181. Moya stikhiya HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv"
+          "action": "video:http://stream.mcquack.net/141/index.m3u8"
         },
         {
           "id": "c182",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "182. Multilandia (1080p)",
+          "title": "182. Mult i muzyka (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8"
+          "action": "video:http://stream.mcquack.net/82/index.m3u8"
         },
         {
           "id": "c183",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "183. Muz-TV (1080p)",
+          "title": "183. Mult International (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8"
+          "action": "video:https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c184",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "184. Muzhskoe kino (576p)",
+          "title": "184. Multilandia (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/107/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c185",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "185. Muzhskoy HD (1080p)",
+          "title": "185. Muz-TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c186",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "186. Muzyka Live (576p)",
+          "title": "186. Muzhskoe kino (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/303/index.m3u8"
+          "action": "video:http://stream.mcquack.net/107/index.m3u8"
         },
         {
           "id": "c187",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "187. Muzyka Pervogo (1080p)",
+          "title": "187. Muzyka Live (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8"
+          "action": "video:http://stream.mcquack.net/303/index.m3u8"
         },
         {
           "id": "c188",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "188. Nano (576p)",
+          "title": "188. Muzyka Pervogo (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/419/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c189",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "189. Nano HD (1080p)",
+          "title": "189. Nano (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://185.23.80.23:8080/NANO_HD/index.m3u8"
+          "action": "video:http://stream.mcquack.net/419/index.m3u8"
         },
         {
           "id": "c190",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "190. Nasha Tema (1080p)",
+          "title": "190. Nano HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8"
+          "action": "video:http://185.23.80.23:8080/NANO_HD/index.m3u8"
         },
         {
           "type": "button",
@@ -2121,91 +2121,91 @@
           "id": "c191",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "191. Nashe HD (576p)",
+          "title": "191. Nasha Tema (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/217/index.m3u8"
+          "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8"
         },
         {
           "id": "c192",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "192. Nashe muzhskoe HD (1080p)",
+          "title": "192. Nashe HD (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/362/index.m3u8"
+          "action": "video:http://stream.mcquack.net/217/index.m3u8"
         },
         {
           "id": "c193",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "193. Nashe Novoe Kino (1080p)",
+          "title": "193. Nashe muzhskoe HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8"
+          "action": "video:http://stream.mcquack.net/362/index.m3u8"
         },
         {
           "id": "c194",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "194. National Geographic Wild (576p)",
+          "title": "194. Nashe Novoe Kino (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv"
+          "action": "video:https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c195",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "195. Nauka (576p)",
+          "title": "195. National Geographic Wild (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/125/index.m3u8"
+          "action": "video:https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c196",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "196. Nick Jr. (576p)",
+          "title": "196. Nauka (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/220/index.m3u8"
+          "action": "video:http://stream.mcquack.net/125/index.m3u8"
         },
         {
           "id": "c197",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "197. Nicktoons CIS (1080p)",
+          "title": "197. Nevskiy (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1502/playlist.m3u8"
+          "action": "video:https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8"
         },
         {
           "id": "c198",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "198. NST (576p)",
+          "title": "198. Nick Jr. (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/207/index.m3u8"
+          "action": "video:http://stream.mcquack.net/220/index.m3u8"
         },
         {
           "id": "c199",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "199. NTV (1080p)",
+          "title": "199. Nicktoons CIS (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1502/playlist.m3u8"
         },
         {
           "id": "c200",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "200. NTV Vitrina (720p)",
+          "title": "200. NST (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8"
+          "action": "video:http://stream.mcquack.net/207/index.m3u8"
         },
         {
           "type": "button",
@@ -2232,91 +2232,91 @@
           "id": "c201",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "201. NTV-Hit (576p)",
+          "title": "201. NTV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://178.134.1.158:8081/ntvhit/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c202",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "202. O! (576p)",
+          "title": "202. NTV Vitrina (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/60/index.m3u8"
+          "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8"
         },
         {
           "id": "c203",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "203. Ohotnik i rybolov (576i)",
+          "title": "203. NTV-Hit (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8"
+          "action": "video:http://178.134.1.158:8081/ntvhit/index.m3u8"
         },
         {
           "id": "c204",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "204. Ohotnik i rybolov HD (1080p)",
+          "title": "204. O! (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/194/index.m3u8"
+          "action": "video:http://stream.mcquack.net/60/index.m3u8"
         },
         {
           "id": "c205",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "205. Okhota i rybalka (1080p)",
+          "title": "205. Ohotnik i rybolov (576i)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c206",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "206. Okko Prajm Sport (1080p)",
+          "title": "206. Ohotnik i rybolov HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/493/index.m3u8"
+          "action": "video:http://stream.mcquack.net/194/index.m3u8"
         },
         {
           "id": "c207",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "207. Ostrosyuzhetnoye HD (1080p)",
+          "title": "207. Okhota i rybalka (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/214/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c208",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "208. OTR (576p)",
+          "title": "208. Okko Prajm Sport (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://31.148.5.241/kanal_9/index.m3u8"
+          "action": "video:http://stream.mcquack.net/493/index.m3u8"
         },
         {
           "id": "c209",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "209. Peretz International (576p)",
+          "title": "209. Ostrosyuzhetnoye HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/121/index.m3u8"
+          "action": "video:http://stream.mcquack.net/214/index.m3u8"
         },
         {
           "id": "c210",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "210. Perviy otdel (1080p)",
+          "title": "210. OTR (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8"
+          "action": "video:http://31.148.5.241/kanal_9/index.m3u8"
         },
         {
           "type": "button",
@@ -2343,91 +2343,91 @@
           "id": "c211",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "211. Premialnoe HD (1080p)",
+          "title": "211. Peretz International (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/421/index.m3u8"
+          "action": "video:http://stream.mcquack.net/121/index.m3u8"
         },
         {
           "id": "c212",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "212. Priklyucheniya (576p)",
+          "title": "212. Perviy otdel (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8"
+          "action": "video:https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8"
         },
         {
           "id": "c213",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "213. Priklyucheniya HD (1080p)",
+          "title": "213. Premialnoe HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/198/index.m3u8"
+          "action": "video:http://stream.mcquack.net/421/index.m3u8"
         },
         {
           "id": "c214",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "214. Pro Business (720p)",
+          "title": "214. Priklyucheniya (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c215",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "215. Prodvizhenie (1080p)",
+          "title": "215. Priklyucheniya HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8"
+          "action": "video:http://stream.mcquack.net/198/index.m3u8"
         },
         {
           "id": "c216",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "216. Prosveshchenie (576p)",
+          "title": "216. Pro Business (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8"
+          "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8"
         },
         {
           "id": "c217",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "217. Radio Rossii (720p)",
+          "title": "217. Prodvizhenie (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8"
+          "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8"
         },
         {
           "id": "c218",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "218. REN TV (576p)",
+          "title": "218. Prosveshchenie (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://31.148.5.241/kanal_11/index.m3u8"
+          "action": "video:http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8"
         },
         {
           "id": "c219",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "219. Retro (1080p)",
+          "title": "219. Radio Rossii (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8"
         },
         {
           "id": "c220",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "220. Rodnoe Kino (1080p)",
+          "title": "220. REN TV (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8"
+          "action": "video:http://31.148.5.241/kanal_11/index.m3u8"
         },
         {
           "type": "button",
@@ -2454,91 +2454,91 @@
           "id": "c221",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "221. Rossiya 1 Vainah (576i)",
+          "title": "221. Retro (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c222",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "222. RT (720p)",
+          "title": "222. Rodnoe Kino (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://212.5.144.156:8080/rt/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c223",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "223. RT Balkan (1080p)",
+          "title": "223. Rossiya 1 Vainah (576i)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8"
+          "action": "video:https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8"
         },
         {
           "id": "c224",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "224. RTVi (576p)",
+          "title": "224. RT (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://shift03.isp.bg/RTVi/index.m3u8"
+          "action": "video:http://212.5.144.156:8080/rt/index.m3u8"
         },
         {
           "id": "c225",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "225. RU.TV (1080p)",
+          "title": "225. RT Balkan (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https"
+          "action": "video:https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8"
         },
         {
           "id": "c226",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "226. RU.TV Kids (720p)",
+          "title": "226. RTVi (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://rutvkids.ru/live/efir/index.m3u8"
+          "action": "video:https://shift03.isp.bg/RTVi/index.m3u8"
         },
         {
           "id": "c227",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "227. RU.TV SD (576p)",
+          "title": "227. RU.TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/109/index.m3u8"
+          "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https"
         },
         {
           "id": "c228",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "228. Rus (576p)",
+          "title": "228. RU.TV Kids (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://31.148.5.241/kanal_21/index.m3u8"
+          "action": "video:https://rutvkids.ru/live/efir/index.m3u8"
         },
         {
           "id": "c229",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "229. Russia-1 (1080p)",
+          "title": "229. RU.TV SD (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8"
+          "action": "video:http://stream.mcquack.net/109/index.m3u8"
         },
         {
           "id": "c230",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "230. Russia-1 +1 (1080p)",
+          "title": "230. Rus (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8"
+          "action": "video:http://31.148.5.241/kanal_21/index.m3u8"
         },
         {
           "type": "button",
@@ -2565,91 +2565,91 @@
           "id": "c231",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "231. Russia-1 +2 (1080p)",
+          "title": "231. Russia-1 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c232",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "232. Russia-1 +3 (1080p)",
+          "title": "232. Russia-1 +1 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8"
         },
         {
           "id": "c233",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "233. Russia-1 +4 (1080p)",
+          "title": "233. Russia-1 +2 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8"
         },
         {
           "id": "c234",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "234. Russia-1 +5 (1080p)",
+          "title": "234. Russia-1 +3 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8"
         },
         {
           "id": "c235",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "235. Russia-1 +6 (1080p)",
+          "title": "235. Russia-1 +4 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8"
         },
         {
           "id": "c236",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "236. Russia-1 +7 (1080p)",
+          "title": "236. Russia-1 +5 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8"
         },
         {
           "id": "c237",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "237. Russia-1 +8 (1080p)",
+          "title": "237. Russia-1 +6 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8"
         },
         {
           "id": "c238",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "238. Russia-1 +9 (1080p)",
+          "title": "238. Russia-1 +7 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8"
         },
         {
           "id": "c239",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "239. Russia-1 SD (576p)",
+          "title": "239. Russia-1 +8 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://109.207.243.18/2/index.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8"
         },
         {
           "id": "c240",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "240. Russia-24 (1080p)",
+          "title": "240. Russia-1 +9 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8"
         },
         {
           "type": "button",
@@ -2676,91 +2676,91 @@
           "id": "c241",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "241. Russia-K (576p)",
+          "title": "241. Russia-24 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://31.148.5.241/kanal_6/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c242",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "242. Russia-K +2 (1080p)",
+          "title": "242. Russia-K (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8"
+          "action": "video:http://31.148.5.241/kanal_6/index.m3u8"
         },
         {
           "id": "c243",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "243. Russia-K +4 (1080p)",
+          "title": "243. Russia-K +2 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8"
         },
         {
           "id": "c244",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "244. Russia-K +7 (1080p)",
+          "title": "244. Russia-K +4 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8"
         },
         {
           "id": "c245",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "245. Russia-K HD (1080p)",
+          "title": "245. Russia-K +7 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8"
         },
         {
           "id": "c246",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "246. Russian MusicBox (576p)",
+          "title": "246. Russia-K HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/319/index.m3u8"
+          "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8"
         },
         {
           "id": "c247",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "247. Russkiy Bestseller (576p)",
+          "title": "247. Russian MusicBox (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/208/index.m3u8"
+          "action": "video:http://stream.mcquack.net/319/index.m3u8"
         },
         {
           "id": "c248",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "248. Russkiy Detektiv (576p)",
+          "title": "248. Russkiy Bestseller (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/204/index.m3u8"
+          "action": "video:http://stream.mcquack.net/208/index.m3u8"
         },
         {
           "id": "c249",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "249. Rybalka i okhota (576p)",
+          "title": "249. Russkiy Detektiv (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2"
+          "action": "video:http://stream.mcquack.net/204/index.m3u8"
         },
         {
           "id": "c250",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "250. Rybolov (576p)",
+          "title": "250. Rybalka i okhota (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/264/index.m3u8"
+          "action": "video:https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2"
         },
         {
           "type": "button",
@@ -2787,28 +2787,28 @@
           "id": "c251",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "251. Ryzhiy (576i)",
+          "title": "251. Rybolov (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8"
+          "action": "video:http://stream.mcquack.net/264/index.m3u8"
         },
         {
           "id": "c252",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "252. Sankt-Peterburg HD (720p)",
+          "title": "252. Ryzhiy (576i)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c253",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "253. Shef (1080p)",
+          "title": "253. Sankt-Peterburg HD (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://cdn-dvr.ntv.ru/Shef/index.m3u8"
+          "action": "video:https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8"
         },
         {
           "id": "c254",
