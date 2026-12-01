@@ -478,668 +478,668 @@
           },
           {
             "id": "Ру_2",
-            "title": "2. 5 minut tishiny (1080p)",
-            "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8",
-            "icon": "live-tv"
-          },
-          {
-            "id": "Ру_3",
-            "title": "3. 360° (1080p)",
+            "title": "2. 360° (1080p)",
             "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_4",
-            "title": "4. 360° Новости (1080p)",
+            "id": "Ру_3",
+            "title": "3. 360° Новости (1080p)",
             "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_5",
-            "title": "5. 365 days TV (576p)",
+            "id": "Ру_4",
+            "title": "4. 365 days TV (576p)",
             "action": "video:http://stream.mcquack.net/70/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_6",
-            "title": "6. .black (576p)",
+            "id": "Ру_5",
+            "title": "5. .black (576p)",
             "action": "video:http://stream.mcquack.net/263/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_7",
-            "title": "7. .red HD (1080p)",
+            "id": "Ру_6",
+            "title": "6. .red HD (1080p)",
             "action": "video:http://178.134.1.158:8081/red/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_8",
-            "title": "8. AIST TV (576p)",
+            "id": "Ру_7",
+            "title": "7. AIST TV (576p)",
             "action": "video:http://194.143.148.28:8080/Aist/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_9",
-            "title": "9. Amedia Hit (1080p)",
+            "id": "Ру_8",
+            "title": "8. Amedia Hit (1080p)",
             "action": "video:http://stream.mcquack.net/162/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_10",
-            "title": "10. Animal Planet (1080p)",
+            "id": "Ру_9",
+            "title": "9. Animal Planet (1080p)",
             "action": "video:http://stream.mcquack.net/114/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_11",
-            "title": "11. Arsenal (576p)",
+            "id": "Ру_10",
+            "title": "10. Arsenal (576p)",
             "action": "video:https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_12",
-            "title": "12. ART (576p)",
+            "id": "Ру_11",
+            "title": "11. ART (576p)",
             "action": "video:http://89.104.114.24:8080/art/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_13",
-            "title": "13. Auto Plus (1080p)",
+            "id": "Ру_12",
+            "title": "12. Auto Plus (1080p)",
             "action": "video:https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_14",
-            "title": "14. Baby Time (576p)",
+            "id": "Ру_13",
+            "title": "13. Baby Time (576p)",
             "action": "video:http://178.134.1.158:8081/babytime/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_15",
-            "title": "15. Balabol (1080p)",
-            "action": "video:https://cdn-dvr.ntv.ru/Balabol/index.m3u8",
-            "icon": "live-tv"
-          },
-          {
-            "id": "Ру_16",
-            "title": "16. Big Planet (576p)",
+            "id": "Ру_14",
+            "title": "14. Big Planet (576p)",
             "action": "video:https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_17",
-            "title": "17. Blokbaster HD (1080p)",
+            "id": "Ру_15",
+            "title": "15. Blokbaster HD (1080p)",
             "action": "video:http://stream.mcquack.net/364/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_18",
-            "title": "18. BRIDGE (576p)",
+            "id": "Ру_16",
+            "title": "16. BRIDGE (576p)",
             "action": "video:http://178.134.1.158:8081/BRIDGE/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_19",
-            "title": "19. BRIDGE Deluxe HD (576p)",
+            "id": "Ру_17",
+            "title": "17. BRIDGE Deluxe HD (576p)",
             "action": "video:http://stream.mcquack.net/92/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_20",
-            "title": "20. BRIDGE Rock (576p)",
+            "id": "Ру_18",
+            "title": "18. BRIDGE Rock (576p)",
             "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_21",
-            "title": "21. Carousel International (576p)",
+            "id": "Ру_19",
+            "title": "19. Carousel International (576p)",
             "action": "video:https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_22",
-            "title": "22. Carousel SD (576p)",
+            "id": "Ру_20",
+            "title": "20. Carousel SD (576p)",
             "action": "video:http://stream.mcquack.net/120/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_23",
-            "title": "23. Channel 5 (576p)",
+            "id": "Ру_21",
+            "title": "21. Channel 5 (576p)",
             "action": "video:http://31.148.5.241/kanal_5/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_24",
-            "title": "24. Channel 5 International (576i)",
+            "id": "Ру_22",
+            "title": "22. Channel 5 International (576i)",
             "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_25",
-            "title": "25. Channel 8 (576p)",
+            "id": "Ру_23",
+            "title": "23. Channel 8 (576p)",
             "action": "video:http://45.11.139.43:8555/8kanal/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_26",
-            "title": "26. Channel 8 Novosibirsk (480i)",
+            "id": "Ру_24",
+            "title": "24. Channel 8 Novosibirsk (480i)",
             "action": "video:https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_27",
-            "title": "27. Channel 10 (576i)",
+            "id": "Ру_25",
+            "title": "25. Channel 10 (576i)",
             "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_28",
-            "title": "28. Channel One (576p)",
+            "id": "Ру_26",
+            "title": "26. Channel One (576p)",
             "action": "video:http://31.148.5.241/kanal_1/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_29",
-            "title": "29. Channel One CIS (576p)",
+            "id": "Ру_27",
+            "title": "27. Channel One CIS (576p)",
             "action": "video:https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_30",
-            "title": "30. Channel One Europa (480p)",
+            "id": "Ру_28",
+            "title": "28. Channel One Europa (480p)",
             "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_31",
-            "title": "31. Channel One HD (720p)",
+            "id": "Ру_29",
+            "title": "29. Channel One HD (720p)",
             "action": "video:https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_32",
-            "title": "32. Cinema (1080p)",
+            "id": "Ру_30",
+            "title": "30. Cinema (1080p)",
             "action": "video:https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_33",
-            "title": "33. Classic Music (1080p)",
+            "id": "Ру_31",
+            "title": "31. Classic Music (1080p)",
             "action": "video:http://stream.mcquack.net/312/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_34",
-            "title": "34. Da Vinci (1080p)",
+            "id": "Ру_32",
+            "title": "32. Da Vinci (1080p)",
             "action": "video:https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_35",
-            "title": "35. DanceHits80",
+            "id": "Ру_33",
+            "title": "33. DanceHits80",
             "action": "video:http://dancehits80.denvs.ru:8080/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_36",
-            "title": "36. Detskiy (576p)",
+            "id": "Ру_34",
+            "title": "34. Detskiy (576p)",
             "action": "video:https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_37",
-            "title": "37. Dikaya okhota HD (1080p)",
+            "id": "Ру_35",
+            "title": "35. Dikaya okhota HD (1080p)",
             "action": "video:http://stream.mcquack.net/274/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_38",
-            "title": "38. Dikaya rybalka HD (1080p)",
+            "id": "Ру_36",
+            "title": "36. Dikaya rybalka HD (1080p)",
             "action": "video:http://stream.mcquack.net/275/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_39",
-            "title": "39. Dikij (576p)",
+            "id": "Ру_37",
+            "title": "37. Dikij (576p)",
             "action": "video:https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_40",
-            "title": "40. Discovery Channel (1080p)",
+            "id": "Ру_38",
+            "title": "38. Discovery Channel (1080p)",
             "action": "video:http://stream.mcquack.net/177/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_41",
-            "title": "41. Doctor (576p)",
+            "id": "Ру_39",
+            "title": "39. Doctor (576p)",
             "action": "video:http://178.134.1.158:8081/doktor/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_42",
-            "title": "42. Dom kino (1080p)",
+            "id": "Ру_40",
+            "title": "40. Dom kino (1080p)",
             "action": "video:https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_43",
-            "title": "43. Dom kino International (576p)",
+            "id": "Ру_41",
+            "title": "41. Dom kino International (576p)",
             "action": "video:https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_44",
-            "title": "44. Dom kino Premium HD (1080p)",
+            "id": "Ру_42",
+            "title": "42. Dom kino Premium HD (1080p)",
             "action": "video:http://stream.mcquack.net/108/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_45",
-            "title": "45. Domashnie Zhivotnye (576p)",
+            "id": "Ру_43",
+            "title": "43. Domashnie Zhivotnye (576p)",
             "action": "video:https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_46",
-            "title": "46. Domashniy (576p)",
+            "id": "Ру_44",
+            "title": "44. Domashniy (576p)",
             "action": "video:http://31.148.5.241/kanal_14/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_47",
-            "title": "47. Domashniy SD (576p)",
+            "id": "Ру_45",
+            "title": "45. Domashniy SD (576p)",
             "action": "video:http://stream.mcquack.net/227/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_48",
-            "title": "48. Dorama (1080p)",
+            "id": "Ру_46",
+            "title": "46. Dorama (1080p)",
             "action": "video:https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_49",
-            "title": "49. Dorama HD (1080p)",
+            "id": "Ру_47",
+            "title": "47. Dorama HD (1080p)",
             "action": "video:http://stream.mcquack.net/412/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_50",
-            "title": "50. Drive (576i)",
+            "id": "Ру_48",
+            "title": "48. Drive (576i)",
             "action": "video:https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_51",
-            "title": "51. Duma TV (720p)",
+            "id": "Ру_49",
+            "title": "49. Duma TV (720p)",
             "action": "video:http://185.23.80.23:8080/DumaTV/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_52",
-            "title": "52. Dushevnoe HD (1080p)",
+            "id": "Ру_50",
+            "title": "50. Dushevnoe HD (1080p)",
             "action": "video:http://stream.mcquack.net/213/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_53",
-            "title": "53. Enisey (576p)",
+            "id": "Ру_51",
+            "title": "51. Enisey (576p)",
             "action": "video:http://tshift-1.telecoma.tv/enisei/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_54",
-            "title": "54. Europa Plus TV (576p)",
+            "id": "Ру_52",
+            "title": "52. Europa Plus TV (576p)",
             "action": "video:https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_55",
-            "title": "55. Europa Plus TV SD (576p)",
+            "id": "Ру_53",
+            "title": "53. Europa Plus TV SD (576p)",
             "action": "video:http://stream.mcquack.net/184/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_56",
-            "title": "56. Evrokino HD (1080p)",
+            "id": "Ру_54",
+            "title": "54. Evrokino HD (1080p)",
             "action": "video:http://stream.mcquack.net/385/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_57",
-            "title": "57. FAN (576p)",
+            "id": "Ру_55",
+            "title": "55. FAN (576p)",
             "action": "video:http://stream.mcquack.net/420/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_58",
-            "title": "58. Fashion&LifeStyle (1080p)",
+            "id": "Ру_56",
+            "title": "56. Fashion&LifeStyle (1080p)",
             "action": "video:http://stream.mcquack.net/119/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_59",
-            "title": "59. FashionTV (1080p)",
+            "id": "Ру_57",
+            "title": "57. FashionTV (1080p)",
             "action": "video:http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_60",
-            "title": "60. FON TV (1080p)",
+            "id": "Ру_58",
+            "title": "58. FON TV (1080p)",
             "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_61",
-            "title": "61. Food Network (1080p)",
+            "id": "Ру_59",
+            "title": "59. Food Network (1080p)",
             "action": "video:http://stream.mcquack.net/298/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_62",
-            "title": "62. FoodTime (1080p)",
+            "id": "Ру_60",
+            "title": "60. FoodTime (1080p)",
             "action": "video:http://stream.mcquack.net/216/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_63",
-            "title": "63. Fox (576p)",
+            "id": "Ру_61",
+            "title": "61. Fox (576p)",
             "action": "video:http://stream.mcquack.net/182/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_64",
-            "title": "64. Fox Life (576p)",
+            "id": "Ру_62",
+            "title": "62. Fox Life (576p)",
             "action": "video:http://stream.mcquack.net/129/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_65",
-            "title": "65. Friday! (576p)",
+            "id": "Ру_63",
+            "title": "63. Friday! (576p)",
             "action": "video:http://31.148.5.241/kanal_16/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_66",
-            "title": "66. Friday! International Kazakhstan (576p)",
+            "id": "Ру_64",
+            "title": "64. Friday! International Kazakhstan (576p)",
             "action": "video:https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_67",
-            "title": "67. Groznyj (720p)",
+            "id": "Ру_65",
+            "title": "65. Groznyj (720p)",
             "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_68",
-            "title": "68. Gulli Girl (720p)",
+            "id": "Ру_66",
+            "title": "66. Gulli Girl (720p)",
             "action": "video:https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_69",
-            "title": "69. Hit HD (1080p)",
+            "id": "Ру_67",
+            "title": "67. Hit HD (1080p)",
             "action": "video:http://stream.mcquack.net/363/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_70",
-            "title": "70. Home 4K",
+            "id": "Ру_68",
+            "title": "68. Home 4K",
             "action": "video:http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_71",
-            "title": "71. Horoshee Kino (720p)",
+            "id": "Ру_69",
+            "title": "69. Horoshee Kino (720p)",
             "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_72",
-            "title": "72. India (576p)",
+            "id": "Ру_70",
+            "title": "70. India (576p)",
             "action": "video:https://fs.uplink.kz/india/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_73",
-            "title": "73. Indiyskoye Kino (1080p)",
+            "id": "Ру_71",
+            "title": "71. Indiyskoye Kino (1080p)",
             "action": "video:https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_74",
-            "title": "74. Insayt TV (2160p)",
+            "id": "Ру_72",
+            "title": "72. Insayt TV (2160p)",
             "action": "video:https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_75",
-            "title": "75. Investigation Discovery (1080p)",
+            "id": "Ру_73",
+            "title": "73. Investigation Discovery (1080p)",
             "action": "video:http://stream.mcquack.net/205/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_76",
-            "title": "76. Istoki (1080p)",
+            "id": "Ру_74",
+            "title": "74. Istoki (1080p)",
             "action": "video:https://istoki.tv/live/stream1/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_77",
-            "title": "77. Kapitan Fantastika (1080p)",
+            "id": "Ру_75",
+            "title": "75. Kapitan Fantastika (1080p)",
             "action": "video:http://stream.mcquack.net/144/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_78",
-            "title": "78. KHL Prime (1080p)",
+            "id": "Ру_76",
+            "title": "76. KHL Prime (1080p)",
             "action": "video:http://stream.mcquack.net/178/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_79",
-            "title": "79. Kino TV SD (576p)",
+            "id": "Ру_77",
+            "title": "77. Kino TV SD (576p)",
             "action": "video:http://stream.mcquack.net/221/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_80",
-            "title": "80. KinoHit (1080p)",
+            "id": "Ру_78",
+            "title": "78. KinoHit (1080p)",
             "action": "video:https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_81",
-            "title": "81. Kinomix (576p)",
+            "id": "Ру_79",
+            "title": "79. Kinomix (576p)",
             "action": "video:http://93.170.254.17/Kinomiks/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_82",
-            "title": "82. Kinopokaz (1080p)",
+            "id": "Ру_80",
+            "title": "80. Kinopokaz (1080p)",
             "action": "video:https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_83",
-            "title": "83. Kinopremyera HD (1080p)",
+            "id": "Ру_81",
+            "title": "81. Kinopremyera HD (1080p)",
             "action": "video:https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_84",
-            "title": "84. Kinosvidanie (1080p)",
+            "id": "Ру_82",
+            "title": "82. Kinosvidanie (1080p)",
             "action": "video:https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_85",
-            "title": "85. Klukva TV (1080p)",
+            "id": "Ру_83",
+            "title": "83. Klukva TV (1080p)",
             "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_86",
-            "title": "86. Komediynoe HD (1080p)",
+            "id": "Ру_84",
+            "title": "84. Komediynoe HD (1080p)",
             "action": "video:http://stream.mcquack.net/74/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_87",
-            "title": "87. Kuhnya (576p)",
+            "id": "Ру_85",
+            "title": "85. Kongress TV (1080p)",
+            "action": "video:https://live-3.otcnet.ru/congresstv/index.m3u8",
+            "icon": "live-tv"
+          },
+          {
+            "id": "Ру_86",
+            "title": "86. Kuhnya (576p)",
             "action": "video:http://stream.mcquack.net/179/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_88",
-            "title": "88. Kulinar TV (576p)",
+            "id": "Ру_87",
+            "title": "87. Kulinar TV (576p)",
             "action": "video:https://api.alpaca.t62a.com/hls/9110/stream0.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_89",
-            "title": "89. Lapki Live (576p)",
+            "id": "Ру_88",
+            "title": "88. Lapki Live (576p)",
             "action": "video:https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_90",
-            "title": "90. Law TV (1080p)",
+            "id": "Ру_89",
+            "title": "89. Law TV (1080p)",
             "action": "video:http://stream.mcquack.net/406/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_91",
-            "title": "91. Maidan (720p)",
+            "id": "Ру_90",
+            "title": "90. Maidan (720p)",
             "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_92",
-            "title": "92. Match! Arena (576p)",
+            "id": "Ру_91",
+            "title": "91. Match! Arena (576p)",
             "action": "video:http://stream.mcquack.net/163/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_93",
-            "title": "93. Match! Boets (576p)",
+            "id": "Ру_92",
+            "title": "92. Match! Boets (576p)",
             "action": "video:http://stream.mcquack.net/112/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_94",
-            "title": "94. Match! Igra (576p)",
+            "id": "Ру_93",
+            "title": "93. Match! Igra (576p)",
             "action": "video:http://stream.mcquack.net/188/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_95",
-            "title": "95. Match! Planeta (576p)",
+            "id": "Ру_94",
+            "title": "94. Match! Planeta (576p)",
             "action": "video:https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_96",
-            "title": "96. Match! Premier (576p)",
+            "id": "Ру_95",
+            "title": "95. Match! Premier (576p)",
             "action": "video:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_97",
-            "title": "97. Match! Ultra (1080p)",
+            "id": "Ру_96",
+            "title": "96. Match! Ultra (1080p)",
             "action": "video:http://31.148.5.241/kanal_3/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_98",
-            "title": "98. Ministerstvo idey (1080p)",
+            "id": "Ру_97",
+            "title": "97. Ministerstvo idey (1080p)",
             "action": "video:https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_99",
-            "title": "99. Mir (1080p)",
+            "id": "Ру_98",
+            "title": "98. Mir (1080p)",
             "action": "video:https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_100",
-            "title": "100. Mir 24 (1080p)",
+            "id": "Ру_99",
+            "title": "99. Mir 24 (1080p)",
             "action": "video:https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_101",
-            "title": "101. Mir Kazakhstan (576p)",
+            "id": "Ру_100",
+            "title": "100. Mir Kazakhstan (576p)",
             "action": "video:http://tvcdn01.esilnet.kz/tv/mir/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_102",
-            "title": "102. MMA-TV.com (1080p)",
+            "id": "Ру_101",
+            "title": "101. MMA-TV.com (1080p)",
             "action": "video:https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_103",
-            "title": "103. Moskva 24 (1080p)",
+            "id": "Ру_102",
+            "title": "102. Moskva 24 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_104",
-            "title": "104. Moskva. Doveriye (576p)",
+            "id": "Ру_103",
+            "title": "103. Moskva. Doveriye (576p)",
             "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_105",
-            "title": "105. Moy mir (720p)",
+            "id": "Ру_104",
+            "title": "104. Moy mir (720p)",
             "action": "video:https://moymir.ru/hls/onair.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_106",
-            "title": "106. Moya Planeta (576p)",
+            "id": "Ру_105",
+            "title": "105. Moya Planeta (576p)",
             "action": "video:http://stream.mcquack.net/124/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_107",
-            "title": "107. Moya stikhiya HD (1080p)",
+            "id": "Ру_106",
+            "title": "106. Moya stikhiya HD (1080p)",
             "action": "video:http://stream.mcquack.net/141/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_108",
-            "title": "108. Mult i muzyka (576p)",
+            "id": "Ру_107",
+            "title": "107. Mult i muzyka (576p)",
             "action": "video:http://stream.mcquack.net/82/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_109",
-            "title": "109. Mult International (576p)",
+            "id": "Ру_108",
+            "title": "108. Mult International (576p)",
             "action": "video:https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_110",
-            "title": "110. Multilandia (1080p)",
+            "id": "Ру_109",
+            "title": "109. Multilandia (1080p)",
             "action": "video:https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_111",
-            "title": "111. Muz-TV (1080p)",
+            "id": "Ру_110",
+            "title": "110. Muz-TV (1080p)",
             "action": "video:https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_112",
-            "title": "112. Muzhskoe kino (576p)",
+            "id": "Ру_111",
+            "title": "111. Muzhskoe kino (576p)",
             "action": "video:http://stream.mcquack.net/107/index.m3u8",
+            "icon": "live-tv"
+          },
+          {
+            "id": "Ру_112",
+            "title": "112. Muzhskoy HD (1080p)",
+            "action": "video:https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
             "icon": "live-tv"
           },
           {
@@ -1168,368 +1168,368 @@
           },
           {
             "id": "Ру_117",
-            "title": "117. Nasha Tema (1080p)",
-            "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8",
-            "icon": "live-tv"
-          },
-          {
-            "id": "Ру_118",
-            "title": "118. Nashe HD (576p)",
+            "title": "117. Nashe HD (576p)",
             "action": "video:http://stream.mcquack.net/217/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_119",
-            "title": "119. Nashe muzhskoe HD (1080p)",
+            "id": "Ру_118",
+            "title": "118. Nashe muzhskoe HD (1080p)",
             "action": "video:http://stream.mcquack.net/362/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_120",
-            "title": "120. Nashe Novoe Kino (1080p)",
+            "id": "Ру_119",
+            "title": "119. Nashe Novoe Kino (1080p)",
             "action": "video:https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_121",
-            "title": "121. National Geographic Wild (576p)",
+            "id": "Ру_120",
+            "title": "120. National Geographic Wild (576p)",
             "action": "video:https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_122",
-            "title": "122. Nauka (576p)",
+            "id": "Ру_121",
+            "title": "121. Nauka (576p)",
             "action": "video:http://stream.mcquack.net/125/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_123",
-            "title": "123. Nevskiy (1080p)",
+            "id": "Ру_122",
+            "title": "122. Nevskiy (1080p)",
             "action": "video:https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_124",
-            "title": "124. Nick Jr. (576p)",
+            "id": "Ру_123",
+            "title": "123. Nick Jr. (576p)",
             "action": "video:http://stream.mcquack.net/220/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_125",
-            "title": "125. Nicktoons CIS (1080p)",
+            "id": "Ру_124",
+            "title": "124. Nicktoons CIS (1080p)",
             "action": "video:https://stream8.cinerama.uz/1502/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_126",
-            "title": "126. NST (576p)",
+            "id": "Ру_125",
+            "title": "125. NST (576p)",
             "action": "video:http://stream.mcquack.net/207/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_127",
-            "title": "127. NTV (1080p)",
+            "id": "Ру_126",
+            "title": "126. NTV (1080p)",
             "action": "video:https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_128",
-            "title": "128. NTV Vitrina (720p)",
+            "id": "Ру_127",
+            "title": "127. NTV Vitrina (720p)",
             "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_129",
-            "title": "129. NTV-Hit (576p)",
+            "id": "Ру_128",
+            "title": "128. NTV-Hit (576p)",
             "action": "video:http://178.134.1.158:8081/ntvhit/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_130",
-            "title": "130. O! (576p)",
+            "id": "Ру_129",
+            "title": "129. O! (576p)",
             "action": "video:http://stream.mcquack.net/60/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_131",
-            "title": "131. Ohotnik i rybolov (576i)",
+            "id": "Ру_130",
+            "title": "130. Ohotnik i rybolov (576i)",
             "action": "video:https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_132",
-            "title": "132. Ohotnik i rybolov HD (1080p)",
+            "id": "Ру_131",
+            "title": "131. Ohotnik i rybolov HD (1080p)",
             "action": "video:http://stream.mcquack.net/194/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_133",
-            "title": "133. Okhota i rybalka (1080p)",
+            "id": "Ру_132",
+            "title": "132. Okhota i rybalka (1080p)",
             "action": "video:https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_134",
-            "title": "134. Ostrosyuzhetnoye HD (1080p)",
+            "id": "Ру_133",
+            "title": "133. Ostrosyuzhetnoye HD (1080p)",
             "action": "video:http://stream.mcquack.net/214/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_135",
-            "title": "135. OTR (576p)",
+            "id": "Ру_134",
+            "title": "134. OTR (576p)",
             "action": "video:http://31.148.5.241/kanal_9/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_136",
-            "title": "136. Peretz International (576p)",
+            "id": "Ру_135",
+            "title": "135. Peretz International (576p)",
             "action": "video:http://stream.mcquack.net/121/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_137",
-            "title": "137. Premialnoe HD (1080p)",
+            "id": "Ру_136",
+            "title": "136. Premialnoe HD (1080p)",
             "action": "video:http://stream.mcquack.net/421/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_138",
-            "title": "138. Priklyucheniya (576p)",
+            "id": "Ру_137",
+            "title": "137. Priklyucheniya (576p)",
             "action": "video:https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_139",
-            "title": "139. Priklyucheniya HD (1080p)",
+            "id": "Ру_138",
+            "title": "138. Priklyucheniya HD (1080p)",
             "action": "video:http://stream.mcquack.net/198/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_140",
-            "title": "140. Pro Business (720p)",
+            "id": "Ру_139",
+            "title": "139. Pro Business (720p)",
             "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_141",
-            "title": "141. Prodvizhenie (1080p)",
+            "id": "Ру_140",
+            "title": "140. Prodvizhenie (1080p)",
             "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_142",
-            "title": "142. Prosveshchenie (576p)",
+            "id": "Ру_141",
+            "title": "141. Prosveshchenie (576p)",
             "action": "video:http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_143",
-            "title": "143. Radio Rossii (720p)",
+            "id": "Ру_142",
+            "title": "142. Radio Rossii (720p)",
             "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_144",
-            "title": "144. REN TV (576p)",
+            "id": "Ру_143",
+            "title": "143. REN TV (576p)",
             "action": "video:http://31.148.5.241/kanal_11/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_145",
-            "title": "145. Retro (1080p)",
+            "id": "Ру_144",
+            "title": "144. Retro (1080p)",
             "action": "video:https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_146",
-            "title": "146. Rodnoe Kino (1080p)",
+            "id": "Ру_145",
+            "title": "145. Rodnoe Kino (1080p)",
             "action": "video:https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_147",
-            "title": "147. Rossiya 1 Vainah (576i)",
+            "id": "Ру_146",
+            "title": "146. Rossiya 1 Vainah (576i)",
             "action": "video:https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_148",
-            "title": "148. RT (720p)",
+            "id": "Ру_147",
+            "title": "147. RT (720p)",
             "action": "video:http://212.5.144.156:8080/rt/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_149",
-            "title": "149. RT Balkan (1080p)",
+            "id": "Ру_148",
+            "title": "148. RT Balkan (1080p)",
             "action": "video:https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_150",
-            "title": "150. RTVi (576p)",
+            "id": "Ру_149",
+            "title": "149. RTVi (576p)",
             "action": "video:https://shift03.isp.bg/RTVi/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_151",
-            "title": "151. RU.TV (1080p)",
+            "id": "Ру_150",
+            "title": "150. RU.TV (1080p)",
             "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_152",
-            "title": "152. RU.TV Kids (720p)",
+            "id": "Ру_151",
+            "title": "151. RU.TV Kids (720p)",
             "action": "video:https://rutvkids.ru/live/efir/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_153",
-            "title": "153. RU.TV SD (576p)",
+            "id": "Ру_152",
+            "title": "152. RU.TV SD (576p)",
             "action": "video:http://stream.mcquack.net/109/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_154",
-            "title": "154. Rus (576p)",
+            "id": "Ру_153",
+            "title": "153. Rus (576p)",
             "action": "video:http://31.148.5.241/kanal_21/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_155",
-            "title": "155. Russia-1 (1080p)",
+            "id": "Ру_154",
+            "title": "154. Russia-1 (1080p)",
             "action": "video:https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_156",
-            "title": "156. Russia-1 +1 (1080p)",
+            "id": "Ру_155",
+            "title": "155. Russia-1 +1 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_157",
-            "title": "157. Russia-1 +2 (1080p)",
+            "id": "Ру_156",
+            "title": "156. Russia-1 +2 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_158",
-            "title": "158. Russia-1 +3 (1080p)",
+            "id": "Ру_157",
+            "title": "157. Russia-1 +3 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_159",
-            "title": "159. Russia-1 +4 (1080p)",
+            "id": "Ру_158",
+            "title": "158. Russia-1 +4 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_160",
-            "title": "160. Russia-1 +5 (1080p)",
+            "id": "Ру_159",
+            "title": "159. Russia-1 +5 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_161",
-            "title": "161. Russia-1 +6 (1080p)",
+            "id": "Ру_160",
+            "title": "160. Russia-1 +6 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_162",
-            "title": "162. Russia-1 +7 (1080p)",
+            "id": "Ру_161",
+            "title": "161. Russia-1 +7 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_163",
-            "title": "163. Russia-1 +8 (1080p)",
+            "id": "Ру_162",
+            "title": "162. Russia-1 +8 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_164",
-            "title": "164. Russia-1 +9 (1080p)",
+            "id": "Ру_163",
+            "title": "163. Russia-1 +9 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_165",
-            "title": "165. Russia-24 (1080p)",
+            "id": "Ру_164",
+            "title": "164. Russia-24 (1080p)",
             "action": "video:https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_166",
-            "title": "166. Russia-K (576p)",
+            "id": "Ру_165",
+            "title": "165. Russia-K (576p)",
             "action": "video:http://31.148.5.241/kanal_6/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_167",
-            "title": "167. Russia-K +2 (1080p)",
+            "id": "Ру_166",
+            "title": "166. Russia-K +2 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_168",
-            "title": "168. Russia-K +4 (1080p)",
+            "id": "Ру_167",
+            "title": "167. Russia-K +4 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_169",
-            "title": "169. Russia-K +7 (1080p)",
+            "id": "Ру_168",
+            "title": "168. Russia-K +7 (1080p)",
             "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_170",
-            "title": "170. Russia-K HD (1080p)",
+            "id": "Ру_169",
+            "title": "169. Russia-K HD (1080p)",
             "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_171",
-            "title": "171. Russian MusicBox (576p)",
+            "id": "Ру_170",
+            "title": "170. Russian MusicBox (576p)",
             "action": "video:http://stream.mcquack.net/319/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_172",
-            "title": "172. Russkiy Bestseller (576p)",
+            "id": "Ру_171",
+            "title": "171. Russkiy Bestseller (576p)",
             "action": "video:http://stream.mcquack.net/208/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_173",
-            "title": "173. Russkiy Detektiv (576p)",
+            "id": "Ру_172",
+            "title": "172. Russkiy Detektiv (576p)",
             "action": "video:http://stream.mcquack.net/204/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_174",
-            "title": "174. Rybalka i okhota (576p)",
+            "id": "Ру_173",
+            "title": "173. Rybalka i okhota (576p)",
             "action": "video:https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_175",
-            "title": "175. Rybolov (576p)",
+            "id": "Ру_174",
+            "title": "174. Rybolov (576p)",
             "action": "video:http://stream.mcquack.net/264/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_176",
-            "title": "176. Ryzhiy (576i)",
+            "id": "Ру_175",
+            "title": "175. Ryzhiy (576i)",
             "action": "video:https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "Ру_177",
-            "title": "177. Sankt-Peterburg HD (720p)",
+            "id": "Ру_176",
+            "title": "176. Sankt-Peterburg HD (720p)",
             "action": "video:https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8",
+            "icon": "live-tv"
+          },
+          {
+            "id": "Ру_177",
+            "title": "177. Shef (1080p)",
+            "action": "video:https://cdn-dvr.ntv.ru/Shef/index.m3u8",
             "icon": "live-tv"
           },
           {
@@ -2799,668 +2799,668 @@
           },
           {
             "id": "srch_71",
-            "title": "5 minut tishiny (1080p) (Рус ТВ)",
-            "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8",
-            "icon": "live-tv"
-          },
-          {
-            "id": "srch_72",
             "title": "360° (1080p) (Рус ТВ)",
             "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_73",
+            "id": "srch_72",
             "title": "360° Новости (1080p) (Рус ТВ)",
             "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_74",
+            "id": "srch_73",
             "title": "365 days TV (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/70/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_75",
+            "id": "srch_74",
             "title": ".black (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/263/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_76",
+            "id": "srch_75",
             "title": ".red HD (1080p) (Рус ТВ)",
             "action": "video:http://178.134.1.158:8081/red/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_77",
+            "id": "srch_76",
             "title": "AIST TV (576p) (Рус ТВ)",
             "action": "video:http://194.143.148.28:8080/Aist/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_78",
+            "id": "srch_77",
             "title": "Amedia Hit (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/162/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_79",
+            "id": "srch_78",
             "title": "Animal Planet (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/114/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_80",
+            "id": "srch_79",
             "title": "Arsenal (576p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_81",
+            "id": "srch_80",
             "title": "ART (576p) (Рус ТВ)",
             "action": "video:http://89.104.114.24:8080/art/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_82",
+            "id": "srch_81",
             "title": "Auto Plus (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_83",
+            "id": "srch_82",
             "title": "Baby Time (576p) (Рус ТВ)",
             "action": "video:http://178.134.1.158:8081/babytime/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_84",
-            "title": "Balabol (1080p) (Рус ТВ)",
-            "action": "video:https://cdn-dvr.ntv.ru/Balabol/index.m3u8",
-            "icon": "live-tv"
-          },
-          {
-            "id": "srch_85",
+            "id": "srch_83",
             "title": "Big Planet (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_86",
+            "id": "srch_84",
             "title": "Blokbaster HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/364/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_87",
+            "id": "srch_85",
             "title": "BRIDGE (576p) (Рус ТВ)",
             "action": "video:http://178.134.1.158:8081/BRIDGE/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_88",
+            "id": "srch_86",
             "title": "BRIDGE Deluxe HD (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/92/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_89",
+            "id": "srch_87",
             "title": "BRIDGE Rock (576p) (Рус ТВ)",
             "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_90",
+            "id": "srch_88",
             "title": "Carousel International (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_91",
+            "id": "srch_89",
             "title": "Carousel SD (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/120/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_92",
+            "id": "srch_90",
             "title": "Channel 5 (576p) (Рус ТВ)",
             "action": "video:http://31.148.5.241/kanal_5/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_93",
+            "id": "srch_91",
             "title": "Channel 5 International (576i) (Рус ТВ)",
             "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_94",
+            "id": "srch_92",
             "title": "Channel 8 (576p) (Рус ТВ)",
             "action": "video:http://45.11.139.43:8555/8kanal/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_95",
+            "id": "srch_93",
             "title": "Channel 8 Novosibirsk (480i) (Рус ТВ)",
             "action": "video:https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_96",
+            "id": "srch_94",
             "title": "Channel 10 (576i) (Рус ТВ)",
             "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https",
             "icon": "live-tv"
           },
           {
-            "id": "srch_97",
+            "id": "srch_95",
             "title": "Channel One (576p) (Рус ТВ)",
             "action": "video:http://31.148.5.241/kanal_1/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_98",
+            "id": "srch_96",
             "title": "Channel One CIS (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_99",
+            "id": "srch_97",
             "title": "Channel One Europa (480p) (Рус ТВ)",
             "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_100",
+            "id": "srch_98",
             "title": "Channel One HD (720p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_101",
+            "id": "srch_99",
             "title": "Cinema (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_102",
+            "id": "srch_100",
             "title": "Classic Music (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/312/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_103",
+            "id": "srch_101",
             "title": "Da Vinci (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_104",
+            "id": "srch_102",
             "title": "DanceHits80 (Рус ТВ)",
             "action": "video:http://dancehits80.denvs.ru:8080/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_105",
+            "id": "srch_103",
             "title": "Detskiy (576p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_106",
+            "id": "srch_104",
             "title": "Dikaya okhota HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/274/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_107",
+            "id": "srch_105",
             "title": "Dikaya rybalka HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/275/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_108",
+            "id": "srch_106",
             "title": "Dikij (576p) (Рус ТВ)",
             "action": "video:https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_109",
+            "id": "srch_107",
             "title": "Discovery Channel (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/177/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_110",
+            "id": "srch_108",
             "title": "Doctor (576p) (Рус ТВ)",
             "action": "video:http://178.134.1.158:8081/doktor/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_111",
+            "id": "srch_109",
             "title": "Dom kino (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_112",
+            "id": "srch_110",
             "title": "Dom kino International (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_113",
+            "id": "srch_111",
             "title": "Dom kino Premium HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/108/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_114",
+            "id": "srch_112",
             "title": "Domashnie Zhivotnye (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_115",
+            "id": "srch_113",
             "title": "Domashniy (576p) (Рус ТВ)",
             "action": "video:http://31.148.5.241/kanal_14/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_116",
+            "id": "srch_114",
             "title": "Domashniy SD (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/227/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_117",
+            "id": "srch_115",
             "title": "Dorama (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_118",
+            "id": "srch_116",
             "title": "Dorama HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/412/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_119",
+            "id": "srch_117",
             "title": "Drive (576i) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_120",
+            "id": "srch_118",
             "title": "Duma TV (720p) (Рус ТВ)",
             "action": "video:http://185.23.80.23:8080/DumaTV/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_121",
+            "id": "srch_119",
             "title": "Dushevnoe HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/213/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_122",
+            "id": "srch_120",
             "title": "Enisey (576p) (Рус ТВ)",
             "action": "video:http://tshift-1.telecoma.tv/enisei/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_123",
+            "id": "srch_121",
             "title": "Europa Plus TV (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_124",
+            "id": "srch_122",
             "title": "Europa Plus TV SD (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/184/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_125",
+            "id": "srch_123",
             "title": "Evrokino HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/385/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_126",
+            "id": "srch_124",
             "title": "FAN (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/420/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_127",
+            "id": "srch_125",
             "title": "Fashion&LifeStyle (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/119/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_128",
+            "id": "srch_126",
             "title": "FashionTV (1080p) (Рус ТВ)",
             "action": "video:http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_129",
+            "id": "srch_127",
             "title": "FON TV (1080p) (Рус ТВ)",
             "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_130",
+            "id": "srch_128",
             "title": "Food Network (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/298/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_131",
+            "id": "srch_129",
             "title": "FoodTime (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/216/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_132",
+            "id": "srch_130",
             "title": "Fox (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/182/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_133",
+            "id": "srch_131",
             "title": "Fox Life (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/129/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_134",
+            "id": "srch_132",
             "title": "Friday! (576p) (Рус ТВ)",
             "action": "video:http://31.148.5.241/kanal_16/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_135",
+            "id": "srch_133",
             "title": "Friday! International Kazakhstan (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_136",
+            "id": "srch_134",
             "title": "Groznyj (720p) (Рус ТВ)",
             "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_137",
+            "id": "srch_135",
             "title": "Gulli Girl (720p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_138",
+            "id": "srch_136",
             "title": "Hit HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/363/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_139",
+            "id": "srch_137",
             "title": "Home 4K (Рус ТВ)",
             "action": "video:http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_140",
+            "id": "srch_138",
             "title": "Horoshee Kino (720p) (Рус ТВ)",
             "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_141",
+            "id": "srch_139",
             "title": "India (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/india/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_142",
+            "id": "srch_140",
             "title": "Indiyskoye Kino (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_143",
+            "id": "srch_141",
             "title": "Insayt TV (2160p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_144",
+            "id": "srch_142",
             "title": "Investigation Discovery (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/205/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_145",
+            "id": "srch_143",
             "title": "Istoki (1080p) (Рус ТВ)",
             "action": "video:https://istoki.tv/live/stream1/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_146",
+            "id": "srch_144",
             "title": "Kapitan Fantastika (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/144/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_147",
+            "id": "srch_145",
             "title": "KHL Prime (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/178/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_148",
+            "id": "srch_146",
             "title": "Kino TV SD (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/221/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_149",
+            "id": "srch_147",
             "title": "KinoHit (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_150",
+            "id": "srch_148",
             "title": "Kinomix (576p) (Рус ТВ)",
             "action": "video:http://93.170.254.17/Kinomiks/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_151",
+            "id": "srch_149",
             "title": "Kinopokaz (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_152",
+            "id": "srch_150",
             "title": "Kinopremyera HD (1080p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_153",
+            "id": "srch_151",
             "title": "Kinosvidanie (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_154",
+            "id": "srch_152",
             "title": "Klukva TV (1080p) (Рус ТВ)",
             "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_155",
+            "id": "srch_153",
             "title": "Komediynoe HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/74/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_156",
+            "id": "srch_154",
+            "title": "Kongress TV (1080p) (Рус ТВ)",
+            "action": "video:https://live-3.otcnet.ru/congresstv/index.m3u8",
+            "icon": "live-tv"
+          },
+          {
+            "id": "srch_155",
             "title": "Kuhnya (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/179/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_157",
+            "id": "srch_156",
             "title": "Kulinar TV (576p) (Рус ТВ)",
             "action": "video:https://api.alpaca.t62a.com/hls/9110/stream0.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_158",
+            "id": "srch_157",
             "title": "Lapki Live (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_159",
+            "id": "srch_158",
             "title": "Law TV (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/406/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_160",
+            "id": "srch_159",
             "title": "Maidan (720p) (Рус ТВ)",
             "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_161",
+            "id": "srch_160",
             "title": "Match! Arena (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/163/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_162",
+            "id": "srch_161",
             "title": "Match! Boets (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/112/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_163",
+            "id": "srch_162",
             "title": "Match! Igra (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/188/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_164",
+            "id": "srch_163",
             "title": "Match! Planeta (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_165",
+            "id": "srch_164",
             "title": "Match! Premier (576p) (Рус ТВ)",
             "action": "video:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_166",
+            "id": "srch_165",
             "title": "Match! Ultra (1080p) (Рус ТВ)",
             "action": "video:http://31.148.5.241/kanal_3/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_167",
+            "id": "srch_166",
             "title": "Ministerstvo idey (1080p) (Рус ТВ)",
             "action": "video:https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_168",
+            "id": "srch_167",
             "title": "Mir (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_169",
+            "id": "srch_168",
             "title": "Mir 24 (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_170",
+            "id": "srch_169",
             "title": "Mir Kazakhstan (576p) (Рус ТВ)",
             "action": "video:http://tvcdn01.esilnet.kz/tv/mir/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_171",
+            "id": "srch_170",
             "title": "MMA-TV.com (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_172",
+            "id": "srch_171",
             "title": "Moskva 24 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58",
             "icon": "live-tv"
           },
           {
-            "id": "srch_173",
+            "id": "srch_172",
             "title": "Moskva. Doveriye (576p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_174",
+            "id": "srch_173",
             "title": "Moy mir (720p) (Рус ТВ)",
             "action": "video:https://moymir.ru/hls/onair.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_175",
+            "id": "srch_174",
             "title": "Moya Planeta (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/124/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_176",
+            "id": "srch_175",
             "title": "Moya stikhiya HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/141/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_177",
+            "id": "srch_176",
             "title": "Mult i muzyka (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/82/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_178",
+            "id": "srch_177",
             "title": "Mult International (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_179",
+            "id": "srch_178",
             "title": "Multilandia (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_180",
+            "id": "srch_179",
             "title": "Muz-TV (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_181",
+            "id": "srch_180",
             "title": "Muzhskoe kino (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/107/index.m3u8",
+            "icon": "live-tv"
+          },
+          {
+            "id": "srch_181",
+            "title": "Muzhskoy HD (1080p) (Рус ТВ)",
+            "action": "video:https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
             "icon": "live-tv"
           },
           {
@@ -3489,368 +3489,368 @@
           },
           {
             "id": "srch_186",
-            "title": "Nasha Tema (1080p) (Рус ТВ)",
-            "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8",
-            "icon": "live-tv"
-          },
-          {
-            "id": "srch_187",
             "title": "Nashe HD (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/217/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_188",
+            "id": "srch_187",
             "title": "Nashe muzhskoe HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/362/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_189",
+            "id": "srch_188",
             "title": "Nashe Novoe Kino (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_190",
+            "id": "srch_189",
             "title": "National Geographic Wild (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv",
             "icon": "live-tv"
           },
           {
-            "id": "srch_191",
+            "id": "srch_190",
             "title": "Nauka (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/125/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_192",
+            "id": "srch_191",
             "title": "Nevskiy (1080p) (Рус ТВ)",
             "action": "video:https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_193",
+            "id": "srch_192",
             "title": "Nick Jr. (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/220/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_194",
+            "id": "srch_193",
             "title": "Nicktoons CIS (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1502/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_195",
+            "id": "srch_194",
             "title": "NST (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/207/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_196",
+            "id": "srch_195",
             "title": "NTV (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_197",
+            "id": "srch_196",
             "title": "NTV Vitrina (720p) (Рус ТВ)",
             "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_198",
+            "id": "srch_197",
             "title": "NTV-Hit (576p) (Рус ТВ)",
             "action": "video:http://178.134.1.158:8081/ntvhit/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_199",
+            "id": "srch_198",
             "title": "O! (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/60/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_200",
+            "id": "srch_199",
             "title": "Ohotnik i rybolov (576i) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_201",
+            "id": "srch_200",
             "title": "Ohotnik i rybolov HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/194/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_202",
+            "id": "srch_201",
             "title": "Okhota i rybalka (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_203",
+            "id": "srch_202",
             "title": "Ostrosyuzhetnoye HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/214/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_204",
+            "id": "srch_203",
             "title": "OTR (576p) (Рус ТВ)",
             "action": "video:http://31.148.5.241/kanal_9/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_205",
+            "id": "srch_204",
             "title": "Peretz International (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/121/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_206",
+            "id": "srch_205",
             "title": "Premialnoe HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/421/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_207",
+            "id": "srch_206",
             "title": "Priklyucheniya (576p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_208",
+            "id": "srch_207",
             "title": "Priklyucheniya HD (1080p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/198/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_209",
+            "id": "srch_208",
             "title": "Pro Business (720p) (Рус ТВ)",
             "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_210",
+            "id": "srch_209",
             "title": "Prodvizhenie (1080p) (Рус ТВ)",
             "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_211",
+            "id": "srch_210",
             "title": "Prosveshchenie (576p) (Рус ТВ)",
             "action": "video:http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_212",
+            "id": "srch_211",
             "title": "Radio Rossii (720p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_213",
+            "id": "srch_212",
             "title": "REN TV (576p) (Рус ТВ)",
             "action": "video:http://31.148.5.241/kanal_11/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_214",
+            "id": "srch_213",
             "title": "Retro (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_215",
+            "id": "srch_214",
             "title": "Rodnoe Kino (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_216",
+            "id": "srch_215",
             "title": "Rossiya 1 Vainah (576i) (Рус ТВ)",
             "action": "video:https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_217",
+            "id": "srch_216",
             "title": "RT (720p) (Рус ТВ)",
             "action": "video:http://212.5.144.156:8080/rt/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_218",
+            "id": "srch_217",
             "title": "RT Balkan (1080p) (Рус ТВ)",
             "action": "video:https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_219",
+            "id": "srch_218",
             "title": "RTVi (576p) (Рус ТВ)",
             "action": "video:https://shift03.isp.bg/RTVi/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_220",
+            "id": "srch_219",
             "title": "RU.TV (1080p) (Рус ТВ)",
             "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https",
             "icon": "live-tv"
           },
           {
-            "id": "srch_221",
+            "id": "srch_220",
             "title": "RU.TV Kids (720p) (Рус ТВ)",
             "action": "video:https://rutvkids.ru/live/efir/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_222",
+            "id": "srch_221",
             "title": "RU.TV SD (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/109/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_223",
+            "id": "srch_222",
             "title": "Rus (576p) (Рус ТВ)",
             "action": "video:http://31.148.5.241/kanal_21/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_224",
+            "id": "srch_223",
             "title": "Russia-1 (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_225",
+            "id": "srch_224",
             "title": "Russia-1 +1 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_226",
+            "id": "srch_225",
             "title": "Russia-1 +2 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_227",
+            "id": "srch_226",
             "title": "Russia-1 +3 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_228",
+            "id": "srch_227",
             "title": "Russia-1 +4 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_229",
+            "id": "srch_228",
             "title": "Russia-1 +5 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_230",
+            "id": "srch_229",
             "title": "Russia-1 +6 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_231",
+            "id": "srch_230",
             "title": "Russia-1 +7 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_232",
+            "id": "srch_231",
             "title": "Russia-1 +8 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_233",
+            "id": "srch_232",
             "title": "Russia-1 +9 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_234",
+            "id": "srch_233",
             "title": "Russia-24 (1080p) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_235",
+            "id": "srch_234",
             "title": "Russia-K (576p) (Рус ТВ)",
             "action": "video:http://31.148.5.241/kanal_6/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_236",
+            "id": "srch_235",
             "title": "Russia-K +2 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_237",
+            "id": "srch_236",
             "title": "Russia-K +4 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_238",
+            "id": "srch_237",
             "title": "Russia-K +7 (1080p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_239",
+            "id": "srch_238",
             "title": "Russia-K HD (1080p) (Рус ТВ)",
             "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_240",
+            "id": "srch_239",
             "title": "Russian MusicBox (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/319/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_241",
+            "id": "srch_240",
             "title": "Russkiy Bestseller (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/208/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_242",
+            "id": "srch_241",
             "title": "Russkiy Detektiv (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/204/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_243",
+            "id": "srch_242",
             "title": "Rybalka i okhota (576p) (Рус ТВ)",
             "action": "video:https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2",
             "icon": "live-tv"
           },
           {
-            "id": "srch_244",
+            "id": "srch_243",
             "title": "Rybolov (576p) (Рус ТВ)",
             "action": "video:http://stream.mcquack.net/264/index.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_245",
+            "id": "srch_244",
             "title": "Ryzhiy (576i) (Рус ТВ)",
             "action": "video:https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8",
             "icon": "live-tv"
           },
           {
-            "id": "srch_246",
+            "id": "srch_245",
             "title": "Sankt-Peterburg HD (720p) (Рус ТВ)",
             "action": "video:https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8",
+            "icon": "live-tv"
+          },
+          {
+            "id": "srch_246",
+            "title": "Shef (1080p) (Рус ТВ)",
+            "action": "video:https://cdn-dvr.ntv.ru/Shef/index.m3u8",
             "icon": "live-tv"
           },
           {
