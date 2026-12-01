@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-import json, os, re, urllib.request
+import json, os, urllib.request
 from collections import OrderedDict
 
-IPTV = "https://raw.githubusercontent.com/iptv-org/iptv/master/streams"
-LOGO = "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png"
+IPTV = "https://raw.githubusercontent." + "com/iptv-org/iptv/master/streams"
+SITE = "https://diyorbektv.github." + "io/msx"
+BG = SITE + "/bg.png"
 
 SOURCES = [
     ("msx/channels.m3u", "Ўзбек ТВ", None),
@@ -11,13 +12,15 @@ SOURCES = [
     (f"{IPTV}/kg.m3u", "Ўзбек ТВ", None),
     (f"{IPTV}/ru.m3u", "Рус ТВ", 180),
     (f"{IPTV}/ua.m3u", "Украина ТВ", 150),
+    (f"{IPTV}/uk.m3u", "Янгиликлар", 60),
+    (f"{IPTV}/us.m3u", "Янгиликлар", 60),
+    (f"{IPTV}/kz.m3u", "Спорт", None),
+    (f"{IPTV}/ge.m3u", "Спорт", None),
+    (f"{IPTV}/md.m3u", "Спорт", None),
 ]
 
-HIDE = (
-    "euronews", "al jazeera", "dw ", "bbc", "wildearth",
-    "tastemade", "b4u", "cgtn", "cctv", "arte", "nhk",
-    "xxx", "porn", "18+", "[geo-blocked]", "[not 24/7]"
-)
+NEWS_WORDS = ("news", "euronews", "jazeera", "bbc", "cnn", "dw ", "24", "рбк", "вести", "известия", "мир 24")
+HIDE = ("wildearth", "tastemade", "b4u", "cgtn", "cctv", "arte", "nhk", "xxx", "porn", "18+", "[geo-blocked]", "[not 24/7]")
 
 
 def get_text(url):
@@ -27,31 +30,46 @@ def get_text(url):
     return urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
 
 
+def big_text(text):
+    clean = text.replace("{", "(").replace("}", ")")
+    return f"{{txt:msx-large:msx-white:{clean}}}"
+
+
 def main():
-    folders = OrderedDict([("Ўзбек ТВ", []), ("Рус ТВ", []), ("Украина ТВ", []), ("Спорт", [])])
+    folders = OrderedDict([
+        ("Ўзбек ТВ", []),
+        ("Рус ТВ", []),
+        ("Украина ТВ", []),
+        ("Спорт", []),
+        ("Янгиликлар", []),
+    ])
     seen = set()
 
     for url, group, limit in SOURCES:
-        name, img, count = None, LOGO, 0
-        try:
-            text = get_text(url)
-        except Exception:
-            continue
-        for line in text.splitlines():
+        name, count = None, 0
+        for line in get_text(url).splitlines():
             line = line.strip()
             if line.startswith("#EXTINF"):
                 name = line.rsplit(",", 1)[-1].strip()
-                m = re.search(r'tvg-logo="([^"]+)"', line)
-                img = m.group(1) if m and m.group(1).startswith("http") else LOGO
             elif line and not line.startswith("#") and name:
-                if line not in seen and not any(h in name.lower() for h in HIDE):
+                low = name.lower()
+                if line not in seen and not any(h in low for h in HIDE):
+                    target = group
+                    if "setanta" in low:
+                        target = "Спорт"
+                    elif group == "Спорт":
+                        name = None
+                        continue
+                    elif any(nw in low for nw in NEWS_WORDS):
+                        target = "Янгиликлар"
+                    elif group == "Янгиликлар":
+                        name = None
+                        continue
+
                     seen.add(line)
                     prefix = "video:" if (".m3u8" in line or ".ts" in line) else "link:"
-                    target = "Спорт" if "setanta" in name.lower() else group
                     folders[target].append({
-                        "title": name,
-                        "image": img,
-                        "imageFiller": "fit",
+                        "title": big_text(name),
                         "action": f"{prefix}{line}"
                     })
                     count += 1
@@ -59,24 +77,60 @@ def main():
                         break
                 name = None
 
-    menu = []
+    menu = [{
+        "type": "button",
+        "icon": "search",
+        "label": big_text("Қидирув"),
+        "data": "search:" + SITE + "/menu.json"
+    }]
+
     for title, items in folders.items():
         if items:
             menu.append({
                 "type": "button",
                 "icon": "folder",
-                "label": f"{title} ({len(items)})",
+                "label": big_text(f"{title} ({len(items)})"),
                 "data": {
                     "type": "pages",
-                    "headline": title,
-                    "template": {"type": "separate", "layout": "0,0,3,2", "color": "msx-glass"},
+                    "headline": big_text(title),
+                    "template": {
+                        "type": "control",
+                        "layout": "0,0,6,2",
+                        "color": "msx-glass",
+                        "alignment": "center"
+                    },
                     "items": items
                 }
             })
 
+    menu.append({
+        "type": "button",
+        "icon": "smart-display",
+        "label": big_text("YouTube"),
+        "data": {
+            "type": "pages",
+            "headline": big_text("YouTube"),
+            "template": {
+                "type": "control",
+                "layout": "0,0,6,2",
+                "color": "msx-glass",
+                "alignment": "center"
+            },
+            "items": [
+                {"title": big_text("YouTube TV"), "action": "link:https://www.youtube." + "com/tv"},
+                {"title": big_text("YouTube (Очиқ)"), "action": "link:https://www.youtube." + "com"}
+            ]
+        }
+    })
+
     os.makedirs("msx", exist_ok=True)
     with open("msx/menu.json", "w", encoding="utf-8") as f:
-        json.dump({"type": "menu", "headline": "DIYORBEK TV", "menu": menu}, f, ensure_ascii=False, indent=2)
+        json.dump({
+            "type": "menu",
+            "headline": big_text("DIYORBEK TV"),
+            "background": BG,
+            "menu": menu
+        }, f, ensure_ascii=False, indent=2)
     print("Тайёр! Жами каналлар:", len(seen))
 
 
