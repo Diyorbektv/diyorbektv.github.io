@@ -1,276 +1,186 @@
 {
   "type": "menu",
-  "headline": "DIYORBEK TV",
+  "headline": "{txt:msx-large:msx-white:DIYORBEK TV}",
+  "background": "https://diyorbektv.github.io/msx/bg.png",
   "menu": [
     {
       "type": "button",
+      "icon": "search",
+      "label": "{txt:msx-large:msx-white:Қидирув}",
+      "data": "search:https://diyorbektv.github.io/msx/menu.json"
+    },
+    {
+      "type": "button",
       "icon": "folder",
-      "label": "Ўзбек ТВ (43)",
+      "label": "{txt:msx-large:msx-white:Ўзбек ТВ (40)}",
       "data": {
         "type": "pages",
-        "headline": "Ўзбек ТВ",
+        "headline": "{txt:msx-large:msx-white:Ўзбек ТВ}",
         "template": {
-          "type": "separate",
-          "layout": "0,0,3,2",
-          "color": "msx-glass"
+          "type": "control",
+          "layout": "0,0,6,2",
+          "color": "msx-glass",
+          "alignment": "center"
         },
         "items": [
           {
-            "title": "BIZ Cinema HD",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BIZ Cinema HD}",
             "action": "video:https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8"
           },
           {
-            "title": "РБК ТВ",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
-            "action": "video:https://online-video.rbc.ru/online/rbctv_480p/index.m3u8"
-          },
-          {
-            "title": "Ала-Тоо 24",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
-            "action": "video:https://live.ktrk.kg/alatoo24/index.m3u8"
-          },
-          {
-            "title": "oqil",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:oqil}",
             "action": "video:https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Aqlvoy (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Aqlvoy (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "BIZ Music (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BIZ Music (1080p)}",
             "action": "video:https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8"
           },
           {
-            "title": "BIZ Music (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BIZ Music (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "BIZ TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BIZ TV (1080p)}",
             "action": "video:https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8"
           },
           {
-            "title": "BIZ TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BIZ TV (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Bolajon (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Bolajon (576p)}",
             "action": "video:https://stream8.cinerama.uz/1007/playlist.m3u8"
           },
           {
-            "title": "Cheksiz TV",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cheksiz TV}",
             "action": "video:https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Dasturxon TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dasturxon TV (576p)}",
             "action": "video:https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Dunyo bo'ylab (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dunyo bo'ylab (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Farg'ona MTRK (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Farg'ona MTRK (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "FTV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FTV (576p)}",
             "action": "video:https://stream8.cinerama.uz/1018/playlist.m3u8"
           },
           {
-            "title": "Futbol TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Futbol TV (1080p)}",
             "action": "video:http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Kinoteatr (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Kinoteatr (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Madaniyat va ma'rifat (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Madaniyat va ma'rifat (576p)}",
             "action": "video:https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Mahalla (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Mahalla (576p)}",
             "action": "video:https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Makon TV (576i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Makon TV (576i)}",
             "action": "video:https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Milliy (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Milliy (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "MiMi TV (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:MiMi TV (720p)}",
             "action": "video:https://fl.biztv.media/MiMiTV_720/playlist.m3u8"
           },
           {
-            "title": "Muz TV Uzbekistan (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Muz TV Uzbekistan (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "MY5 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:MY5 (576p)}",
             "action": "video:https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Navo (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Navo (576p)}",
             "action": "video:https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Navoiy MTRK (576i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Navoiy MTRK (576i)}",
             "action": "video:https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Nurafshon TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Nurafshon TV (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "O'zbekiston (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:O'zbekiston (576p)}",
             "action": "video:https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "O'zbekiston 24 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
-            "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
-          },
-          {
-            "title": "O'zbekiston Tarixi (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:O'zbekiston Tarixi (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Qaraqalpaqstan (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Qaraqalpaqstan (720p)}",
             "action": "video:https://stream8.cinerama.uz/1467/playlist.m3u8"
           },
           {
-            "title": "Renessans TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Renessans TV (576p)}",
             "action": "video:https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Sevimli TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sevimli TV (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Sport (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sport (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Taraqqiyot TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Taraqqiyot TV (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Toshkent (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Toshkent (576p)}",
             "action": "video:https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "UzReport TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:UzReport TV (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Yoshlar (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Yoshlar (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8"
           },
           {
-            "title": "Zo'r TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Zo'r TV (576p)}",
             "action": "video:https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "312 Кино (406p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:312 Кино (406p)}",
             "action": "video:http://176.126.166.43:1935/live/312kino/playlist.m3u8"
           },
           {
-            "title": "312 ТВ (406p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:312 ТВ (406p)}",
             "action": "video:http://176.126.166.43:1935/live/312musik/playlist.m3u8"
           },
           {
-            "title": "Manas TV",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Manas TV}",
             "action": "video:http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=0"
           },
           {
-            "title": "TV1 KG (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:TV1 KG (1080p)}",
             "action": "video:http://212.2.225.30:1935/live/site.stream/playlist.m3u8"
           }
         ]
@@ -279,1094 +189,723 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "Рус ТВ (180)",
+      "label": "{txt:msx-large:msx-white:Рус ТВ (177)}",
       "data": {
         "type": "pages",
-        "headline": "Рус ТВ",
+        "headline": "{txt:msx-large:msx-white:Рус ТВ}",
         "template": {
-          "type": "separate",
-          "layout": "0,0,3,2",
-          "color": "msx-glass"
+          "type": "control",
+          "layout": "0,0,6,2",
+          "color": "msx-glass",
+          "alignment": "center"
         },
         "items": [
           {
-            "title": "1HD Music Television (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:1HD Music Television (1080p)}",
             "action": "video:http://176.118.197.101/1HD/index.m3u8"
           },
           {
-            "title": "1HD Music Television (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:1HD Music Television (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "2x2 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:2x2 (576p)}",
             "action": "video:http://176.118.197.101/2x2/index.m3u8"
           },
           {
-            "title": "2x2 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:2x2 (576p)}",
             "action": "video:http://185.23.80.23:8080/2x2/index.m3u8"
           },
           {
-            "title": "2x2 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:2x2 (576p)}",
             "action": "video:http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8"
           },
           {
-            "title": "2x2 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:2x2 (576p)}",
             "action": "video:http://s7.merlive.am/2x2/index.m3u8"
           },
           {
-            "title": "2x2 (576i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:2x2 (576i)}",
             "action": "video:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https"
           },
           {
-            "title": "2x2 SD (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:2x2 SD (576p)}",
             "action": "video:http://stream.mcquack.net/187/index.m3u8"
           },
           {
-            "title": "5 minut tishiny (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:5 minut tishiny (1080p)}",
             "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8"
           },
           {
-            "title": "360° (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:360° (1080p)}",
             "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
           },
           {
-            "title": "360°",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:360°}",
             "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8"
           },
           {
-            "title": "360° Новости (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:360° Новости (1080p)}",
             "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
           },
           {
-            "title": "365 days TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:365 days TV (576p)}",
             "action": "video:http://stream.mcquack.net/70/index.m3u8"
           },
           {
-            "title": "365 days TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:365 days TV (576p)}",
             "action": "video:https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "365 days TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:365 days TV (576p)}",
             "action": "video:https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": ".black (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:.black (576p)}",
             "action": "video:http://stream.mcquack.net/263/index.m3u8"
           },
           {
-            "title": ".red (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:.red (576p)}",
             "action": "video:http://5.188.159.128:8070/RED/index.m3u8"
           },
           {
-            "title": ".red (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:.red (576p)}",
             "action": "video:http://stream.mcquack.net/69/index.m3u8"
           },
           {
-            "title": ".red HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:.red HD (1080p)}",
             "action": "video:http://178.134.1.158:8081/red/index.m3u8"
           },
           {
-            "title": ".sci-fi (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:.sci-fi (576p)}",
             "action": "video:http://s7.merlive.am/Sci-Fi/index.m3u8"
           },
           {
-            "title": ".sci-fi (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:.sci-fi (576p)}",
             "action": "video:http://stream.mcquack.net/180/index.m3u8"
           },
           {
-            "title": "A1 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:A1 (576p)}",
             "action": "video:http://s7.merlive.am/Amedia1/index.m3u8"
           },
           {
-            "title": "A2 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:A2 (576p)}",
             "action": "video:http://s7.merlive.am/Amedia2/index.m3u8"
           },
           {
-            "title": "Afontovo",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Afontovo}",
             "action": "video:https://stream.afontovo.ru/hd.m3u8"
           },
           {
-            "title": "AIST TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:AIST TV (576p)}",
             "action": "video:http://194.143.148.28:8080/Aist/index.m3u8"
           },
           {
-            "title": "Amedia Hit (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Amedia Hit (1080p)}",
             "action": "video:http://stream.mcquack.net/162/index.m3u8"
           },
           {
-            "title": "Amedia Hit (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Amedia Hit (576p)}",
             "action": "video:http://flussonic.linkintel.ru/amedia-hit/index.m3u8"
           },
           {
-            "title": "Ani (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Ani (576p)}",
             "action": "video:http://46.32.176.50/anitv/index.m3u8"
           },
           {
-            "title": "Ani (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Ani (576p)}",
             "action": "video:http://flussonic.linkintel.ru/Ani/index.m3u8"
           },
           {
-            "title": "Ani (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Ani (576p)}",
             "action": "video:http://s7.merlive.am/Ani/index.m3u8"
           },
           {
-            "title": "Ani (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Ani (576p)}",
             "action": "video:http://stream.mcquack.net/306/index.m3u8"
           },
           {
-            "title": "Animal Planet (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Animal Planet (1080p)}",
             "action": "video:http://stream.mcquack.net/114/index.m3u8"
           },
           {
-            "title": "Animal Planet (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Animal Planet (576p)}",
             "action": "video:http://s7.merlive.am/animalplanet/index.m3u8"
           },
           {
-            "title": "Arsenal (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Arsenal (576p)}",
             "action": "video:https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "ART (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:ART (576p)}",
             "action": "video:http://89.104.114.24:8080/art/index.m3u8"
           },
           {
-            "title": "ART (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:ART (576p)}",
             "action": "video:http://185.23.80.23:8080/ART/index.m3u8"
           },
           {
-            "title": "Auto Plus (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Auto Plus (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Avto24 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
-            "action": "video:http://s7.merlive.am/avto24/index.m3u8"
-          },
-          {
-            "title": "Avto24 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
-            "action": "video:http://stream.mcquack.net/78/index.m3u8"
-          },
-          {
-            "title": "Avto24 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
-            "action": "video:https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv"
-          },
-          {
-            "title": "Baby Time (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Baby Time (576p)}",
             "action": "video:http://178.134.1.158:8081/babytime/index.m3u8"
           },
           {
-            "title": "Baby Time (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Baby Time (576p)}",
             "action": "video:https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Balabol (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Balabol (1080p)}",
             "action": "video:https://cdn-dvr.ntv.ru/Balabol/index.m3u8"
           },
           {
-            "title": "Big Planet (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Big Planet (576p)}",
             "action": "video:https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Blokbaster HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Blokbaster HD (1080p)}",
             "action": "video:http://stream.mcquack.net/364/index.m3u8"
           },
           {
-            "title": "Bober (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Bober (576p)}",
             "action": "video:http://88.212.15.50/live/test_bober/playlist.m3u8"
           },
           {
-            "title": "Bober (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Bober (576p)}",
             "action": "video:https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Boks TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Boks TV (576p)}",
             "action": "video:http://s7.merlive.am/BoxTV/index.m3u8"
           },
           {
-            "title": "Boks TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Boks TV (576p)}",
             "action": "video:http://stream.mcquack.net/154/index.m3u8"
           },
           {
-            "title": "Bollywood HD (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Bollywood HD (576p)}",
             "action": "video:http://176.118.197.101/Bollywood_HD/index.m3u8"
           },
           {
-            "title": "BRIDGE (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE (576p)}",
             "action": "video:http://178.134.1.158:8081/BRIDGE/index.m3u8"
           },
           {
-            "title": "BRIDGE (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE (576p)}",
             "action": "video:http://194.143.148.28:8080/RT_DOC/index.m3u8"
           },
           {
-            "title": "BRIDGE (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE (576p)}",
             "action": "video:http://stream.mcquack.net/318/index.m3u8"
           },
           {
-            "title": "BRIDGE Classic (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE Classic (576p)}",
             "action": "video:http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8"
           },
           {
-            "title": "BRIDGE Classic (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE Classic (576p)}",
             "action": "video:http://stream.mcquack.net/272/index.m3u8"
           },
           {
-            "title": "BRIDGE Classic (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE Classic (576p)}",
             "action": "video:https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "BRIDGE Deluxe HD (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE Deluxe HD (576p)}",
             "action": "video:http://stream.mcquack.net/92/index.m3u8"
           },
           {
-            "title": "BRIDGE Hits (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE Hits (576p)}",
             "action": "video:http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8"
           },
           {
-            "title": "BRIDGE Hits (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE Hits (576p)}",
             "action": "video:http://s7.merlive.am/BRIDGETV/index.m3u8"
           },
           {
-            "title": "BRIDGE Hits (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE Hits (576p)}",
             "action": "video:http://stream.mcquack.net/320/index.m3u8"
           },
           {
-            "title": "BRIDGE Rock (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:BRIDGE Rock (576p)}",
             "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8"
           },
           {
-            "title": "Carousel (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Carousel (1080p)}",
             "action": "video:http://s7.merlive.am/Karusel/index.m3u8"
           },
           {
-            "title": "Carousel (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Carousel (720p)}",
             "action": "video:http://185.37.150.46/Karusel/index.m3u8"
           },
           {
-            "title": "Carousel (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Carousel (576p)}",
             "action": "video:http://31.148.5.241/kanal_8/index.m3u8"
           },
           {
-            "title": "Carousel (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Carousel (576p)}",
             "action": "video:http://88.212.15.50/live/test_karusel/playlist.m3u8"
           },
           {
-            "title": "Carousel (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Carousel (576p)}",
             "action": "video:http://flussonic.linkintel.ru/Karusel/index.m3u8"
           },
           {
-            "title": "Carousel (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Carousel (576p)}",
             "action": "video:https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8"
           },
           {
-            "title": "Carousel International (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Carousel International (576p)}",
             "action": "video:https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Carousel SD (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Carousel SD (576p)}",
             "action": "video:http://stream.mcquack.net/120/index.m3u8"
           },
           {
-            "title": "Cartoon Classics",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cartoon Classics}",
             "action": "link:http://88.218.242.237:8001/Cartoon_Classics"
           },
           {
-            "title": "Channel 4 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 4 (1080p)}",
             "action": "video:https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8"
           },
           {
-            "title": "Channel 4 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 4 (576p)}",
             "action": "video:http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8"
           },
           {
-            "title": "Channel 5 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 5 (576p)}",
             "action": "video:http://31.148.5.241/kanal_5/index.m3u8"
           },
           {
-            "title": "Channel 5 International (576i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 5 International (576i)}",
             "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8"
           },
           {
-            "title": "Channel 5 International (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 5 International (576p)}",
             "action": "video:https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Channel 8 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 8 (576p)}",
             "action": "video:http://45.11.139.43:8555/8kanal/index.m3u8"
           },
           {
-            "title": "Channel 8 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 8 (576p)}",
             "action": "video:http://tshift-1.telecoma.tv/8channel/index.m3u8"
           },
           {
-            "title": "Channel 8 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 8 (576p)}",
             "action": "video:http://v4.proofix.ru/okino-tv/index.m3u8"
           },
           {
-            "title": "Channel 8 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 8 (576p)}",
             "action": "video:https://v4.proofix.ru/8tv-russia/index.m3u8"
           },
           {
-            "title": "Channel 8 Novosibirsk (480i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 8 Novosibirsk (480i)}",
             "action": "video:https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8"
           },
           {
-            "title": "Channel 10 (576i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 10 (576i)}",
             "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
           },
           {
-            "title": "Channel One (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel One (576p)}",
             "action": "video:http://31.148.5.241/kanal_1/index.m3u8"
           },
           {
-            "title": "Channel One (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel One (576p)}",
             "action": "video:http://45.153.24.78/1TV/index.m3u8"
           },
           {
-            "title": "Channel One (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel One (576p)}",
             "action": "video:http://178.217.49.7/1/index.m3u8"
           },
           {
-            "title": "Channel One (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel One (576p)}",
             "action": "video:http://s7.merlive.am/pervyj/index.m3u8"
           },
           {
-            "title": "Channel One CIS (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel One CIS (576p)}",
             "action": "video:https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Channel One Europa (480p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel One Europa (480p)}",
             "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
           },
           {
-            "title": "Channel One HD (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel One HD (720p)}",
             "action": "link:https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd"
           },
           {
-            "title": "Channel One HD (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel One HD (720p)}",
             "action": "video:https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Che! (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Che! (576p)}",
             "action": "video:http://flussonic.linkintel.ru/che/index.m3u8"
           },
           {
-            "title": "Che! (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Che! (576p)}",
             "action": "video:http://s7.merlive.am/Che/index.m3u8"
           },
           {
-            "title": "Cinema (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cinema (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Cinema (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cinema (576p)}",
             "action": "video:http://flussonic.linkintel.ru/cinema/index.m3u8"
           },
           {
-            "title": "Cinema (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cinema (576p)}",
             "action": "video:http://s7.merlive.am/sinema/index.m3u8"
           },
           {
-            "title": "Cinema",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cinema}",
             "action": "video:http://catchup.videoline.ru/cinema/playlist.m3u8"
           },
           {
-            "title": "Classic Music (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Classic Music (1080p)}",
             "action": "video:http://stream.mcquack.net/312/index.m3u8"
           },
           {
-            "title": "Da Vinci (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Da Vinci (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Da Vinci (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Da Vinci (576p)}",
             "action": "video:http://s7.merlive.am/DaVinci/index.m3u8"
           },
           {
-            "title": "Da Vinci (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Da Vinci (576p)}",
             "action": "video:http://stream.mcquack.net/238/index.m3u8"
           },
           {
-            "title": "Da Vinci (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Da Vinci (576p)}",
             "action": "video:https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "DanceHits80",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:DanceHits80}",
             "action": "video:http://dancehits80.denvs.ru:8080/index.m3u8"
           },
           {
-            "title": "Detski mir (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Detski mir (576p)}",
             "action": "video:http://s7.merlive.am/DetskiMir/index.m3u8"
           },
           {
-            "title": "Detskiy (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Detskiy (576p)}",
             "action": "video:https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Detvora+ (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Detvora+ (1080p)}",
             "action": "video:https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8"
           },
           {
-            "title": "Dikaya okhota HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dikaya okhota HD (1080p)}",
             "action": "video:http://stream.mcquack.net/274/index.m3u8"
           },
           {
-            "title": "Dikaya rybalka HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dikaya rybalka HD (1080p)}",
             "action": "video:http://stream.mcquack.net/275/index.m3u8"
           },
           {
-            "title": "Dikij (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dikij (576p)}",
             "action": "video:https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Discovery Channel (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Discovery Channel (1080p)}",
             "action": "video:http://stream.mcquack.net/177/index.m3u8"
           },
           {
-            "title": "Doctor (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Doctor (576p)}",
             "action": "video:http://178.134.1.158:8081/doktor/index.m3u8"
           },
           {
-            "title": "Doctor (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Doctor (576p)}",
             "action": "video:http://stream.mcquack.net/80/index.m3u8"
           },
           {
-            "title": "Doctor (576i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Doctor (576i)}",
             "action": "video:https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Dom kino (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dom kino (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Dom kino (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dom kino (576p)}",
             "action": "video:http://88.212.15.50/live/test_dom_kino/playlist.m3u8"
           },
           {
-            "title": "Dom kino (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dom kino (576p)}",
             "action": "video:http://s7.merlive.am/Domkino/index.m3u8"
           },
           {
-            "title": "Dom kino (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dom kino (576p)}",
             "action": "video:http://stream.mcquack.net/236/index.m3u8"
           },
           {
-            "title": "Dom kino International (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dom kino International (576p)}",
             "action": "video:https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Dom kino Premium (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dom kino Premium (576p)}",
             "action": "video:http://88.212.15.50/live/test_dom_kino_premium/playlist.m3u8"
           },
           {
-            "title": "Dom kino Premium HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dom kino Premium HD (1080p)}",
             "action": "video:http://stream.mcquack.net/108/index.m3u8"
           },
           {
-            "title": "Dom kino Premium HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dom kino Premium HD (1080p)}",
             "action": "video:https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Domashnie Zhivotnye (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Domashnie Zhivotnye (576p)}",
             "action": "video:https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Domashnie Zhivotnye (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Domashnie Zhivotnye (576p)}",
             "action": "video:https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Domashniy (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Domashniy (576p)}",
             "action": "video:http://31.148.5.241/kanal_14/index.m3u8"
           },
           {
-            "title": "Domashniy (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Domashniy (576p)}",
             "action": "video:https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Domashniy SD (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Domashniy SD (576p)}",
             "action": "video:http://stream.mcquack.net/227/index.m3u8"
           },
           {
-            "title": "Dorama (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dorama (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Dorama (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dorama (576p)}",
             "action": "video:https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Dorama HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dorama HD (1080p)}",
             "action": "video:http://stream.mcquack.net/412/index.m3u8"
           },
           {
-            "title": "Drive (576i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Drive (576i)}",
             "action": "video:https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Duma TV (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Duma TV (720p)}",
             "action": "video:http://185.23.80.23:8080/DumaTV/index.m3u8"
           },
           {
-            "title": "Dushevnoe HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dushevnoe HD (1080p)}",
             "action": "video:http://stream.mcquack.net/213/index.m3u8"
           },
           {
-            "title": "Enisey (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Enisey (576p)}",
             "action": "video:http://tshift-1.telecoma.tv/enisei/index.m3u8"
           },
           {
-            "title": "Europa Plus TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Europa Plus TV (576p)}",
             "action": "video:https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Europa Plus TV Belarus (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Europa Plus TV Belarus (576p)}",
             "action": "video:http://46.53.200.153:7777/play/EuropaPlus/index.m3u8"
           },
           {
-            "title": "Europa Plus TV SD (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Europa Plus TV SD (576p)}",
             "action": "video:http://stream.mcquack.net/184/index.m3u8"
           },
           {
-            "title": "Evrokino (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Evrokino (576p)}",
             "action": "video:http://176.118.197.101/Evrokino/index.m3u8"
           },
           {
-            "title": "Evrokino (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Evrokino (576p)}",
             "action": "video:https://fs.uplink.kz/eurokino/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Evrokino HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Evrokino HD (1080p)}",
             "action": "video:http://stream.mcquack.net/385/index.m3u8"
           },
           {
-            "title": "Extreme Sports Channel (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Extreme Sports Channel (576p)}",
             "action": "video:http://46.32.176.50/extremesport/index.m3u8"
           },
           {
-            "title": "Extreme Sports Channel (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Extreme Sports Channel (576p)}",
             "action": "video:https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "FAN (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FAN (576p)}",
             "action": "video:http://stream.mcquack.net/420/index.m3u8"
           },
           {
-            "title": "Fashion&LifeStyle (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Fashion&LifeStyle (1080p)}",
             "action": "video:http://stream.mcquack.net/119/index.m3u8"
           },
           {
-            "title": "FashionTV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FashionTV (1080p)}",
             "action": "video:http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8"
           },
           {
-            "title": "FON Music (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FON Music (576p)}",
             "action": "video:http://s7.merlive.am/TNTMusic/index.m3u8"
           },
           {
-            "title": "Fon Music (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Fon Music (576p)}",
             "action": "video:http://stream.mcquack.net/317/index.m3u8"
           },
           {
-            "title": "FON Music (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FON Music (576p)}",
             "action": "video:https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "FON TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FON TV (1080p)}",
             "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8"
           },
           {
-            "title": "FON TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FON TV (1080p)}",
             "action": "video:https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8"
           },
           {
-            "title": "Food Network (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Food Network (1080p)}",
             "action": "video:http://stream.mcquack.net/298/index.m3u8"
           },
           {
-            "title": "Food Network (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Food Network (576p)}",
             "action": "video:http://s7.merlive.am/FoodNetwork/index.m3u8"
           },
           {
-            "title": "FoodTime (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FoodTime (1080p)}",
             "action": "video:http://stream.mcquack.net/216/index.m3u8"
           },
           {
-            "title": "Fox (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Fox (576p)}",
             "action": "video:http://stream.mcquack.net/182/index.m3u8"
           },
           {
-            "title": "Fox Life (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Fox Life (576p)}",
             "action": "video:http://stream.mcquack.net/129/index.m3u8"
           },
           {
-            "title": "Friday! (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Friday! (576p)}",
             "action": "video:http://31.148.5.241/kanal_16/index.m3u8"
           },
           {
-            "title": "Friday! (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Friday! (576p)}",
             "action": "video:http://flussonic.linkintel.ru/Pyatnica/index.m3u8"
           },
           {
-            "title": "Friday! (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Friday! (576p)}",
             "action": "video:http://s7.merlive.am/Pyatnica/index.m3u8"
           },
           {
-            "title": "Friday! (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Friday! (576p)}",
             "action": "video:http://stream.mcquack.net/181/index.m3u8"
           },
           {
-            "title": "Friday! International Kazakhstan (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Friday! International Kazakhstan (576p)}",
             "action": "video:https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Glazami Turista (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Glazami Turista (1080p)}",
             "action": "video:http://s7.merlive.am/glazamituristahd/index.m3u8"
           },
           {
-            "title": "Glazami Turista (576i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Glazami Turista (576i)}",
             "action": "video:https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Gorodskoy telekanal (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Gorodskoy telekanal (720p)}",
             "action": "video:https://gtk.tv/hls/gtyar.m3u8"
           },
           {
-            "title": "Groznyj (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Groznyj (720p)}",
             "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8"
           },
           {
-            "title": "Gulli Girl (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Gulli Girl (720p)}",
             "action": "video:https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Gulli Girl (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Gulli Girl (576p)}",
             "action": "video:http://flussonic.linkintel.ru/gulli_girl/index.m3u8"
           },
           {
-            "title": "Gulli Girl (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Gulli Girl (576p)}",
             "action": "video:http://stream.mcquack.net/305/index.m3u8"
           },
           {
-            "title": "Gulli Girl (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Gulli Girl (576p)}",
             "action": "video:https://live-3.otcnet.ru/GulliGirl/index.m3u8"
           },
           {
-            "title": "Hit HD (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Hit HD (1080p)}",
             "action": "video:http://stream.mcquack.net/363/index.m3u8"
           },
           {
-            "title": "Home 4K",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Home 4K}",
             "action": "video:http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8"
           },
           {
-            "title": "Horoshee Kino (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Horoshee Kino (720p)}",
             "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8"
           },
           {
-            "title": "Illusion+ (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Illusion+ (576p)}",
             "action": "video:http://176.118.197.101/Illuzion+/index.m3u8"
           },
           {
-            "title": "India (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:India (576p)}",
             "action": "video:https://fs.uplink.kz/india/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Indiyskoye Kino (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Indiyskoye Kino (1080p)}",
             "action": "video:https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Indiyskoye Kino (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Indiyskoye Kino (576p)}",
             "action": "video:http://188.113.190.12/329/index.m3u8"
           },
           {
-            "title": "Indiyskoye Kino (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Indiyskoye Kino (576p)}",
             "action": "video:http://stream.mcquack.net/104/index.m3u8"
           },
           {
-            "title": "Indiyskoye Kino (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Indiyskoye Kino (576p)}",
             "action": "video:https://fs.uplink.kz/indiyskoe_kino/mono.m3u8?token=onlinetv"
           },
           {
-            "title": "Insayt TV (2160p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Insayt TV (2160p)}",
             "action": "video:https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8"
           },
           {
-            "title": "Insayt TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Insayt TV (1080p)}",
             "action": "video:http://stream.mcquack.net/361/index.m3u8"
           },
           {
-            "title": "Investigation Discovery (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Investigation Discovery (1080p)}",
             "action": "video:http://stream.mcquack.net/205/index.m3u8"
           },
           {
-            "title": "Istoki (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Istoki (1080p)}",
             "action": "video:https://istoki.tv/live/stream1/playlist.m3u8"
           },
           {
-            "title": "Istoriya (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Istoriya (576p)}",
             "action": "video:http://s7.merlive.am/History2/index.m3u8"
           },
           {
-            "title": "Istoriya (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Istoriya (576p)}",
             "action": "video:https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv"
           }
         ]
@@ -1375,908 +914,599 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "Украина ТВ (149)",
+      "label": "{txt:msx-large:msx-white:Украина ТВ (146)}",
       "data": {
         "type": "pages",
-        "headline": "Украина ТВ",
+        "headline": "{txt:msx-large:msx-white:Украина ТВ}",
         "template": {
-          "type": "separate",
-          "layout": "0,0,3,2",
-          "color": "msx-glass"
+          "type": "control",
+          "layout": "0,0,6,2",
+          "color": "msx-glass",
+          "alignment": "center"
         },
         "items": [
           {
-            "title": "1+1 International HD (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:1+1 International HD (720p)}",
             "action": "video:https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8"
           },
           {
-            "title": "1+1 Marafon (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:1+1 Marafon (1080p)}",
             "action": "video:https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8"
           },
           {
-            "title": "1+1 Ukraina (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:1+1 Ukraina (1080p)}",
             "action": "video:http://stream.mcquack.net/219/index.m3u8"
           },
           {
-            "title": "2+2 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:2+2 (1080p)}",
             "action": "video:http://stream.mcquack.net/173/index.m3u8"
           },
           {
-            "title": "4ever Cinema (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:4ever Cinema (1080p)}",
             "action": "video:http://stream.mcquack.net/258/index.m3u8"
           },
           {
-            "title": "4ever Drama (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:4ever Drama (1080p)}",
             "action": "video:http://stream.mcquack.net/260/index.m3u8"
           },
           {
-            "title": "4ever Music (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:4ever Music (1080p)}",
             "action": "video:http://stream.mcquack.net/257/index.m3u8"
           },
           {
-            "title": "4ever Theater (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:4ever Theater (1080p)}",
             "action": "video:http://stream.mcquack.net/259/index.m3u8"
           },
           {
-            "title": "6 sotok (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:6 sotok (1080p)}",
             "action": "video:http://stream.mcquack.net/405/index.m3u8"
           },
           {
-            "title": "11 Kanal (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:11 Kanal (720p)}",
             "action": "video:https://11tv-dp.cdn-04.cosmonova.net.ua/hls/11tv-dp_ua_hi/index.m3u8"
           },
           {
-            "title": "24 Kanal (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
-            "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8"
-          },
-          {
-            "title": "24 Канал (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
-            "action": "video:https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8"
-          },
-          {
-            "title": "36.6 TV",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:36.6 TV}",
             "action": "video:https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8"
           },
           {
-            "title": "100% News (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
-            "action": "video:http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8"
-          },
-          {
-            "title": "¡Viva Latino! (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:¡Viva Latino! (1080p)}",
             "action": "video:http://stream.mcquack.net/285/index.m3u8"
           },
           {
-            "title": "Apostrophe TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Apostrophe TV (1080p)}",
             "action": "video:https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8"
           },
           {
-            "title": "Army TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Army TV (1080p)}",
             "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8"
           },
           {
-            "title": "Army TV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Army TV (576p)}",
             "action": "video:http://195.54.52.40/test/index.m3u8"
           },
           {
-            "title": "ATR (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:ATR (1080p)}",
             "action": "video:http://stream.mcquack.net/244/index.m3u8"
           },
           {
-            "title": "ATR (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:ATR (720p)}",
             "action": "video:https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8"
           },
           {
-            "title": "Avers (480p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Avers (480p)}",
             "action": "video:https://avers.pp.ua/hls/efir.m3u8"
           },
           {
-            "title": "Bigudi (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Bigudi (576p)}",
             "action": "video:http://stream.mcquack.net/340/index.m3u8"
           },
           {
-            "title": "Black (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Black (1080p)}",
             "action": "video:http://stream.mcquack.net/283/index.m3u8"
           },
           {
-            "title": "Black Sea TV",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Black Sea TV}",
             "action": "video:https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8"
           },
           {
-            "title": "Bolt (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Bolt (1080p)}",
             "action": "video:http://stream.mcquack.net/73/index.m3u8"
           },
           {
-            "title": "Channel 5 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 5 (1080p)}",
             "action": "video:http://stream.mcquack.net/291/index.m3u8"
           },
           {
-            "title": "Channel 5 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 5 (1080p)}",
             "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8"
           },
           {
-            "title": "Channel 7 Ukraine (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 7 Ukraine (720p)}",
             "action": "video:http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8"
           },
           {
-            "title": "Channel 7 Ukraine (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 7 Ukraine (720p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/7tvod-abr/playlist.m3u8"
           },
           {
-            "title": "Channel 8",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Channel 8}",
             "action": "video:https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8"
           },
           {
-            "title": "Chemodan TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Chemodan TV (1080p)}",
             "action": "video:http://stream.mcquack.net/399/index.m3u8"
           },
           {
-            "title": "Cherniveckiy promin (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cherniveckiy promin (720p)}",
             "action": "video:https://langate.tv/promin/live_720/index.m3u8"
           },
           {
-            "title": "Cine+",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cine+}",
             "action": "video:http://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR"
           },
           {
-            "title": "Cine+ Hit",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cine+ Hit}",
             "action": "video:http://777905.live.tvstitch.com/playlist.m3u8?master=539&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw=="
           },
           {
-            "title": "Cine+ Kids (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cine+ Kids (576p)}",
             "action": "video:http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8"
           },
           {
-            "title": "Cine+ Kids",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cine+ Kids}",
             "action": "video:http://777905.live.tvstitch.com/playlist.m3u8?master=540&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNzUvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI5MDYmc3Q9TUtpMWlxbmN6NGFDdjRrdmN0TkVtUQ=="
           },
           {
-            "title": "Cine+ Legend",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Cine+ Legend}",
             "action": "video:http://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ=="
           },
           {
-            "title": "Continent E (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Continent E (1080p)}",
             "action": "video:http://stream.mcquack.net/449/index.m3u8"
           },
           {
-            "title": "Dacha (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dacha (1080p)}",
             "action": "video:https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8"
           },
           {
-            "title": "DIM (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:DIM (576p)}",
             "action": "video:http://stream.mcquack.net/383/index.m3u8"
           },
           {
-            "title": "DIM",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:DIM}",
             "action": "video:https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8"
           },
           {
-            "title": "DiviSport (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:DiviSport (1080p)}",
             "action": "video:http://stream.mcquack.net/457/index.m3u8"
           },
           {
-            "title": "DniproTV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:DniproTV (1080p)}",
             "action": "video:http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8"
           },
           {
-            "title": "Dynamo Kyiv TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Dynamo Kyiv TV (1080p)}",
             "action": "video:http://stream.mcquack.net/396/index.m3u8"
           },
           {
-            "title": "Eko TV (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Eko TV (720p)}",
             "action": "video:https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8"
           },
           {
-            "title": "Enter-Film (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Enter-Film (1080p)}",
             "action": "video:http://stream.mcquack.net/322/index.m3u8"
           },
           {
-            "title": "eQtv",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:eQtv}",
             "action": "link:http://91.228.35.249:8001/1:0:1:72:2FA8:13E:820000:0:0:0"
           },
           {
-            "title": "Equalympic (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Equalympic (1080p)}",
             "action": "video:http://stream.mcquack.net/485/index.m3u8"
           },
           {
-            "title": "Espreso TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Espreso TV (1080p)}",
             "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8"
           },
           {
-            "title": "Espreso TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Espreso TV (1080p)}",
             "action": "video:https://dash2.antik.sk/live/test_espresso/playlist.m3u8"
           },
           {
-            "title": "EU Music (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:EU Music (1080p)}",
             "action": "video:http://stream.mcquack.net/261/index.m3u8"
           },
           {
-            "title": "Fashion (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Fashion (1080p)}",
             "action": "video:http://stream.mcquack.net/288/index.m3u8"
           },
           {
-            "title": "Fashion TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Fashion TV (1080p)}",
             "action": "video:http://stream.mcquack.net/287/index.m3u8"
           },
           {
-            "title": "Fauna (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Fauna (576p)}",
             "action": "video:http://stream.mcquack.net/401/index.m3u8"
           },
           {
-            "title": "FilmUA Live",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FilmUA Live}",
             "action": "video:https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8"
           },
           {
-            "title": "FilmUADrama",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FilmUADrama}",
             "action": "video:https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8"
           },
           {
-            "title": "FREEDOM (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:FREEDOM (1080p)}",
             "action": "video:https://dash4.antik.sk/live/test_uatv/playlist.m3u8"
           },
           {
-            "title": "Freedom (FREEДOM) (UATV) (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Freedom (FREEДOM) (UATV) (720p)}",
             "action": "video:https://freedom.cdn-01.cosmonova.net.ua/mobile-app/main/freedom/master.m3u8"
           },
           {
-            "title": "GIT (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:GIT (720p)}",
             "action": "video:https://stream.uagit.tv/gittv.m3u8"
           },
           {
-            "title": "Happy Radio TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Happy Radio TV (1080p)}",
             "action": "video:https://tv.mediacp.eu:8081/happyradio/index.m3u8"
           },
           {
-            "title": "History2 Ukraine (360p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:History2 Ukraine (360p)}",
             "action": "video:http://dtv.vol.net.ua/H2-HD/index.m3u8"
           },
           {
-            "title": "History Ukraine",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:History Ukraine}",
             "action": "video:http://dtv.vol.net.ua/History_HD/index.m3u8"
           },
           {
-            "title": "Hollywood Ukraine (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Hollywood Ukraine (576p)}",
             "action": "video:http://dtv.vol.net.ua/Hollywood-HD/index.m3u8"
           },
           {
-            "title": "Hope Channel Ukraine",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Hope Channel Ukraine}",
             "action": "video:https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8"
           },
           {
-            "title": "I-UA.tv (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:I-UA.tv (1080p)}",
             "action": "video:https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8"
           },
           {
-            "title": "ICTV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:ICTV (1080p)}",
             "action": "video:http://stream.mcquack.net/158/index.m3u8"
           },
           {
-            "title": "ICTV2 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:ICTV2 (1080p)}",
             "action": "video:http://stream.mcquack.net/368/index.m3u8"
           },
           {
-            "title": "InRating TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:InRating TV (1080p)}",
             "action": "video:http://stream.mcquack.net/147/index.m3u8"
           },
           {
-            "title": "Inter (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Inter (1080p)}",
             "action": "video:http://stream.mcquack.net/174/index.m3u8"
           },
           {
-            "title": "Inter+ (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Inter+ (720p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8"
           },
           {
-            "title": "Inter+ HD",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Inter+ HD}",
             "action": "video:https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8"
           },
           {
-            "title": "IRT (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:IRT (720p)}",
             "action": "video:https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8"
           },
           {
-            "title": "Islandia (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Islandia (720p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8"
           },
           {
-            "title": "ITV (480p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:ITV (480p)}",
             "action": "video:https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8"
           },
           {
-            "title": "ITV HD (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:ITV HD (720p)}",
             "action": "video:http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8"
           },
           {
-            "title": "Izmail TV (384p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Izmail TV (384p)}",
             "action": "video:https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8"
           },
           {
-            "title": "K1 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:K1 (1080p)}",
             "action": "video:http://stream.mcquack.net/270/index.m3u8"
           },
           {
-            "title": "K2 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:K2 (1080p)}",
             "action": "video:http://stream.mcquack.net/324/index.m3u8"
           },
           {
-            "title": "K2 (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:K2 (720p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8"
           },
           {
-            "title": "Kino 1 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Kino 1 (1080p)}",
             "action": "video:http://stream.mcquack.net/395/index.m3u8"
           },
           {
-            "title": "Kino 2 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Kino 2 (1080p)}",
             "action": "video:http://stream.mcquack.net/465/index.m3u8"
           },
           {
-            "title": "Kinoliving (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Kinoliving (1080p)}",
             "action": "video:http://stream.mcquack.net/445/index.m3u8"
           },
           {
-            "title": "Kinowood (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Kinowood (1080p)}",
             "action": "video:http://stream.mcquack.net/446/index.m3u8"
           },
           {
-            "title": "Konkurent Ukraine",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Konkurent Ukraine}",
             "action": "video:http://775065.live.tvstitch.com/playlist.m3u8?master=311&source=aHR0cHM6Ly9obHMtY2RuMi5keXZ5YXBwLmNvbS9rb25rdXJlbnQtdWtyYWluYS90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg/dG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmphR0Z1Ym1Wc1gybGtJam96TVRFc0ltTm9ZVzV1Wld4ZmJtRnRaU0k2SWx4MU1EUXhZVngxTURRelpWeDFNRFF6WkZ4MU1EUXpZVngxTURRME0xeDFNRFEwTUZ4MU1EUXpOVngxTURRelpGeDFNRFEwTWlCY2RUQTBNak5jZFRBME0yRmNkVEEwTkRCY2RUQTBNekJjZFRBME5UZGNkVEEwTTJSY2RUQTBNekFpTENKcGNDSTZJakUzT0M0eE16WXVOREl1TWpJd0lpd2lZMjkxYm5SeWVTSTZJbFZyY21GcGJtVWlMQ0oxYzJWeVgybGtJam8zTkRBM0xDSjFjMlZ5WDNCb2IyNWxJam9pS3pNNE1Ea3pNRGsyTnpReU15SXNJblZ6WlhKZmNtOXNaWE1pT2xzaVkyeHBaVzUwSWwwc0luQnliMlpwYkdWZmFXUWlPalkwTnpFc0luTmxjM05wYjI1ZmFXUWlPaUprTURBNU5tSm1PQzB5TTJVMUxUUmxaVFl0WW1Vek5TMW1PREE0TXpsbFpqbGtPRFFpTENKbGJuWnBjbTl1YldWdWRDSTZJbkJ5YjJSMVkzUnBiMjRpTENKd2JHRjBabTl5YlNJNklrUmxjMnQwYjNBaUxDSjFjMlZ5WDJGblpXNTBJam9pVFc5NmFXeHNZVnd2TlM0d0lDaFhhVzVrYjNkeklFNVVJREV3TGpBN0lGZHBialkwT3lCNE5qUXBJRUZ3Y0d4bFYyVmlTMmwwWEM4MU16Y3VNellnS0V0SVZFMU1MQ0JzYVd0bElFZGxZMnR2S1NCRGFISnZiV1ZjTHpFMU1pNHdMakF1TUNCVFlXWmhjbWxjTHpVek55NHpOaUlzSW1WNGNDSTZNVGM0T0RNek5qTXdOSDAuOGgzdDlhSkFPUjh0djhvX0NZWjlDbHVuaTVvZ2NiRVFVcC1SbThlcUMwNA=="
           },
           {
-            "title": "Kus-Kus",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Kus-Kus}",
             "action": "video:https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8"
           },
           {
-            "title": "Kyiv (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Kyiv (1080p)}",
             "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8"
           },
           {
-            "title": "Lale",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Lale}",
             "action": "video:https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8"
           },
           {
-            "title": "Lux TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Lux TV (1080p)}",
             "action": "video:http://777905.live.tvstitch.com/stream.m3u8?channel=431&m=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9sdXgtdHYvdmlkZW8ubTN1OD90b2tlbj1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKamFHRnVibVZzWDJsa0lqbzBNekVzSW1Ob1lXNXVaV3hmYm1GdFpTSTZJa3hWV0NCVVZpSXNJbWx3SWpvaU1UYzRMakV6Tmk0ME1pNHlNakFpTENKamIzVnVkSEo1SWpvaVZXdHlZV2x1WlNJc0luVnpaWEpmYVdRaU9tNTFiR3dzSW5WelpYSmZjR2h2Ym1VaU9tNTFiR3dzSW5WelpYSmZjbTlzWlhNaU9sdGRMQ0p3Y205bWFXeGxYMmxrSWpwdWRXeHNMQ0p6WlhOemFXOXVYMmxrSWpvaU56ZGpabVUzTkdJdE1USmtaQzAwTTJSbExXSmtNVGt0WVRKaFptUmtabUUwT0RWaElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hOekk0TnpOOS5GV2NmZDBhOV93dEVONmozWS1GaFNFYzFjbV9uamh1VVZmWjhiZzVLcG84"
           },
           {
-            "title": "M1 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:M1 (1080p)}",
             "action": "video:http://dtv.vol.net.ua/M1-HD/index.m3u8"
           },
           {
-            "title": "M1 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:M1 (1080p)}",
             "action": "video:http://stream.mcquack.net/218/index.m3u8"
           },
           {
-            "title": "M2 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:M2 (1080p)}",
             "action": "video:http://stream.mcquack.net/330/index.m3u8"
           },
           {
-            "title": "Maincast Cybersport (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Maincast Cybersport (1080p)}",
             "action": "video:http://stream.mcquack.net/487/index.m3u8"
           },
           {
-            "title": "Maincast Sport (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Maincast Sport (1080p)}",
             "action": "video:http://stream.mcquack.net/490/index.m3u8"
           },
           {
-            "title": "Maincast Sport",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Maincast Sport}",
             "action": "link:srt://87.245.216.208:5001"
           },
           {
-            "title": "Mason TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Mason TV (1080p)}",
             "action": "video:http://stream.mcquack.net/346/index.m3u8"
           },
           {
-            "title": "Mega (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Mega (1080p)}",
             "action": "video:http://dtv.vol.net.ua/MEGA_HD/index.m3u8"
           },
           {
-            "title": "Mega (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Mega (1080p)}",
             "action": "video:http://stream.mcquack.net/325/index.m3u8"
           },
           {
-            "title": "Mega (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Mega (720p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8"
           },
           {
-            "title": "Megogo Music",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Megogo Music}",
             "action": "video:https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8"
           },
           {
-            "title": "MEGOGO Sport (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:MEGOGO Sport (1080p)}",
             "action": "video:http://5.188.159.128:8070/megogo_sport/index.m3u8"
           },
           {
-            "title": "Micto (360p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Micto (360p)}",
             "action": "video:http://93.78.206.172:8080/stream3/stream.m3u8"
           },
           {
-            "title": "Muzvar (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Muzvar (1080p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8"
           },
           {
-            "title": "My Ukraina+",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:My Ukraina+}",
             "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8"
           },
           {
-            "title": "My-Ukraina TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:My-Ukraina TV (1080p)}",
             "action": "video:http://stream.mcquack.net/442/index.m3u8"
           },
           {
-            "title": "Nashe Lubimoe Kino Ukraine (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Nashe Lubimoe Kino Ukraine (1080p)}",
             "action": "video:http://stream.mcquack.net/456/index.m3u8"
           },
           {
-            "title": "NASHE Music (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:NASHE Music (720p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8"
           },
           {
-            "title": "National Geographic Wild (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:National Geographic Wild (1080p)}",
             "action": "video:http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8"
           },
           {
-            "title": "National Geographic Wild (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:National Geographic Wild (720p)}",
             "action": "video:http://46.32.176.50/natgeowild/index.m3u8"
           },
           {
-            "title": "Nauka (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Nauka (576p)}",
             "action": "video:http://stream.mcquack.net/403/index.m3u8"
           },
           {
-            "title": "Niki Junior (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Niki Junior (1080p)}",
             "action": "video:http://stream.mcquack.net/262/index.m3u8"
           },
           {
-            "title": "Niki Kids (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Niki Kids (1080p)}",
             "action": "video:http://stream.mcquack.net/271/index.m3u8"
           },
           {
-            "title": "Novyi Channel (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Novyi Channel (1080p)}",
             "action": "video:http://stream.mcquack.net/157/index.m3u8"
           },
           {
-            "title": "Novyny.Live",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Novyny.Live}",
             "action": "link:rtmp://95.67.11.153/klive/stream"
           },
           {
-            "title": "NTN (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:NTN (1080p)}",
             "action": "video:http://stream.mcquack.net/326/index.m3u8"
           },
           {
-            "title": "NTN (1080i)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:NTN (1080i)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8"
           },
           {
-            "title": "Obozrevatel TV",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Obozrevatel TV}",
             "action": "video:https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8"
           },
           {
-            "title": "One Planet (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:One Planet (1080p)}",
             "action": "video:http://dtv.vol.net.ua/OnePlanet/index.m3u8"
           },
           {
-            "title": "One Planet (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:One Planet (1080p)}",
             "action": "video:http://stream.mcquack.net/448/index.m3u8"
           },
           {
-            "title": "OTSE (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:OTSE (1080p)}",
             "action": "video:http://stream.mcquack.net/329/index.m3u8"
           },
           {
-            "title": "OTV (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:OTV (576p)}",
             "action": "video:https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8"
           },
           {
-            "title": "Pershiy XTV Media (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Pershiy XTV Media (576p)}",
             "action": "video:https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8"
           },
           {
-            "title": "Pershyi (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Pershyi (1080p)}",
             "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8"
           },
           {
-            "title": "Pershyi avtomobilnyi (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Pershyi avtomobilnyi (1080p)}",
             "action": "video:http://stream.mcquack.net/404/index.m3u8"
           },
           {
-            "title": "Pershyi Zahidnyi (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Pershyi Zahidnyi (1080p)}",
             "action": "video:http://stream.mcquack.net/246/index.m3u8"
           },
           {
-            "title": "Pixel TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Pixel TV (1080p)}",
             "action": "video:http://stream.mcquack.net/323/index.m3u8"
           },
           {
-            "title": "Pixel TV (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Pixel TV (720p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8"
           },
           {
-            "title": "PLUSPLUS (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:PLUSPLUS (1080p)}",
             "action": "video:http://stream.mcquack.net/339/index.m3u8"
           },
           {
-            "title": "Prokino (360p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Prokino (360p)}",
             "action": "video:http://dtv.vol.net.ua/ProKino/index.m3u8"
           },
           {
-            "title": "PTV (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:PTV (720p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8"
           },
           {
-            "title": "Quiz TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Quiz TV (1080p)}",
             "action": "video:http://stream.mcquack.net/397/index.m3u8"
           },
           {
-            "title": "Rada TV (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Rada TV (720p)}",
             "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8"
           },
           {
-            "title": "RAZ 1 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:RAZ 1 (1080p)}",
             "action": "video:http://stream.mcquack.net/463/index.m3u8"
           },
           {
-            "title": "RAZ 2 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:RAZ 2 (1080p)}",
             "action": "video:http://stream.mcquack.net/464/index.m3u8"
           },
           {
-            "title": "RAZ 3 (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:RAZ 3 (720p)}",
             "action": "video:http://777905.live.tvstitch.com/playlist.m3u8?master=180&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g2NS90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDcxMDcwMCZzdD1MXzZYc2M4elNra3RCaWYyVzU1dWF3"
           },
           {
-            "title": "RAZ 3 International",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:RAZ 3 International}",
             "action": "video:https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8"
           },
           {
-            "title": "Renome (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Renome (576p)}",
             "action": "video:http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8"
           },
           {
-            "title": "Rybalka (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Rybalka (1080p)}",
             "action": "video:https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8"
           },
           {
-            "title": "Salt TV (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Salt TV (1080p)}",
             "action": "video:http://stream.mcquack.net/398/index.m3u8"
           },
           {
-            "title": "SK 1 (720p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:SK 1 (720p)}",
             "action": "video:http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8"
           },
           {
-            "title": "Sonce",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sonce}",
             "action": "video:https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8"
           },
           {
-            "title": "Sonce+",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sonce+}",
             "action": "video:http://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4xMjIuMTI1LjIzOjcwMDAvY2g0My90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTU3LjEyOC4yMzYuMjIzJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1NTE0NiZzdD02SC1HSlEtemw4X1NCQjMzRjVLTUpn"
           },
           {
-            "title": "Sport 1 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sport 1 (576p)}",
             "action": "video:http://stream.mcquack.net/391/index.m3u8"
           },
           {
-            "title": "Sport 1 Baltic (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sport 1 Baltic (1080p)}",
             "action": "video:http://stream.mcquack.net/461/index.m3u8"
           },
           {
-            "title": "Sport 2 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sport 2 (1080p)}",
             "action": "video:http://stream.mcquack.net/392/index.m3u8"
           },
           {
-            "title": "Sport 3 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sport 3 (1080p)}",
             "action": "video:http://stream.mcquack.net/393/index.m3u8"
           },
           {
-            "title": "Sport 4 (576p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sport 4 (576p)}",
             "action": "video:http://stream.mcquack.net/394/index.m3u8"
           },
           {
-            "title": "Sport 5 (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Sport 5 (1080p)}",
             "action": "video:http://stream.mcquack.net/212/index.m3u8"
           },
           {
-            "title": "STB (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:STB (1080p)}",
             "action": "video:http://stream.mcquack.net/156/index.m3u8"
           },
           {
-            "title": "Super+ (360p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Super+ (360p)}",
             "action": "video:http://dtv.vol.net.ua/super_plus/index.m3u8"
           }
         ]
@@ -2285,21 +1515,426 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "Спорт (1)",
+      "label": "{txt:msx-large:msx-white:Спорт (4)}",
       "data": {
         "type": "pages",
-        "headline": "Спорт",
+        "headline": "{txt:msx-large:msx-white:Спорт}",
         "template": {
-          "type": "separate",
-          "layout": "0,0,3,2",
-          "color": "msx-glass"
+          "type": "control",
+          "layout": "0,0,6,2",
+          "color": "msx-glass",
+          "alignment": "center"
         },
         "items": [
           {
-            "title": "Setanta Sports+ Ukraine (1080p)",
-            "image": "https://raw.githubusercontent.com/benzac-de/msx/master/images/tv.png",
-            "imageFiller": "fit",
+            "title": "{txt:msx-large:msx-white:Setanta Sports+ Ukraine (1080p)}",
             "action": "video:http://stream.mcquack.net/390/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Setanta Sports (1080p)}",
+            "action": "video:http://stream.mcquack.net/313/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Setanta Sports 3 (1080p)}",
+            "action": "video:http://85.117.61.84/setanta3/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Setanta Sports+ Georgia (1080p)}",
+            "action": "video:http://85.117.61.84/setanta2/index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "type": "button",
+      "icon": "folder",
+      "label": "{txt:msx-large:msx-white:Янгиликлар (88)}",
+      "data": {
+        "type": "pages",
+        "headline": "{txt:msx-large:msx-white:Янгиликлар}",
+        "template": {
+          "type": "control",
+          "layout": "0,0,6,2",
+          "color": "msx-glass",
+          "alignment": "center"
+        },
+        "items": [
+          {
+            "title": "{txt:msx-large:msx-white:РБК ТВ}",
+            "action": "video:https://online-video.rbc.ru/online/rbctv_480p/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Euronews Русский}",
+            "action": "video:https://rakuten-euronews-1-ru.samsung.wurl.tv/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Ала-Тоо 24}",
+            "action": "video:https://live.ktrk.kg/alatoo24/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:O'zbekiston 24 (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Avto24 (576p)}",
+            "action": "video:http://s7.merlive.am/avto24/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Avto24 (576p)}",
+            "action": "video:http://stream.mcquack.net/78/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Avto24 (576p)}",
+            "action": "video:https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:24 Kanal (720p)}",
+            "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:24 Канал (1080p)}",
+            "action": "video:https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:100% News (576p)}",
+            "action": "video:http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC Alba}",
+            "action": "link:https://cdn.stmify.com/bbc/stream/BBC_ALBA/hevc_iptv_mse_v0.mpd"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC Earth Czechia}",
+            "action": "video:http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC Earth Hungary}",
+            "action": "video:http://88.212.7.14/live/bbce_hun/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC Earth Romania (576i)}",
+            "action": "video:https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/ert/usergenrx8ofzq1kr.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC Earth Turkiye}",
+            "action": "video:https://nord.ayakkabiparti.lol/bbc/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC First Romania (576i)}",
+            "action": "video:https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC First Turkiye}",
+            "action": "video:http://88.212.7.14/live/bbc_first/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC Four}",
+            "action": "link:https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC Four/CBeebies (720p)}",
+            "action": "video:http://193.46.58.239:8080/CbeebiesHD/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC News Europe (576p)}",
+            "action": "video:http://46.32.176.50/bbcworld/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC News Europe (576p)}",
+            "action": "video:http://stream.mcquack.net/85/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC News Europe (576p)}",
+            "action": "video:https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC News North America (576p)}",
+            "action": "video:https://tvsen1.aynaott.com/shn6jGTk/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC News South Asia (720p)}",
+            "action": "video:https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC News South Asia}",
+            "action": "video:http://103.253.74.210:7070/stream/114/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC News UK HD (1080p)}",
+            "action": "link:http://45.153.96.44:8001"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC News UK HD (720p)}",
+            "action": "video:https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC One (720p)}",
+            "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC One London HD (720p)}",
+            "action": "video:http://193.239.186.231/BBC1/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC Two HD (720p)}",
+            "action": "video:https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:BBC UHD 4 (720p)}",
+            "action": "video:http://45.14.84.37/bbc4/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CBBC HD}",
+            "action": "link:https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:GB News (1080p)}",
+            "action": "video:https://amg01076-lightning-amg01076c7-lg-gb-2019.playouts.now.amagi.tv/playlist/amg01076-lightning-gbnews-lggb/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:GB News (1080p)}",
+            "action": "video:https://hlspackager.akamaized.net/live/DB/GB_NEWS/HLS/GB_NEWS.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:GB News (1080p)}",
+            "action": "video:https://live-gbnews-ssai-test.simplestreamcdn.com/v1/master/82267e84b9e5053b3fd0ade12cb1a146df74169a/gbnews-live-TEST/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:GB News (1080p)}",
+            "action": "video:https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:GB News (1080p)}",
+            "action": "video:https://live-gbnews.simplestreamcdn.com/s3/gbnews_subs/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Sky News Weather (720p)}",
+            "action": "video:https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Sky Sports News (576p)}",
+            "action": "video:https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:ABC News Live 1 (1080p)}",
+            "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:ABC News Live 6 (1080p)}",
+            "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:ABC News Live 7 (1080p)}",
+            "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:ABC News Live 8 (1080p)}",
+            "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:ABC News Live 9 (1080p)}",
+            "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:ABC News Live 10 (1080p)}",
+            "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Adult Swim West [Not 24/7;Geo-blocked]}",
+            "action": "video:https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:AKC TV Puppies 24/7 (1080p)}",
+            "action": "video:https://install.akctvcontrol.com/speed/broadcast/140/desktop-playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Cartoon Network [Not 24/7;Geo-blocked]}",
+            "action": "video:https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CBN News Channel (1080p)}",
+            "action": "video:https://fastly.live.brightcove.com/6380396819112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgwMzk2ODE5MTEyIn0.GDYp4IWtzwPkupEWeeOavnioVknO-Ev3UGlHvM1rE6I/playlist-hls.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CBS News Los Angeles}",
+            "action": "video:https://dai.google.com/linear/hls/pa/event/K_2aA7OVRTacJJli1oSi8w/stream/42e4ec14-fe53-469b-bc85-677ed0b245f4:ATL/variant/344ab3b460bc514714f94805d600b130/bandwidth/2121247.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Cheddar News (1080p)}",
+            "action": "video:https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN (720p)}",
+            "action": "video:https://tvsen6.aynaott.com/cnn/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN}",
+            "action": "video:https://p13.usnlive.com/stream/cnn.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN en Espanol (1080p)}",
+            "action": "video:https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN en Espanol (1080p)}",
+            "action": "video:https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN International (1080p)}",
+            "action": "video:https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN International (576p)}",
+            "action": "video:https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN International}",
+            "action": "video:http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN International Latin America (1080p)}",
+            "action": "video:http://168.228.44.241:9997/play/a073/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN International North America (1080p)}",
+            "action": "video:https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:CNN International South Asia}",
+            "action": "video:http://103.253.74.210:7070/stream/115/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Dateline 24/7 (1080p)}",
+            "action": "video:https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_channelId=99993007"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Dateline 24/7 (1080p)}",
+            "action": "video:https://dz59iptwz5rxs.cloudfront.net/live/master.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Fox News Channel (1080p)}",
+            "action": "video:https://tvsen6.aynaott.com/foxnews/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Fox News Channel}",
+            "action": "video:https://p14.usnlive.com/stream/foxnews.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Fox News International}",
+            "action": "video:http://103.253.74.210:7070/stream/124/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Fox News Radio (720p)}",
+            "action": "video:https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:HMI PROMZ NEWS (720p)}",
+            "action": "video:https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:KPVM Newsmax 2 (484p)}",
+            "action": "video:https://2-fss-2.streamhoster.com/pl_120/206858-4404556-1/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:NBC 5 Chicago Live News (1080p)}",
+            "action": "video:https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:NBC News NOW (1080p)}",
+            "action": "video:https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:NBC News NOW (1080p)}",
+            "action": "video:https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Newsmax 2 (720p)}",
+            "action": "video:https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Newsmax Spanish (1080p)}",
+            "action": "video:https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Newsmax TV (720p)}",
+            "action": "video:https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Newsy (1080p)}",
+            "action": "video:https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:NOW News Arabic (720p)}",
+            "action": "video:https://live.nowtelly.com/now_arabic/live/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:NOW News Global (720p)}",
+            "action": "video:https://nowhls.wns.live/hls/stream.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:NOW News Spanish (1080p)}",
+            "action": "video:https://live.nowtelly.com/now_spanish/live/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:NOW News USA (1080p)}",
+            "action": "video:https://live.nowtelly.com/now_usa/live_usa/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:One America News Network (720p)}",
+            "action": "video:http://23.237.104.106:8080/USA_OAN/index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:One America News Network}",
+            "action": "video:https://p14.usnlive.com/stream/oann.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Salem News Channel (1080p)}",
+            "action": "video:https://amg00732-salemmediagroup-snc-ono-ekp8j.amagi.tv/playlist/amg00732-salemmediagroup-snc-ono/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:Scripps News (1080p)}",
+            "action": "video:https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:W14DK-D 14.2 NEWSNET (720p)}",
+            "action": "video:https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:ABC News Live 3 (1080p)}",
+            "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:ABC News Live 4 (1080p)}",
+            "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:ABC News Live 5 (1080p)}",
+            "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8"
+          }
+        ]
+      }
+    },
+    {
+      "type": "button",
+      "icon": "smart-display",
+      "label": "{txt:msx-large:msx-white:YouTube}",
+      "data": {
+        "type": "pages",
+        "headline": "{txt:msx-large:msx-white:YouTube}",
+        "template": {
+          "type": "control",
+          "layout": "0,0,6,2",
+          "color": "msx-glass",
+          "alignment": "center"
+        },
+        "items": [
+          {
+            "title": "{txt:msx-large:msx-white:YouTube TV}",
+            "action": "link:https://www.youtube.com/tv"
+          },
+          {
+            "title": "{txt:msx-large:msx-white:YouTube (Очиқ)}",
+            "action": "link:https://www.youtube.com"
           }
         ]
       }
