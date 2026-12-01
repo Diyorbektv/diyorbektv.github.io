@@ -6,7 +6,7 @@
   "background": "https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=1920&q=80",
   "pages": [
     {
-      "headline": "DIYORBEK TV — 1 / 16",
+      "headline": "DIYORBEK TV — 1 / 23",
       "items": [
         {
           "id": "c1",
@@ -21,90 +21,90 @@
           "id": "c2",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "2. BIZ Music (TAS-IX)",
+          "title": "2. BIZ Cinema HD",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8"
+          "action": "video:https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8"
         },
         {
           "id": "c3",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "3. Макка ТВ (Қуръон)",
+          "title": "3. BIZ Music (TAS-IX)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c4",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "4. Мадина ТВ (Сунна)",
+          "title": "4. Макка ТВ (Қуръон)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8"
+          "action": "video:https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"
         },
         {
           "id": "c5",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "5. РБК ТВ",
+          "title": "5. Мадина ТВ (Сунна)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://online-video.rbc.ru/online/rbctv_480p/index.m3u8"
+          "action": "video:https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8"
         },
         {
           "id": "c6",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "6. 24KZ (Хабар 24)",
+          "title": "6. РБК ТВ",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://24kz-stream.kaztrk.kz/24kz/24kz/playlist.m3u8"
+          "action": "video:https://online-video.rbc.ru/online/rbctv_480p/index.m3u8"
         },
         {
           "id": "c7",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "7. Ала-Тоо 24",
+          "title": "7. 24KZ (Хабар 24)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live.ktrk.kg/alatoo24/index.m3u8"
+          "action": "video:https://24kz-stream.kaztrk.kz/24kz/24kz/playlist.m3u8"
         },
         {
           "id": "c8",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "8. oqil",
+          "title": "8. Ала-Тоо 24",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8"
+          "action": "video:https://live.ktrk.kg/alatoo24/index.m3u8"
         },
         {
           "id": "c9",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "9. Aqlvoy (1080p)",
+          "title": "9. oqil",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c10",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "10. Bolajon (576p)",
+          "title": "10. Aqlvoy (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1007/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8"
         },
         {
           "type": "button",
           "layout": "0,5,6,1",
-          "title": "« 16-саҳифа",
+          "title": "« 23-саҳифа",
           "alignment": "center",
           "color": "msx-white-soft",
-          "action": "focus:c151"
+          "action": "focus:c221"
         },
         {
           "type": "button",
@@ -117,97 +117,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 2 / 16",
+      "headline": "DIYORBEK TV — 2 / 23",
       "items": [
         {
           "id": "c11",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "11. Cheksiz TV",
+          "title": "11. Bolajon (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1007/playlist.m3u8"
         },
         {
           "id": "c12",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "12. Dasturxon TV (576p)",
+          "title": "12. Cheksiz TV",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c13",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "13. Dunyo bo'ylab (1080p)",
+          "title": "13. Dasturxon TV (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c14",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "14. Farg'ona MTRK (1080p)",
+          "title": "14. Dunyo bo'ylab (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c15",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "15. FTV (Uzbekistan) (576p)",
+          "title": "15. Farg'ona MTRK (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1018/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c16",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "16. Futbol TV (1080p)",
+          "title": "16. FTV (Uzbekistan) (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1018/playlist.m3u8"
         },
         {
           "id": "c17",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "17. Kinoteatr (1080p)",
+          "title": "17. Futbol TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8"
+          "action": "video:http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c18",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "18. Madaniyat va ma'rifat (576p)",
+          "title": "18. Kinoteatr (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c19",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "19. Mahalla (576p)",
+          "title": "19. Madaniyat va ma'rifat (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c20",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "20. Makon TV (576i)",
+          "title": "20. Mahalla (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8"
         },
         {
           "type": "button",
@@ -228,97 +228,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 3 / 16",
+      "headline": "DIYORBEK TV — 3 / 23",
       "items": [
         {
           "id": "c21",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "21. Milliy (1080p)",
+          "title": "21. Makon TV (576i)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c22",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "22. MiMi TV (720p)",
+          "title": "22. Milliy (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fl.biztv.media/MiMiTV_720/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c23",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "23. Muz TV Uzbekistan (1080p)",
+          "title": "23. MiMi TV (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8"
+          "action": "video:https://fl.biztv.media/MiMiTV_720/playlist.m3u8"
         },
         {
           "id": "c24",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "24. MY5 (576p)",
+          "title": "24. Muz TV Uzbekistan (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c25",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "25. Navo (576p)",
+          "title": "25. MY5 (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c26",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "26. Navoiy MTRK (576i)",
+          "title": "26. Navo (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c27",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "27. Nurafshon TV (1080p)",
+          "title": "27. Navoiy MTRK (576i)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c28",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "28. O'zbekiston 24 (1080p)",
+          "title": "28. Nurafshon TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c29",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "29. O'zbekiston (576p)",
+          "title": "29. O'zbekiston 24 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c30",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "30. O'zbekiston Tarixi (1080p)",
+          "title": "30. O'zbekiston (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8"
         },
         {
           "type": "button",
@@ -339,97 +339,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 4 / 16",
+      "headline": "DIYORBEK TV — 4 / 23",
       "items": [
         {
           "id": "c31",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "31. Qaraqalpaqstan (720p)",
+          "title": "31. O'zbekiston Tarixi (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1467/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c32",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "32. Renessans TV (576p)",
+          "title": "32. Qaraqalpaqstan (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1467/playlist.m3u8"
         },
         {
           "id": "c33",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "33. Sevimli TV (1080p)",
+          "title": "33. Renessans TV (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c34",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "34. Sport (Uzbekistan) (1080p)",
+          "title": "34. Sevimli TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c35",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "35. Taraqqiyot TV (1080p)",
+          "title": "35. Sport (Uzbekistan) (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c36",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "36. Toshkent (576p)",
+          "title": "36. Taraqqiyot TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c37",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "37. UzReport TV (1080p)",
+          "title": "37. Toshkent (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c38",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "38. Yoshlar (1080p)",
+          "title": "38. UzReport TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c39",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "39. Zo'r TV (576p)",
+          "title": "39. Yoshlar (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8"
         },
         {
           "id": "c40",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "40. TV1.KG (1080p)",
+          "title": "40. Zo'r TV (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://212.2.225.30:1935/live/site.stream/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8"
         },
         {
           "type": "button",
@@ -450,97 +450,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 5 / 16",
+      "headline": "DIYORBEK TV — 5 / 23",
       "items": [
         {
           "id": "c41",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "41. 31 Kanal (576p)",
+          "title": "41. TV1.KG (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/388/index.m3u8"
+          "action": "video:http://212.2.225.30:1935/live/site.stream/playlist.m3u8"
         },
         {
           "id": "c42",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "42. Abai TV (720p)",
+          "title": "42. 3ABN Russia (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8"
+          "action": "video:https://hls.tv.3angels.ru/stream.m3u8"
         },
         {
           "id": "c43",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "43. Almaty TV (576p)",
+          "title": "43. 5 minut tishiny (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv"
+          "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8"
         },
         {
           "id": "c44",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "44. Aqjaiyq (576p)",
+          "title": "44. 100% NEWS (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.kaztrk.kz/regional/oraltv/index.m3u8"
+          "action": "video:http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8"
         },
         {
           "id": "c45",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "45. Aqtobe (576p)",
+          "title": "45. 360° (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.kaztrk.kz/regional/aktobetv/index.m3u8"
+          "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
         },
         {
           "id": "c46",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "46. Astana TV (576p)",
+          "title": "46. 360° News (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/28/index.m3u8"
+          "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
         },
         {
           "id": "c47",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "47. Atameken Business (576p)",
+          "title": "47. 365 days TV (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv"
+          "action": "video:http://stream.mcquack.net/70/index.m3u8"
         },
         {
           "id": "c48",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "48. Atyray (720p)",
+          "title": "48. .black (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.kaztrk.kz/regional/atyrautv/index.m3u8"
+          "action": "video:http://stream.mcquack.net/263/index.m3u8"
         },
         {
           "id": "c49",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "49. Balapan (576p)",
+          "title": "49. .red HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv"
+          "action": "video:http://178.134.1.158:8081/red/index.m3u8"
         },
         {
           "id": "c50",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "50. Balapan HD (1080p)",
+          "title": "50. Abaza TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8"
+          "action": "video:https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8"
         },
         {
           "type": "button",
@@ -561,97 +561,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 6 / 16",
+      "headline": "DIYORBEK TV — 6 / 23",
       "items": [
         {
           "id": "c51",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "51. Balapan International (1080p)",
+          "title": "51. AIST TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live-3.otcnet.ru/Balapan/index.m3u8"
+          "action": "video:http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8"
         },
         {
           "id": "c52",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "52. Channel 7 (Kazakhstan) (576p)",
+          "title": "52. Almaty TV (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/27/index.m3u8"
+          "action": "video:https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c53",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "53. Channel One Eurasia (576p)",
+          "title": "53. Amedia Hit (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/perviy_kanal_evrasia/mono.m3u8?token=onlinetv"
+          "action": "video:http://stream.mcquack.net/162/index.m3u8"
         },
         {
           "id": "c54",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "54. Jibek Joly (576p)",
+          "title": "54. Angel TV Russian (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/jibek_joly/mono.m3u8?token=onlinetv"
+          "action": "video:https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8"
         },
         {
           "id": "c55",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "55. Jibek Joly HD (1080p)",
+          "title": "55. Animal Planet (Russia) (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
+          "action": "video:http://stream.mcquack.net/114/index.m3u8"
         },
         {
           "id": "c56",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "56. Khabar (576p)",
+          "title": "56. Apsua TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv"
+          "action": "video:https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null"
         },
         {
           "id": "c57",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "57. KinoBoevik (1080p)",
+          "title": "57. Arkhyz 24 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv"
+          "action": "video:https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8"
         },
         {
           "id": "c58",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "58. KTK (576p)",
+          "title": "58. Armenia TV Satellite (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/26/index.m3u8"
+          "action": "video:http://stream.mcquack.net/175/index.m3u8"
         },
         {
           "id": "c59",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "59. Mirovoe kino (1080p)",
+          "title": "59. Arsenal (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/mirovoe_kino/mono.m3u8?token=onlinetv"
+          "action": "video:https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c60",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "60. Novoe televidenie (720p)",
+          "title": "60. ART (Russia) (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8"
+          "action": "video:http://89.104.114.24:8080/art/index.m3u8"
         },
         {
           "type": "button",
@@ -672,97 +672,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 7 / 16",
+      "headline": "DIYORBEK TV — 7 / 23",
       "items": [
         {
           "id": "c61",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "61. NTK (576p)",
+          "title": "61. Astrahan 24 (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/389/index.m3u8"
+          "action": "video:https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8"
         },
         {
           "id": "c62",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "62. Ontustik (360p)",
+          "title": "62. Astrahan.Ru Sport (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.kaztrk.kz/regional/shymkenttv/index.m3u8"
+          "action": "video:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
         },
         {
           "id": "c63",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "63. Qazaqstan (1080p)",
+          "title": "63. Astrahan.Ru TV (480p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://vs137.vcdn.biz/6aa0d03eb8d337c5a12c8275477af53a_megogo/live/hls/b/700_2490_4000/u_sid/0/o/229009131/rsid/15fbd560-a86a-45ca-8058-baf9f5f61c8e/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/45.80.208.174*asn/u_srvc/84416/u_did/web_MjE7M10AtBKsWN3CHzhzNBgiG7LkULPx/type.live/chunklist-sid8840242905769027046-b4000000.m3u8"
+          "action": "video:https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8"
         },
         {
           "id": "c64",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "64. Qazaqstan HD (1080p)",
+          "title": "64. Atameken Business (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/71/index.m3u8"
+          "action": "video:https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c65",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "65. Qazaqstan International (1080p)",
+          "title": "65. ATR (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8"
+          "action": "video:http://stream.mcquack.net/244/index.m3u8"
         },
         {
           "id": "c66",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "66. QazSport (1080p)",
+          "title": "66. Auto Plus (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/72/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c67",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "67. Qyzyljar (720p)",
+          "title": "67. Baby Time (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.kaztrk.kz/regional/petropavltv/index.m3u8"
+          "action": "video:http://178.134.1.158:8081/babytime/index.m3u8"
         },
         {
           "id": "c68",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "68. Qyzylorda (720p)",
+          "title": "68. BabyFirst (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.kaztrk.kz/regional/kyzylordatv/index.m3u8"
+          "action": "video:https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
         },
         {
           "id": "c69",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "69. Rika TV (480p)",
+          "title": "69. Belarus-1 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8"
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8"
         },
         {
           "id": "c70",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "70. Semei (1080p)",
+          "title": "70. Belarus-1 HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream.kaztrk.kz/regional/semeytv/index.m3u8"
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8"
         },
         {
           "type": "button",
@@ -783,97 +783,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 8 / 16",
+      "headline": "DIYORBEK TV — 8 / 23",
       "items": [
         {
           "id": "c71",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "71. Silk Way (1080p)",
+          "title": "71. Belarus-2 HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8"
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8"
         },
         {
           "id": "c72",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "72. Sport+ Qazaqstan (1080p)",
+          "title": "72. Belarus-4 Gomel (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/sport+/mono.m3u8?token=onlinetv"
+          "action": "video:https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8"
         },
         {
           "id": "c73",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "73. TDK 42 (720p)",
+          "title": "73. Belarus-4 Vitebsk (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8"
+          "action": "video:https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8"
         },
         {
           "id": "c74",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "74. Turan TV (576p)",
+          "title": "74. Belarus-24 (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/turan_tv/mono.m3u8?token=onlinetv"
+          "action": "video:http://ott-7.sevstar.net/belarus24/index.m3u8"
         },
         {
           "id": "c75",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "75. Ulytau (720p)",
+          "title": "75. Belarus-24 HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://ulytau.tv/hls/master.m3u8"
+          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8"
         },
         {
           "id": "c76",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "76. Friday! International Kazakhstan (576p)",
+          "title": "76. Belgorod 24 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv"
+          "action": "video:https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8"
         },
         {
           "id": "c77",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "77. Xinjiang TV 8",
+          "title": "77. Big Asia (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1"
+          "action": "video:http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8"
         },
         {
           "id": "c78",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "78. 3ABN Russia (720p)",
+          "title": "78. Big Planet (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://hls.tv.3angels.ru/stream.m3u8"
+          "action": "video:https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c79",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "79. 100% NEWS (576p)",
+          "title": "79. Black Sea TV",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8"
+          "action": "video:https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8"
         },
         {
           "id": "c80",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "80. 360° (1080p)",
+          "title": "80. Blokbaster HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
+          "action": "video:http://stream.mcquack.net/364/index.m3u8"
         },
         {
           "type": "button",
@@ -894,97 +894,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 9 / 16",
+      "headline": "DIYORBEK TV — 9 / 23",
       "items": [
         {
           "id": "c81",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "81. 360° News (1080p)",
+          "title": "81. Bollywood HD Russia (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
+          "action": "video:https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8"
         },
         {
           "id": "c82",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "82. 365 days TV (576p)",
+          "title": "82. BRIDGE (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/70/index.m3u8"
+          "action": "video:http://178.134.1.158:8081/BRIDGE/index.m3u8"
         },
         {
           "id": "c83",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "83. .black (576p)",
+          "title": "83. BRIDGE Deluxe HD (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/263/index.m3u8"
+          "action": "video:http://stream.mcquack.net/92/index.m3u8"
         },
         {
           "id": "c84",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "84. .red HD (1080p)",
+          "title": "84. BRIDGE Rock (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://178.134.1.158:8081/red/index.m3u8"
+          "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8"
         },
         {
           "id": "c85",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "85. Abaza TV (1080p)",
+          "title": "85. BST (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8"
+          "action": "video:http://bst.bratsk.ru/hls/bst2/index.m3u8"
         },
         {
           "id": "c86",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "86. AIST TV (1080p)",
+          "title": "86. Carousel +4 (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8"
+          "action": "video:http://185.37.150.46/Karusel/index.m3u8"
         },
         {
           "id": "c87",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "87. Amedia Hit (1080p)",
+          "title": "87. Carousel International (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/162/index.m3u8"
+          "action": "video:https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c88",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "88. Angel TV Russian (720p)",
+          "title": "88. Cartoon Network CEE Ukraine (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8"
+          "action": "video:http://45.132.87.69:8080/cartoon_network/index.m3u8"
         },
         {
           "id": "c89",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "89. Animal Planet (Russia) (1080p)",
+          "title": "89. Channel 5 (Russia) (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/114/index.m3u8"
+          "action": "video:http://31.148.5.241/kanal_5/index.m3u8"
         },
         {
           "id": "c90",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "90. Apsua TV (1080p)",
+          "title": "90. Channel 5 International (576i)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null"
+          "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8"
         },
         {
           "type": "button",
@@ -1005,97 +1005,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 10 / 16",
+      "headline": "DIYORBEK TV — 10 / 23",
       "items": [
         {
           "id": "c91",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "91. Arkhyz 24 (1080p)",
+          "title": "91. Channel 7 (Kazakhstan) (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8"
+          "action": "video:http://stream.mcquack.net/27/index.m3u8"
         },
         {
           "id": "c92",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "92. Armenia TV Satellite (576p)",
+          "title": "92. Channel 8 (Russia) (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/175/index.m3u8"
+          "action": "video:http://45.11.139.43:8555/8kanal/index.m3u8"
         },
         {
           "id": "c93",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "93. Arsenal (576p)",
+          "title": "93. Channel 8 Novosibirsk (480i)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
+          "action": "video:https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8"
         },
         {
           "id": "c94",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "94. ART (Russia) (576p)",
+          "title": "94. Channel 9 (Israel) (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://89.104.114.24:8080/art/index.m3u8"
+          "action": "video:https://contact.gostreaming.tv/Con-11/index.m3u8"
         },
         {
           "id": "c95",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "95. Astrahan 24 (720p)",
+          "title": "95. Channel 10 (Russia) (576i)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8"
+          "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
         },
         {
           "id": "c96",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "96. Astrahan.Ru Sport (720p)",
+          "title": "96. Channel 12 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+          "action": "video:https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8"
         },
         {
           "id": "c97",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "97. Astrahan.Ru TV (480p)",
+          "title": "97. Channel One (Russia) Europa (480p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8"
+          "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
         },
         {
           "id": "c98",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "98. ATR (1080p)",
+          "title": "98. Channel One CIS (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/244/index.m3u8"
+          "action": "video:https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c99",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "99. Auto Plus (1080p)",
+          "title": "99. Channel One Eurasia (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8"
+          "action": "video:https://fs.uplink.kz/perviy_kanal_evrasia/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c100",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "100. Baby Time (576p)",
+          "title": "100. Chasse & Peche (540p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://178.134.1.158:8081/babytime/index.m3u8"
+          "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8"
         },
         {
           "type": "button",
@@ -1116,97 +1116,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 11 / 16",
+      "headline": "DIYORBEK TV — 11 / 23",
       "items": [
         {
           "id": "c101",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "101. BabyFirst (720p)",
+          "title": "101. Cinema (Russia) (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c102",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "102. Balabol (1080p)",
+          "title": "102. Classic Music (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://cdn-dvr.ntv.ru/Balabol/index.m3u8"
+          "action": "video:http://stream.mcquack.net/312/index.m3u8"
         },
         {
           "id": "c103",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "103. Belarus-1 (1080p)",
+          "title": "103. Crimea 24 (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8"
+          "action": "video:https://streaming.televizor-24-tochka.ru/live/28.m3u8"
         },
         {
           "id": "c104",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "104. Belarus-1 HD (1080p)",
+          "title": "104. Current Time TV (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8"
+          "action": "video:https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8"
         },
         {
           "id": "c105",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "105. Belarus-2 HD (1080p)",
+          "title": "105. Da Vinci (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c106",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "106. Belarus-4 Gomel (1080p)",
+          "title": "106. Dacha (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8"
+          "action": "video:https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8"
         },
         {
           "id": "c107",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "107. Belarus-4 Vitebsk (1080p)",
+          "title": "107. Dagestan (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8"
+          "action": "video:https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8"
         },
         {
           "id": "c108",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "108. Belarus-24 (576p)",
+          "title": "108. DanceHits80",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://ott-7.sevstar.net/belarus24/index.m3u8"
+          "action": "video:http://dancehits80.denvs.ru:8080/index.m3u8"
         },
         {
           "id": "c109",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "109. Belarus-24 HD (1080p)",
+          "title": "109. Detskiy (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c110",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "110. Belgorod 24 (1080p)",
+          "title": "110. Dikaya okhota HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8"
+          "action": "video:http://stream.mcquack.net/274/index.m3u8"
         },
         {
           "type": "button",
@@ -1227,97 +1227,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 12 / 16",
+      "headline": "DIYORBEK TV — 12 / 23",
       "items": [
         {
           "id": "c111",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "111. Big Asia (720p)",
+          "title": "111. Dikaya rybalka HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8"
+          "action": "video:http://stream.mcquack.net/275/index.m3u8"
         },
         {
           "id": "c112",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "112. Big Planet (576p)",
+          "title": "112. Dikij (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv"
+          "action": "video:https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c113",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "113. Black Sea TV",
+          "title": "113. Discovery Channel (Russia) (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8"
+          "action": "video:http://stream.mcquack.net/177/index.m3u8"
         },
         {
           "id": "c114",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "114. Blokbaster HD (1080p)",
+          "title": "114. Dom kino (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/364/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c115",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "115. Bollywood HD Russia (576p)",
+          "title": "115. Dom kino International (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8"
+          "action": "video:https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c116",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "116. BRIDGE (576p)",
+          "title": "116. Dom kino Premium HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://178.134.1.158:8081/BRIDGE/index.m3u8"
+          "action": "video:http://stream.mcquack.net/108/index.m3u8"
         },
         {
           "id": "c117",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "117. BRIDGE Deluxe HD (576p)",
+          "title": "117. Domashnie Zhivotnye (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/92/index.m3u8"
+          "action": "video:https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c118",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "118. BRIDGE Rock (576p)",
+          "title": "118. Domashniy (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8"
+          "action": "video:http://31.148.5.241/kanal_14/index.m3u8"
         },
         {
           "id": "c119",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "119. BST (1080p)",
+          "title": "119. Don 24 (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://bst.bratsk.ru/hls/bst2/index.m3u8"
+          "action": "video:https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8"
         },
         {
           "id": "c120",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "120. Carousel +4 (720p)",
+          "title": "120. Dorama (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://185.37.150.46/Karusel/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8"
         },
         {
           "type": "button",
@@ -1338,97 +1338,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 13 / 16",
+      "headline": "DIYORBEK TV — 13 / 23",
       "items": [
         {
           "id": "c121",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "121. Carousel International (576p)",
+          "title": "121. Dorama HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv"
+          "action": "video:http://stream.mcquack.net/412/index.m3u8"
         },
         {
           "id": "c122",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "122. Cartoon Network CEE Ukraine (576p)",
+          "title": "122. Drive (576i)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://45.132.87.69:8080/cartoon_network/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c123",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "123. Channel 5 (Russia) (576p)",
+          "title": "123. Duma TV (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://31.148.5.241/kanal_5/index.m3u8"
+          "action": "video:http://185.23.80.23:8080/DumaTV/index.m3u8"
         },
         {
           "id": "c124",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "124. Channel 5 International (576i)",
+          "title": "124. Dushevnoe HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8"
+          "action": "video:http://stream.mcquack.net/213/index.m3u8"
         },
         {
           "id": "c125",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "125. Channel 8 (Russia) (576p)",
+          "title": "125. DW Russian (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://45.11.139.43:8555/8kanal/index.m3u8"
+          "action": "video:https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8"
         },
         {
           "id": "c126",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "126. Channel 8 Novosibirsk (480i)",
+          "title": "126. Enisey (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8"
+          "action": "video:http://tshift-1.telecoma.tv/enisei/index.m3u8"
         },
         {
           "id": "c127",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "127. Channel 9 (Israel) (1080p)",
+          "title": "127. ETV+ (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://contact.gostreaming.tv/Con-11/index.m3u8"
+          "action": "video:https://sb.err.ee/live/etvpluss.m3u8"
         },
         {
           "id": "c128",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "128. Channel 10 (Russia) (576i)",
+          "title": "128. Eurasia (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
+          "action": "video:https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8"
         },
         {
           "id": "c129",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "129. Channel 12 (1080p)",
+          "title": "129. Eurosport 1 Russia (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8"
+          "action": "video:https://s7.iptv-24.net/1439/playlist.m3u8"
         },
         {
           "id": "c130",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "130. Channel One (Russia) Europa (480p)",
+          "title": "130. Eurosport 2 Russia (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
+          "action": "video:https://s7.iptv-24.net/1452/playlist.m3u8"
         },
         {
           "type": "button",
@@ -1449,97 +1449,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 14 / 16",
+      "headline": "DIYORBEK TV — 14 / 23",
       "items": [
         {
           "id": "c131",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "131. Channel One CIS (576p)",
+          "title": "131. Evrokino HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv"
+          "action": "video:http://stream.mcquack.net/385/index.m3u8"
         },
         {
           "id": "c132",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "132. Chasse & Peche (540p)",
+          "title": "132. Fauna (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8"
+          "action": "video:http://stream.mcquack.net/401/index.m3u8"
         },
         {
           "id": "c133",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "133. Cinema (Russia) (1080p)",
+          "title": "133. FilmUADrama",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8"
+          "action": "video:https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8"
         },
         {
           "id": "c134",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "134. Classic Music (1080p)",
+          "title": "134. Food Network (Russia) (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/312/index.m3u8"
+          "action": "video:http://stream.mcquack.net/298/index.m3u8"
         },
         {
           "id": "c135",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "135. Crimea 24 (576p)",
+          "title": "135. Fox (Russia) (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://streaming.televizor-24-tochka.ru/live/28.m3u8"
+          "action": "video:http://stream.mcquack.net/182/index.m3u8"
         },
         {
           "id": "c136",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "136. Current Time TV (1080p)",
+          "title": "136. Fox Life (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8"
+          "action": "video:http://stream.mcquack.net/129/index.m3u8"
         },
         {
           "id": "c137",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "137. Da Vinci (1080p)",
+          "title": "137. FREEDOM (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8"
+          "action": "video:https://dash4.antik.sk/live/test_uatv/playlist.m3u8"
         },
         {
           "id": "c138",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "138. Dacha (1080p)",
+          "title": "138. Friday! (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8"
+          "action": "video:http://31.148.5.241/kanal_16/index.m3u8"
         },
         {
           "id": "c139",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "139. Dagestan (1080p)",
+          "title": "139. Friday! International Kazakhstan (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8"
+          "action": "video:https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c140",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "140. DanceHits80",
+          "title": "140. Govorit Moskva (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://dancehits80.denvs.ru:8080/index.m3u8"
+          "action": "video:https://video.govoritmoskva.ru/rufm/index.m3u8"
         },
         {
           "type": "button",
@@ -1560,97 +1560,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 15 / 16",
+      "headline": "DIYORBEK TV — 15 / 23",
       "items": [
         {
           "id": "c141",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "141. Detskiy (576p)",
+          "title": "141. Groznyj (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8"
+          "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8"
         },
         {
           "id": "c142",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "142. Dikaya okhota HD (1080p)",
+          "title": "142. Gubernia Samara (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/274/index.m3u8"
+          "action": "video:http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8"
         },
         {
           "id": "c143",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "143. Dikaya rybalka HD (1080p)",
+          "title": "143. Gulli Girl (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/275/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8"
         },
         {
           "id": "c144",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "144. Dikij (576p)",
+          "title": "144. Hit HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8"
+          "action": "video:http://stream.mcquack.net/363/index.m3u8"
         },
         {
           "id": "c145",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "145. Discovery Channel (Russia) (1080p)",
+          "title": "145. Hit FM (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/177/index.m3u8"
+          "action": "video:https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8"
         },
         {
           "id": "c146",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "146. Dom kino (1080p)",
+          "title": "146. Home 4K",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8"
+          "action": "video:http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8"
         },
         {
           "id": "c147",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "147. Dom kino International (576p)",
+          "title": "147. Hope Channel Russia (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv"
+          "action": "video:https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8"
         },
         {
           "id": "c148",
           "type": "button",
           "layout": "6,3,6,1",
-          "title": "148. Dom kino Premium HD (1080p)",
+          "title": "148. Horoshee Kino (720p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/108/index.m3u8"
+          "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8"
         },
         {
           "id": "c149",
           "type": "button",
           "layout": "0,4,6,1",
-          "title": "149. Domashnie Zhivotnye (576p)",
+          "title": "149. India (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv"
+          "action": "video:https://fs.uplink.kz/india/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c150",
           "type": "button",
           "layout": "6,4,6,1",
-          "title": "150. Domashniy (576p)",
+          "title": "150. Indiyskoye Kino (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://31.148.5.241/kanal_14/index.m3u8"
+          "action": "video:https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8"
         },
         {
           "type": "button",
@@ -1671,70 +1671,97 @@
       ]
     },
     {
-      "headline": "DIYORBEK TV — 16 / 16",
+      "headline": "DIYORBEK TV — 16 / 23",
       "items": [
         {
           "id": "c151",
           "type": "button",
           "layout": "0,0,6,1",
-          "title": "151. Don 24 (1080p)",
+          "title": "151. Ingushetia (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8"
+          "action": "video:https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8"
         },
         {
           "id": "c152",
           "type": "button",
           "layout": "6,0,6,1",
-          "title": "152. Dorama (1080p)",
+          "title": "152. Inter+ HD",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8"
+          "action": "video:https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8"
         },
         {
           "id": "c153",
           "type": "button",
           "layout": "0,1,6,1",
-          "title": "153. Dorama HD (1080p)",
+          "title": "153. Investigation Discovery (Russia) (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/412/index.m3u8"
+          "action": "video:http://stream.mcquack.net/205/index.m3u8"
         },
         {
           "id": "c154",
           "type": "button",
           "layout": "6,1,6,1",
-          "title": "154. Drive (576i)",
+          "title": "154. Istoki (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8"
+          "action": "video:https://istoki.tv/live/stream1/playlist.m3u8"
         },
         {
           "id": "c155",
           "type": "button",
           "layout": "0,2,6,1",
-          "title": "155. Duma TV (720p)",
+          "title": "155. Izvestia (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://185.23.80.23:8080/DumaTV/index.m3u8"
+          "action": "video:http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8"
         },
         {
           "id": "c156",
           "type": "button",
           "layout": "6,2,6,1",
-          "title": "156. Dushevnoe HD (1080p)",
+          "title": "156. Jibek Joly (576p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:http://stream.mcquack.net/213/index.m3u8"
+          "action": "video:https://fs.uplink.kz/jibek_joly/mono.m3u8?token=onlinetv"
         },
         {
           "id": "c157",
           "type": "button",
           "layout": "0,3,6,1",
-          "title": "157. DW Russian (1080p)",
+          "title": "157. Jibek Joly HD (1080p)",
           "alignment": "left",
           "color": "msx-glass",
-          "action": "video:https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8"
+          "action": "video:https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
+        },
+        {
+          "id": "c158",
+          "type": "button",
+          "layout": "6,3,6,1",
+          "title": "158. Kapitan Fantastika (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/144/index.m3u8"
+        },
+        {
+          "id": "c159",
+          "type": "button",
+          "layout": "0,4,6,1",
+          "title": "159. Kentron TV (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/39/index.m3u8"
+        },
+        {
+          "id": "c160",
+          "type": "button",
+          "layout": "6,4,6,1",
+          "title": "160. Khabar (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv"
         },
         {
           "type": "button",
@@ -1743,6 +1770,702 @@
           "alignment": "center",
           "color": "msx-white-soft",
           "action": "focus:c141"
+        },
+        {
+          "type": "button",
+          "layout": "6,5,6,1",
+          "title": "17-саҳифа »",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c161"
+        }
+      ]
+    },
+    {
+      "headline": "DIYORBEK TV — 17 / 23",
+      "items": [
+        {
+          "id": "c161",
+          "type": "button",
+          "layout": "0,0,6,1",
+          "title": "161. Kino 1 (Ukraine) (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/395/index.m3u8"
+        },
+        {
+          "id": "c162",
+          "type": "button",
+          "layout": "6,0,6,1",
+          "title": "162. Kino 2 (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/465/index.m3u8"
+        },
+        {
+          "id": "c163",
+          "type": "button",
+          "layout": "0,1,6,1",
+          "title": "163. KinoBoevik (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv"
+        },
+        {
+          "id": "c164",
+          "type": "button",
+          "layout": "6,1,6,1",
+          "title": "164. KinoHit (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "id": "c165",
+          "type": "button",
+          "layout": "0,2,6,1",
+          "title": "165. Kinomix (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://93.170.254.17/Kinomiks/index.m3u8"
+        },
+        {
+          "id": "c166",
+          "type": "button",
+          "layout": "6,2,6,1",
+          "title": "166. Kinopokaz (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "id": "c167",
+          "type": "button",
+          "layout": "0,3,6,1",
+          "title": "167. Kinosvidanie (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "id": "c168",
+          "type": "button",
+          "layout": "6,3,6,1",
+          "title": "168. Klukva TV (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8"
+        },
+        {
+          "id": "c169",
+          "type": "button",
+          "layout": "0,4,6,1",
+          "title": "169. Komediynoe HD (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/74/index.m3u8"
+        },
+        {
+          "id": "c170",
+          "type": "button",
+          "layout": "6,4,6,1",
+          "title": "170. Kongress TV (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://live-3.otcnet.ru/congresstv/index.m3u8"
+        },
+        {
+          "type": "button",
+          "layout": "0,5,6,1",
+          "title": "« 16-саҳифа",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c151"
+        },
+        {
+          "type": "button",
+          "layout": "6,5,6,1",
+          "title": "18-саҳифа »",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c171"
+        }
+      ]
+    },
+    {
+      "headline": "DIYORBEK TV — 18 / 23",
+      "items": [
+        {
+          "id": "c171",
+          "type": "button",
+          "layout": "0,0,6,1",
+          "title": "171. Krik-TV (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8"
+        },
+        {
+          "id": "c172",
+          "type": "button",
+          "layout": "6,0,6,1",
+          "title": "172. KTK (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/26/index.m3u8"
+        },
+        {
+          "id": "c173",
+          "type": "button",
+          "layout": "0,1,6,1",
+          "title": "173. Kuhnya (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/179/index.m3u8"
+        },
+        {
+          "id": "c174",
+          "type": "button",
+          "layout": "6,1,6,1",
+          "title": "174. Kulinar TV (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://api.alpaca.t62a.com/hls/9110/stream0.m3u8"
+        },
+        {
+          "id": "c175",
+          "type": "button",
+          "layout": "0,2,6,1",
+          "title": "175. Kuraj-TV (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8"
+        },
+        {
+          "id": "c176",
+          "type": "button",
+          "layout": "6,2,6,1",
+          "title": "176. Lapki Live (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv"
+        },
+        {
+          "id": "c177",
+          "type": "button",
+          "layout": "0,3,6,1",
+          "title": "177. Law TV (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/406/index.m3u8"
+        },
+        {
+          "id": "c178",
+          "type": "button",
+          "layout": "6,3,6,1",
+          "title": "178. Leomax 24 (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8"
+        },
+        {
+          "id": "c179",
+          "type": "button",
+          "layout": "0,4,6,1",
+          "title": "179. Love Nature (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8"
+        },
+        {
+          "id": "c180",
+          "type": "button",
+          "layout": "6,4,6,1",
+          "title": "180. Love Nature HD (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8"
+        },
+        {
+          "type": "button",
+          "layout": "0,5,6,1",
+          "title": "« 17-саҳифа",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c161"
+        },
+        {
+          "type": "button",
+          "layout": "6,5,6,1",
+          "title": "19-саҳифа »",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c181"
+        }
+      ]
+    },
+    {
+      "headline": "DIYORBEK TV — 19 / 23",
+      "items": [
+        {
+          "id": "c181",
+          "type": "button",
+          "layout": "0,0,6,1",
+          "title": "181. Lugansk 24 (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://streaming.televizor-24-tochka.ru/live/29.m3u8"
+        },
+        {
+          "id": "c182",
+          "type": "button",
+          "layout": "6,0,6,1",
+          "title": "182. Magnat (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8"
+        },
+        {
+          "id": "c183",
+          "type": "button",
+          "layout": "0,1,6,1",
+          "title": "183. Maidan (720p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8"
+        },
+        {
+          "id": "c184",
+          "type": "button",
+          "layout": "6,1,6,1",
+          "title": "184. Match! Boets (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/112/index.m3u8"
+        },
+        {
+          "id": "c185",
+          "type": "button",
+          "layout": "0,2,6,1",
+          "title": "185. Match! Planeta (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv"
+        },
+        {
+          "id": "c186",
+          "type": "button",
+          "layout": "6,2,6,1",
+          "title": "186. Match! Premier (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
+        },
+        {
+          "id": "c187",
+          "type": "button",
+          "layout": "0,3,6,1",
+          "title": "187. Match! Ultra (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://31.148.5.241/kanal_3/index.m3u8"
+        },
+        {
+          "id": "c188",
+          "type": "button",
+          "layout": "6,3,6,1",
+          "title": "188. Ministerstvo idey (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8"
+        },
+        {
+          "id": "c189",
+          "type": "button",
+          "layout": "0,4,6,1",
+          "title": "189. Mir 24 (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "id": "c190",
+          "type": "button",
+          "layout": "6,4,6,1",
+          "title": "190. Mir (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "type": "button",
+          "layout": "0,5,6,1",
+          "title": "« 18-саҳифа",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c171"
+        },
+        {
+          "type": "button",
+          "layout": "6,5,6,1",
+          "title": "20-саҳифа »",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c191"
+        }
+      ]
+    },
+    {
+      "headline": "DIYORBEK TV — 20 / 23",
+      "items": [
+        {
+          "id": "c191",
+          "type": "button",
+          "layout": "0,0,6,1",
+          "title": "191. Mir +7 (540p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8"
+        },
+        {
+          "id": "c192",
+          "type": "button",
+          "layout": "6,0,6,1",
+          "title": "192. Mir Kazakhstan (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://tvcdn01.esilnet.kz/tv/mir/index.m3u8"
+        },
+        {
+          "id": "c193",
+          "type": "button",
+          "layout": "0,1,6,1",
+          "title": "193. Mirovoe kino (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://fs.uplink.kz/mirovoe_kino/mono.m3u8?token=onlinetv"
+        },
+        {
+          "id": "c194",
+          "type": "button",
+          "layout": "6,1,6,1",
+          "title": "194. MMA-TV.com (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "id": "c195",
+          "type": "button",
+          "layout": "0,2,6,1",
+          "title": "195. Moldova 1 (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8"
+        },
+        {
+          "id": "c196",
+          "type": "button",
+          "layout": "6,2,6,1",
+          "title": "196. Moldova 2 (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8"
+        },
+        {
+          "id": "c197",
+          "type": "button",
+          "layout": "0,3,6,1",
+          "title": "197. Moskva 24 (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58"
+        },
+        {
+          "id": "c198",
+          "type": "button",
+          "layout": "6,3,6,1",
+          "title": "198. Moskva. Doveriye (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8"
+        },
+        {
+          "id": "c199",
+          "type": "button",
+          "layout": "0,4,6,1",
+          "title": "199. Moy mir (720p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://moymir.ru/hls/onair.m3u8"
+        },
+        {
+          "id": "c200",
+          "type": "button",
+          "layout": "6,4,6,1",
+          "title": "200. Moya stikhiya HD (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/141/index.m3u8"
+        },
+        {
+          "type": "button",
+          "layout": "0,5,6,1",
+          "title": "« 19-саҳифа",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c181"
+        },
+        {
+          "type": "button",
+          "layout": "6,5,6,1",
+          "title": "21-саҳифа »",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c201"
+        }
+      ]
+    },
+    {
+      "headline": "DIYORBEK TV — 21 / 23",
+      "items": [
+        {
+          "id": "c201",
+          "type": "button",
+          "layout": "0,0,6,1",
+          "title": "201. Mult International (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv"
+        },
+        {
+          "id": "c202",
+          "type": "button",
+          "layout": "6,0,6,1",
+          "title": "202. Mult i muzyka (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/82/index.m3u8"
+        },
+        {
+          "id": "c203",
+          "type": "button",
+          "layout": "0,1,6,1",
+          "title": "203. Multilandia (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "id": "c204",
+          "type": "button",
+          "layout": "6,1,6,1",
+          "title": "204. Muz Soyuz (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8"
+        },
+        {
+          "id": "c205",
+          "type": "button",
+          "layout": "0,2,6,1",
+          "title": "205. Muz-TV (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "id": "c206",
+          "type": "button",
+          "layout": "6,2,6,1",
+          "title": "206. Muzhskoe kino (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/107/index.m3u8"
+        },
+        {
+          "id": "c207",
+          "type": "button",
+          "layout": "0,3,6,1",
+          "title": "207. Muzyka Live (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/303/index.m3u8"
+        },
+        {
+          "id": "c208",
+          "type": "button",
+          "layout": "6,3,6,1",
+          "title": "208. Muzyka Pervogo (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "id": "c209",
+          "type": "button",
+          "layout": "0,4,6,1",
+          "title": "209. MyZen TV (720p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8"
+        },
+        {
+          "id": "c210",
+          "type": "button",
+          "layout": "6,4,6,1",
+          "title": "210. Nano (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/419/index.m3u8"
+        },
+        {
+          "type": "button",
+          "layout": "0,5,6,1",
+          "title": "« 20-саҳифа",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c191"
+        },
+        {
+          "type": "button",
+          "layout": "6,5,6,1",
+          "title": "22-саҳифа »",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c211"
+        }
+      ]
+    },
+    {
+      "headline": "DIYORBEK TV — 22 / 23",
+      "items": [
+        {
+          "id": "c211",
+          "type": "button",
+          "layout": "0,0,6,1",
+          "title": "211. Nano HD (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://185.23.80.23:8080/NANO_HD/index.m3u8"
+        },
+        {
+          "id": "c212",
+          "type": "button",
+          "layout": "6,0,6,1",
+          "title": "212. Nasha Tema (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8"
+        },
+        {
+          "id": "c213",
+          "type": "button",
+          "layout": "0,1,6,1",
+          "title": "213. Nashe HD (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/217/index.m3u8"
+        },
+        {
+          "id": "c214",
+          "type": "button",
+          "layout": "6,1,6,1",
+          "title": "214. Nashe Lubimoe Kino Ukraine (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/456/index.m3u8"
+        },
+        {
+          "id": "c215",
+          "type": "button",
+          "layout": "0,2,6,1",
+          "title": "215. Nashe muzhskoe HD (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/362/index.m3u8"
+        },
+        {
+          "id": "c216",
+          "type": "button",
+          "layout": "6,2,6,1",
+          "title": "216. Nashe Novoe Kino (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "id": "c217",
+          "type": "button",
+          "layout": "0,3,6,1",
+          "title": "217. National Geographic Wild (Russia) (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv"
+        },
+        {
+          "id": "c218",
+          "type": "button",
+          "layout": "6,3,6,1",
+          "title": "218. Nick Jr. (Russia) (576p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/220/index.m3u8"
+        },
+        {
+          "id": "c219",
+          "type": "button",
+          "layout": "0,4,6,1",
+          "title": "219. Nickelodeon CIS (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1500/playlist.m3u8"
+        },
+        {
+          "id": "c220",
+          "type": "button",
+          "layout": "6,4,6,1",
+          "title": "220. Nicktoons CIS (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:https://stream8.cinerama.uz/1502/playlist.m3u8"
+        },
+        {
+          "type": "button",
+          "layout": "0,5,6,1",
+          "title": "« 21-саҳифа",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c201"
+        },
+        {
+          "type": "button",
+          "layout": "6,5,6,1",
+          "title": "23-саҳифа »",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c221"
+        }
+      ]
+    },
+    {
+      "headline": "DIYORBEK TV — 23 / 23",
+      "items": [
+        {
+          "id": "c221",
+          "type": "button",
+          "layout": "0,0,6,1",
+          "title": "221. Novyi Channel (1080p)",
+          "alignment": "left",
+          "color": "msx-glass",
+          "action": "video:http://stream.mcquack.net/157/index.m3u8"
+        },
+        {
+          "type": "button",
+          "layout": "0,5,6,1",
+          "title": "« 22-саҳифа",
+          "alignment": "center",
+          "color": "msx-white-soft",
+          "action": "focus:c211"
         },
         {
           "type": "button",
