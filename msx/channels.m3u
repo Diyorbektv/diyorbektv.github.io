@@ -7,8 +7,6 @@ https://online-video.rbc.ru/online/rbctv_480p/index.m3u8
 https://rakuten-euronews-1-ru.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Русские каналы",CGTN Русский
 https://live-rus.cgtn.com/1000r/prog_index.m3u8
-#EXTINF:-1 group-title="Қозоғистон",24KZ (Хабар 24)
-https://24kz-stream.kaztrk.kz/24kz/24kz/playlist.m3u8
 #EXTINF:-1 group-title="Қирғизистон",Ала-Тоо 24
 https://live.ktrk.kg/alatoo24/index.m3u8
 #EXTINF:-1 group-title="Узбекистон ва Кино",oqil
