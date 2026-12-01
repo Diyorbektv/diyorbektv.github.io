@@ -39,7 +39,7 @@ PINNED = [
     ("Мадина ТВ (Сунна)", "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8", "Диний"),
 ]
 
-# Манбалар. Фақат Ўзбек, Рус, Қирғиз ва Қозоқ каналлари:
+# Манбалар. Фақат Ўзбек, Рус, Қирғиз ва араб каналлари:
 SOURCES = [
     # Сизнинг файлингиз: ишончли, текширилмайди, чегарасиз
     {"url": "msx/channels.m3u", "group": "Ўзбек ТВ", "auto": False, "limit": None},
@@ -52,23 +52,18 @@ SOURCES = [
     {"url": f"{IPTV}/countries/kg.m3u", "group": "Қирғиз ТВ", "auto": True, "limit": None},
     {"url": f"{IPTV}/languages/kir.m3u", "group": "Қирғиз ТВ", "auto": True, "limit": None},
 
-    # Қозоғистон каналлари (давлат ва тил бўйича)
-    {"url": f"{IPTV}/countries/kz.m3u", "group": "Қозоқ ТВ", "auto": True, "limit": None},
-    {"url": f"{IPTV}/languages/kaz.m3u", "group": "Қозоқ ТВ", "auto": True, "limit": None},
 
     # Рус тилидаги каналлар
-    {"url": f"{IPTV}/languages/rus.m3u", "group": "Рус ТВ", "auto": True, "limit": 80},
+    {"url": f"{IPTV}/languages/rus.m3u", "group": "Рус ТВ", "auto": True, "limit": 180},
 ]
 
 # Менюда КЎРСАТИЛМАЙДИГАН каналлар: телевизорингизда очилмаганлари.
 # Номидан калит сўз ёзилади (катта-кичик ҳарф аҳамиятсиз). Қайтариш учун қаторни ўчиринг.
 HIDE = [
-    "BIZ Cinema",
     "Euronews",
     "Al Jazeera",
     "DW English",
     "BBC News",
-    "NASA",
     "WildEarth",
     "Tastemade",
     "B4U",
