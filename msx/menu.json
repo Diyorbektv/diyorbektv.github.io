@@ -6,7 +6,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (14)}",
+      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (10)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Ўзбек ТВ}",
@@ -17,28 +17,12 @@
         },
         "items": [
           {
-            "title": "{col:msx-white}{txt:msx-large:BIZ Cinema HD}",
+            "title": "{col:msx-white}{txt:msx-large:BIZ TV}",
+            "action": "video:plugin:hlsjs:https://biztv.media"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:BIZ Cinema (1080p)}",
             "action": "video:plugin:hlsjs:https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:РБК ТВ}",
-            "action": "video:plugin:hlsjs:https://online-video.rbc.ru/online/rbctv_480p/index.m3u8"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Euronews Русский}",
-            "action": "video:plugin:hlsjs:https://rakuten-euronews-1-ru.samsung.wurl.tv/playlist.m3u8"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:CGTN Русский}",
-            "action": "video:plugin:hlsjs:https://live-rus.cgtn.com/1000r/prog_index.m3u8"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Ала-Тоо 24}",
-            "action": "video:plugin:hlsjs:https://live.ktrk.kg/alatoo24/index.m3u8"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:oqil}",
-            "action": "video:plugin:hlsjs:https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:BIZ Music (1080p)}",
@@ -158,7 +142,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Спорт (40)}",
+      "label": "{col:msx-white}{txt:msx-large:Спорт (39)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Спорт}",
@@ -171,10 +155,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 3 (1080p)}",
             "action": "video:plugin:hlsjs:http://85.117.61.84/setanta3/index.m3u8"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Georgia (1080p)}",
-            "action": "video:plugin:hlsjs:http://85.117.61.84/setanta2/index.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Sport TV (1080p)}",
