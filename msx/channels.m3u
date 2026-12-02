@@ -1,13 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="Узбекистон ва Кино",BIZ TV
+https://biztv.media
 #EXTINF:-1 group-title="Узбекистон ва Кино",BIZ Cinema HD
-https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8
-#EXTINF:-1 group-title="Русские каналы",РБК ТВ
-https://online-video.rbc.ru/online/rbctv_480p/index.m3u8
-#EXTINF:-1 group-title="Русские каналы",Euronews Русский
-https://rakuten-euronews-1-ru.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Русские каналы",CGTN Русский
-https://live-rus.cgtn.com/1000r/prog_index.m3u8
-#EXTINF:-1 group-title="Қирғизистон",Ала-Тоо 24
-https://live.ktrk.kg/alatoo24/index.m3u8
-#EXTINF:-1 group-title="Узбекистон ва Кино",oqil
-https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
+https://biztv.media
+#EXTINF:-1 group-title="Узбекистон ва Кино",BIZ Music HD
+https://biztv.media
