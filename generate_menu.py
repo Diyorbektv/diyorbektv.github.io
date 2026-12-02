@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 IPTV = "https://raw.githubusercontent." + "com/iptv-org/iptv/master/streams"
 API = "https://api.github." + "com/repos/iptv-org/iptv/contents/streams"
 FREETV = "https://raw.githubusercontent." + "com/Free-TV/IPTV/master/playlists"
+UZ_TASIX = "https://raw.githubusercontent." + "com/multizero88/uzpc/refs/heads/main/done.m3u"
 ROOT = "https://diyorbektv.github." + "io"
 SITE = ROOT + "/msx"
 
@@ -21,7 +22,16 @@ BG = img(["msx/bg.png", "msx/bg.jpg", "bg.png", "bg.jpg"], SITE + "/bg.png")
 LOGO = img(["msx/logo.png", "msx/logo.jpg", "logo.png", "logo.jpg"], None)
 
 HIDE = ("xxx", "porn", "18+", "[geo-blocked]", "[not 24/7]")
-BAD_URL = ("wmsauthsign=", "expired=", "cinerama.uz", "ottclub", "edem", "ilook", "shara", "pluto.tv", "wurl.tv")
+BAD_URL = ("wmsauthsign=", "expired=", "ottclub", "edem", "ilook", "shara", "pluto.tv", "wurl.tv")
+
+# НСТ, ТВ-3, Перец ва дубляж кино каналлари учун калит сўзлар
+KINO_RU_KW = (
+    "нст", "настоящее страшное", "тв-3", "тв3", "tv3", "tv-3",
+    "перец", "peretz", "че!", "че ", "стс", "тнт4",
+    "кинохит", "кинопремьера", "киносемья", "киномикс", "кинокомедия",
+    "киноужас", "шокирующее", "tv1000", "тв1000", "hollywood", "fox",
+    "amedia", "дом кино", "мосфильм", "русский роман", "кино", "cinema", "фильм"
+)
 
 
 def get_txt(u):
@@ -109,7 +119,7 @@ def page(t, it):
 
 
 def main():
-    my_uz, uz, ru, st, ft, seen = [], [], [], [], [], set()
+    my_uz, uz, kino_ru, ru, st, ft, seen = [], [], [], [], [], [], set()
 
     def parse(u):
         n = None
@@ -131,20 +141,24 @@ def main():
             seen.add(l)
             my_uz.append(make_item(n, l))
 
-    # 2. Ўзбекистон ва Қозоғистон очиқ каналлари
-    for u in [FREETV + "/playlist_uzbekistan.m3u8", IPTV + "/uz.m3u", FREETV + "/playlist_kazakhstan.m3u8"]:
+    # 2. Ўзбекистон очиқ ва TAS-IX каналлари
+    for u in [UZ_TASIX, FREETV + "/playlist_uzbekistan.m3u8", IPTV + "/uz.m3u"]:
         for n, l in parse(u):
             if l not in seen and is_stable_url(l, allow_http=True) and not any(h in n.lower() for h in HIDE):
                 seen.add(l)
                 uz.append(make_item(n, l))
 
-    # 3. Рус ТВ
-    for u in [FREETV + "/playlist_russia.m3u8", IPTV + "/ru.m3u"]:
+    # 3. Рус ТВ (Умумий) ва НСТ / ТВ-3 / Перец / Дубляж кино (Алоҳида папка)
+    for u in [FREETV + "/playlist_russia.m3u8", IPTV + "/ru.m3u", IPTV + "/by.m3u", IPTV + "/kz.m3u"]:
         for n, l in parse(u):
             low = n.lower()
-            if l not in seen and is_stable_url(l) and not any(h in low for h in HIDE):
-                seen.add(l)
-                ru.append(make_item(n, l))
+            if l not in seen and not any(h in low for h in HIDE):
+                if any(k in low for k in KINO_RU_KW) and is_stable_url(l, allow_http=True):
+                    seen.add(l)
+                    kino_ru.append(make_item(n, l))
+                elif is_stable_url(l):
+                    seen.add(l)
+                    ru.append(make_item(n, l))
 
     # 4. Setanta ва Спорт каналлари
     sport_kw = ("futbol", "футбол", "football", "sport", "спорт", "матч", "match", "euro", "boxing", "ufc", "f1", "tennis")
@@ -164,13 +178,12 @@ def main():
     st_clean = clean_list(st)
     st_clean.sort(key=lambda x: x["title"])
 
-    ft_clean = clean_list(ft)[:50]
-
     folders = OrderedDict([
-        ("Ўзбек ТВ", my_uz + clean_list(uz)),
+        ("Ўзбек ТВ", my_uz + uz[:60]),
+        ("Кино ва Дубляж (НСТ, ТВ-3)", clean_list(kino_ru)[:60]),
         ("Рус ТВ", clean_list(ru)[:60]),
         ("Setanta", st_clean),
-        ("Спорт", ft_clean),
+        ("Спорт", clean_list(ft)[:50]),
     ])
 
     menu = [{"type": "button", "icon": "folder", "label": big(f"{t} ({len(i)})"), "data": page(t, i)} for t, i in folders.items() if i]
