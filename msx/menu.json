@@ -757,6 +757,17 @@
             "action": "video:plugin:hlsjs:http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8"
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
             "action": "video:https://streaming.thestream.cyou/live/38.m3u8",
             "player": "html5",
@@ -883,6 +894,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Мосфильм. Золотая коллекция}",
+            "action": "video:http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Кинопоказ HD}",
             "action": "video:http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
@@ -896,17 +918,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Русский роман}",
             "action": "video:http://185.76.10.53:8080/srv5/rus_roman_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Star cinema}",
-            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1479,17 +1490,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Кинокомедия}",
             "action": "video:http://185.46.16.239:8000/Fox_HD",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Киномикс}",
-            "action": "video:http://185.46.16.239:8000/Fox_Life_HD",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2251,6 +2251,10 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:T Sports (720p)}",
+            "action": "video:plugin:hlsjs:https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Euronews Bulgaria}",
             "action": "video:http://213.91.179.28:8000/play/a05e",
             "player": "html5",
@@ -2460,6 +2464,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
+            "action": "video:http://181.78.12.119:16123/play/ch18/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Win+ Futbol (1080p)}",
             "action": "video:http://190.61.42.218:9000/play/a01s/index.m3u8",
             "player": "html5",
@@ -2616,28 +2631,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Tennis Channel Germany (720p)}",
             "action": "video:https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
-            "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Euronews English (720p)}",
-            "action": "video:https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
