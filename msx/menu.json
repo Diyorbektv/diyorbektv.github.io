@@ -6,7 +6,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (9)}",
+      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (61)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Ўзбек ТВ}",
@@ -25,8 +25,456 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Первый канал HD}",
+            "action": "video:https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=lmXcLXuG86134J5a9fUHtQ&e=2068506931&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Первый канал (+2)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/40/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:НТВ HD}",
+            "action": "video:https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=E5FB6LF5iVXO3ikWKlv1NA&e=2068506931&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Россия 1 (+2)}",
+            "action": "video:http://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/russia1-hd/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ТВЦ (+2)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/668/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ТНТ HD}",
+            "action": "video:https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=LTSrgtYBpE8r2aujUZ81LA&e=2068506931&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ТНТ4 HD}",
+            "action": "video:https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=gSfZr_b1wBE3aUNAD0mlXA&e=2068506932&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Домашний (+2)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1493/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ТНТ (+2)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/42/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Че}",
+            "action": "video:http://178.212.71.253:8002/play/a00s/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Суббота}",
+            "action": "video:https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=K5qwXPiww7h9EIwodnvrAQ&e=2068506935&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Шансон ТВ}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/219/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Discovery Channel HD}",
+            "action": "video:http://5.188.159.128:8070/DiscoveryChannel/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:National Geographic HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/91/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Nat Geo Wild HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/95/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Дождь HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/268/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:РБК HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1183/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ТВ3 HD}",
+            "action": "video:https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=BiEIkoge8H3wZmTBLfwgpw&e=2075674717&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:МИР (+2)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/351/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ТНТ4 HD}",
+            "action": "video:https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=kUSdOuI4XghLic68Vvw1ig&e=1752089015&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:2x2}",
+            "action": "video:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=hwyoufQp4n4DEevoTh79AQ&e=2068506934&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Пятница!}",
+            "action": "video:https://vod.tuva.ru/friday/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Ю}",
+            "action": "video:https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=JTAW4J-xV9JKMAUbJmgmIQ&e=2068506966&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:MIXM}",
+            "action": "video:https://bl.rutube.ru/livestream/88eba514854a55d87a4b66b66b1977e7/index.m3u8?s=627TjzA4VCXicgJ7x1Zncg&e=2068506966&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Megogo Music (UA)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2997/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Bridge TV Delux HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/205/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:VIVA Russia HD}",
+            "action": "video:https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=huO81WRGvesnVMCCPmNTRQ&e=2068506970&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Bridge TV}",
+            "action": "video:http://31148.rafail1982.uz/Bridge_TV/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Dance TV HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2728/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:MCM Top Russia}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/670/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:RU.TV}",
+            "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=z8iI3jVMag-witLRIH5zVg&e=2068506966&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Музыка Первого}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/214/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ViP Megahit HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/136/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ViP Premiere HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/135/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ViP Serial HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/138/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Viju TV1000 Action HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/893/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Viju TV1000 HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/574/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Окко.Прайм Спорт HD}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/158/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Матч ТВ HD}",
+            "action": "video:https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=dmUCxHrffLTIK5v-vKhGXQ&e=2068506970&scheme=https",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Qazaqstan HD (KZ)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1897/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 1 HD}",
+            "action": "video:http://vod.splay.uz/live_splay/original/Setanta1HD/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 1 Lietuva HD (LV)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2857/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 2 HD}",
+            "action": "video:http://vod.splay.uz/live_splay/original/Setanta2HD/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 2 Lietuva HD (LV)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2868/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 3 HD (GE)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2891/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports HD (MD)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1898/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports HD (UA)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/186/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Zor TV HD}",
+            "action": "video:https://s83.rafail1982.uz/7016/tracks-v3a1/mono.m3u8?token=v4U6uf8YTXmmSw7yoWLPCMK47hgfW8fpvgHwWyFGPHWbfwPsluQDW-2PY50zgkCBiBuNujfR38yL5c7PCikw_ub137_-GciyFlJ2GjfXB0qrx1WuyF53jB4eLR5t_II-TwxWZQe_tm4riTS-bHUxtcLf3WvAqk6jQTaic1Ta4C7BbCJWu6jemtVNxaK3JUHXL2KYvb5mZ4xqn0X7CpgtOjW_GV2Dvdybqc21TizRLRHONhj6c8t53GEtpj-vln9oCBRNwV8SMqkUtY-U1YZ4koIoJMdkdpx-0hzfl6OrgMnkgtvm88XcENFhnE6QVoemsgb5xebhAjSXNt1Eo8ngL3yoLq8fCzD0xvYT73MbKjM",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ HD (UA)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/187/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Toshkent UZ}",
+            "action": "video:http://s8.rafail1982.uz/1003/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:My5 UZ}",
+            "action": "video:http://s8.rafail1982.uz/1012/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Milliy TV UZ}",
+            "action": "video:http://s8.rafail1982.uz/1014/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Sevimli UZ}",
+            "action": "video:http://s8.rafail1982.uz/1017/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:LuxTV UZ}",
+            "action": "video:http://s8.rafail1982.uz/1210/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Aqlvoy (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:BIZ Cinema (1080p)}",
             "action": "video:https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:BIZ Cinema (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -41,48 +489,96 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:BIZ Music (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:BIZ TV (1080p)}",
             "action": "video:https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
             }
-          },
+          }
+        ]
+      }
+    },
+    {
+      "type": "button",
+      "icon": "folder",
+      "label": "{col:msx-white}{txt:msx-large:Кино ва Дубляж (НСТ, ТВ-3) (8)}",
+      "data": {
+        "type": "pages",
+        "headline": "{col:msx-white}{txt:msx-large:Кино ва Дубляж (НСТ, ТВ-3)}",
+        "template": {
+          "type": "control",
+          "layout": "0,0,12,1",
+          "color": "msx-glass"
+        },
+        "items": [
           {
-            "title": "{col:msx-white}{txt:msx-large:Cheksiz TV}",
-            "action": "video:https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:Cinema (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:MiMi TV (720p)}",
-            "action": "video:https://fl.biztv.media/MiMiTV_720/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:Star Cinema}",
+            "action": "video:https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Balapan TV}",
-            "action": "video:https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:TV1000 Russian Kino Global}",
+            "action": "video:http://213.91.179.28:8000/play/a0bx",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Qazaqstan}",
-            "action": "video:https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:TV-3 (576p)}",
+            "action": "video:http://31.148.5.241/kanal_15/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:QazSport}",
-            "action": "video:http://stream.mcquack.net/72/index.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:viju TV1000 action (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:viju TV1000 russkoe (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:viju TV1000 russkoe (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:КИНОТВ (576p)}",
+            "action": "video:https://vod.tuva.ru/kinotv/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -249,6 +745,14 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:1HD Music Television (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:2x2 (576i)}",
             "action": "video:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https",
             "player": "html5",
@@ -283,6 +787,30 @@
           {
             "title": "{col:msx-white}{txt:msx-large:360° Новости (1080p)}",
             "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:365 days TV (576p)}",
+            "action": "video:https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Arsenal (576p)}",
+            "action": "video:https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Auto Plus (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -345,8 +873,80 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:FON TV (1080p)}",
-            "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:Channel One HD (720p)}",
+            "action": "video:https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Da Vinci (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Detskiy (576p)}",
+            "action": "video:https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Dikij (576p)}",
+            "action": "video:https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Doctor (576i)}",
+            "action": "video:https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Dom kino (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Domashnie Zhivotnye (576p)}",
+            "action": "video:https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Dorama (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Drive (576i)}",
+            "action": "video:https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:FON Music (576p)}",
+            "action": "video:https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -361,8 +961,24 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Glazami Turista (576i)}",
+            "action": "video:https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Groznyj (720p)}",
             "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Gulli Girl (720p)}",
+            "action": "video:https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -377,8 +993,64 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Indiyskoye Kino (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Insayt TV (2160p)}",
+            "action": "video:https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Istoki (1080p)}",
             "action": "video:https://istoki.tv/live/stream1/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Kapitan Fantastika (576p)}",
+            "action": "video:https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:KinoHit (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Kinopokaz (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Kinopremyera (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Kinosvidanie (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -403,182 +1075,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Kongress TV (1080p)}",
             "action": "video:https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Kulinar TV (576p)}",
-            "action": "video:https://api.alpaca.t62a.com/hls/9110/stream0.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Maidan (720p)}",
-            "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Mir (576p)}",
-            "action": "video:https://tvcdn01.oktv.kz/tv/mir/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Moskva 24 (1080p)}",
-            "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Moskva 24 (720p)}",
-            "action": "video:https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Moskva 24 (576p)}",
-            "action": "video:https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Moskva. Doveriye (576p)}",
-            "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Moy mir (720p)}",
-            "action": "video:https://moymir.ru/hls/onair.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Muzhskoy HD (1080p)}",
-            "action": "video:https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Nasha Tema (1080p)}",
-            "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Nevskiy (1080p)}",
-            "action": "video:https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:NST (576p)}",
-            "action": "video:https://vod.tuva.ru/nst/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:NTV HD (1080p)}",
-            "action": "video:https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:NTV HD (1080p)}",
-            "action": "video:https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:NTV SD (576p)}",
-            "action": "video:https://cdn.ntv.ru/ntv-spb/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:NTV Vitrina (720p)}",
-            "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Pes (1080p)}",
-            "action": "video:https://cdn-dvr.ntv.ru/Pes/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Pro Business (720p)}",
-            "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Prodvizhenie (1080p)}",
-            "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Radio Rossii (720p)}",
-            "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Radost Moya (576p)}",
-            "action": "video:https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Rossiya 1 Vainah (576i)}",
-            "action": "video:https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -905,6 +1401,14 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
+            "action": "video:http://181.78.12.119:16123/play/ch18/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Win+ Futbol (1080p)}",
             "action": "video:http://190.61.42.218:9000/play/a01s/index.m3u8",
             "player": "html5",
@@ -1019,14 +1523,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Tennis Channel Germany (720p)}",
             "action": "video:https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
-            "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
