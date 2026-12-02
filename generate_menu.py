@@ -29,6 +29,9 @@ RU = (
 FOOT = ("setanta", "сетанта", "futbol", "футбол", "football", "sport tv", "матч", "match", "real madrid", "laliga", "uefa", "fifa")
 HIDE = ("xxx", "porn", "18+", "[geo-blocked]", "[not 24/7]")
 
+# Тез ўчадиган ёки обуна сўрайдиган вақтинчалик токенли ҳаволаларни фильтрлаш
+BAD_URL = ("token=", "wmsauthsign=", "auth=", "session=", "expired=", "cinerama.uz", "ottclub", "edem", "ilook", "shara")
+
 
 def get_txt(u):
     if not u.startswith("http"):
@@ -37,12 +40,26 @@ def get_txt(u):
     return urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
 
 
+def is_stable_url(u):
+    low = u.lower()
+    return not any(b in low for b in BAD_URL)
+
+
 def alive(it):
-    u = it["action"].split(":", 1)[-1].replace("plugin:hlsjs:", "").replace("plugin:dashjs:", "")
+    u = it["action"].replace("video:plugin:hlsjs:", "").replace("video:plugin:dashjs:", "").replace("video:", "")
+    if not is_stable_url(u):
+        return None
     try:
         req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=5) as r:
-            return it if r.status < 400 else None
+        with urllib.request.urlopen(req, timeout=6) as r:
+            if r.status >= 400:
+                return None
+            body = r.read(2048).decode("utf-8", "ignore")
+            if ".m3u8" in u.lower() and "#EXTM3U" not in body:
+                return None
+            if "subscribe" in body.lower() or "blocked" in body.lower() or "error" in body.lower():
+                return None
+            return it
     except Exception:
         return None
 
@@ -61,13 +78,11 @@ def big(t):
 
 def act(u):
     l = u.lower()
-    if ".m3u8" in l or any(e in l for e in (".mp4", ".mkv", ".webm")):
-        return "video:" + u
-    if ".ts" in l:
-        return "video:plugin:hlsjs:" + u
     if ".mpd" in l:
         return "video:plugin:dashjs:" + u
-    return "link:" + u
+    if any(e in l for e in (".mp4", ".mkv", ".webm")):
+        return "video:" + u
+    return "video:plugin:hlsjs:" + u
 
 
 def urls():
@@ -84,7 +99,7 @@ def page(t, it):
 
 
 def main():
-    uz, ru, ua, st, ft, seen = [], [], [], [], [], set()
+    my_uz, uz, ru, ua, st, ft, seen = [], [], [], [], [], [], set()
 
     def parse(u):
         n = None
@@ -100,22 +115,27 @@ def main():
                 yield n, s
                 n = None
 
-    for u in ["msx/channels.m3u", IPTV + "/uz.m3u", IPTV + "/kg.m3u"]:
+    for n, l in parse("msx/channels.m3u"):
+        if l not in seen:
+            seen.add(l)
+            my_uz.append({"title": big(n), "action": act(l)})
+
+    for u in [IPTV + "/uz.m3u", IPTV + "/kg.m3u"]:
         for n, l in parse(u):
-            if l not in seen and not any(h in n.lower() for h in HIDE):
+            if l not in seen and is_stable_url(l) and not any(h in n.lower() for h in HIDE):
                 seen.add(l)
                 uz.append({"title": big(n), "action": act(l)})
 
     for n, l in parse(IPTV + "/ru.m3u"):
         low = n.lower()
-        if l not in seen and not any(h in low for h in HIDE) and any(k in low for k in RU):
+        if l not in seen and is_stable_url(l) and not any(h in low for h in HIDE) and any(k in low for k in RU):
             seen.add(l)
             ru.append({"title": big(n), "action": act(l)})
 
     for u in urls():
         for n, l in parse(u):
             low = n.lower()
-            if l not in seen and not any(h in low for h in HIDE):
+            if l not in seen and is_stable_url(l) and not any(h in low for h in HIDE):
                 if "setanta" in low or "сетанта" in low:
                     seen.add(l)
                     it = {"title": big(n), "action": act(l)}
@@ -125,20 +145,11 @@ def main():
                     seen.add(l)
                     ft.append({"title": big(n), "action": act(l)})
 
-    yt_u = "https://www.youtube." + "com/results?search_query="
-    yt = [
-        {"title": big("Қисқа шарҳлар (Highlights)"), "action": "link:" + yt_u + "football+highlights+today"},
-        {"title": big("Ёзиб олинган ўйинлар (Full Match)"), "action": "link:" + yt_u + "full+football+match+replay"},
-        {"title": big("Setanta Sports Шарҳлар"), "action": "link:" + yt_u + "setanta+sports+highlights"},
-        {"title": big("Sport TV / Futbol TV Шарҳлар"), "action": "link:" + yt_u + "futbol+sharhlari+uzbek"}
-    ]
-
     folders = OrderedDict([
-        ("Ўзбек ТВ", clean_list(uz)),
+        ("Ўзбек ТВ", my_uz + clean_list(uz)),
         ("Рус ТВ", clean_list(ru)[:50]),
         ("Украина ТВ", clean_list(ua)),
         ("Спорт", clean_list(st + ft)[:50]),
-        ("YouTube", yt),
     ])
 
     menu = [{"type": "button", "icon": "folder", "label": big(f"{t} ({len(i)})"), "data": page(t, i)} for t, i in folders.items() if i]
