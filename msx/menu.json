@@ -6,7 +6,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (8)}",
+      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (3)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Ўзбек ТВ}",
@@ -19,46 +19,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:BIZ TV}",
             "action": "video:https://biztv.media",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:BIZ Cinema (1080p)}",
-            "action": "video:https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:BIZ Music (1080p)}",
-            "action": "video:https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:BIZ TV (1080p)}",
-            "action": "video:https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Cheksiz TV}",
-            "action": "video:https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:MiMi TV (720p)}",
-            "action": "video:https://fl.biztv.media/MiMiTV_720/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -249,14 +209,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:5 minut tishiny (1080p)}",
-            "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:360° (1080p)}",
             "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
             "player": "html5",
@@ -331,14 +283,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Channel One Europa (480p)}",
             "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:FON TV (1080p)}",
-            "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -481,6 +425,14 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Nevskiy (1080p)}",
+            "action": "video:https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:NST (576p)}",
             "action": "video:https://vod.tuva.ru/nst/index.m3u8",
             "player": "html5",
@@ -521,8 +473,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Perviy otdel (1080p)}",
-            "action": "video:https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:Pes (1080p)}",
+            "action": "video:https://cdn-dvr.ntv.ru/Pes/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -575,6 +527,14 @@
             "properties": {
               "video:type": "application/x-mpegURL"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:RT Balkan (1080p)}",
+            "action": "video:https://rt-srb.rttv.com/live/rtbalkan/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
           }
         ]
       }
@@ -582,7 +542,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Setanta (3)}",
+      "label": "{col:msx-white}{txt:msx-large:Setanta (2)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Setanta}",
@@ -592,14 +552,6 @@
           "color": "msx-glass"
         },
         "items": [
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Ukraine (1080p)}",
-            "action": "video:http://stream.mcquack.net/390/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 3 (1080p)}",
             "action": "video:http://85.117.61.84/setanta3/index.m3u8",
@@ -611,6 +563,422 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Georgia (1080p)}",
             "action": "video:http://85.117.61.84/setanta2/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "button",
+      "icon": "folder",
+      "label": "{col:msx-white}{txt:msx-large:Спорт (50)}",
+      "data": {
+        "type": "pages",
+        "headline": "{col:msx-white}{txt:msx-large:Спорт}",
+        "template": {
+          "type": "control",
+          "layout": "0,0,12,1",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "{col:msx-white}{txt:msx-large:Euronews Georgia}",
+            "action": "video:http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Canal Showsport (720p)}",
+            "action": "video:https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Europa Europa (1080p)}",
+            "action": "video:http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Europa Europa (1080p)}",
+            "action": "video:https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Fox Sports HD}",
+            "action": "video:http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:TNT Sports}",
+            "action": "video:http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:TyC Sports (1080p)}",
+            "action": "video:https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:TyC Sports}",
+            "action": "video:https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:TyC Sports USA}",
+            "action": "video:http://45.170.130.224:8000/play/a020/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ORF Sport+}",
+            "action": "video:https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Fox Sports News (1080p)}",
+            "action": "video:https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Leaderboard Sports News (1080p)}",
+            "action": "video:https://amg02703-amg02703c20-samsung-au-9093.playouts.now.amagi.tv/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Trace Sport Stars (Australia) (1080p)}",
+            "action": "video:https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Euronews Bulgaria}",
+            "action": "video:http://213.91.179.28:8000/play/a05e",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Max Sport 1 (720p)}",
+            "action": "video:http://213.91.179.28:8000/play/a0as",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Max Sport 2 (720p)}",
+            "action": "video:http://213.91.179.28:8000/play/a0at",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Max Sport 3 (720p)}",
+            "action": "video:http://213.91.179.28:8000/play/a0ar",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Max Sport 4}",
+            "action": "video:http://213.91.179.28:8000/play/a05n",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Diema Sport (1080p)}",
+            "action": "video:https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Band Sports (720p)}",
+            "action": "video:http://170.83.16.50/BAND_SPORTS/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Euronews Portuguese (720p)}",
+            "action": "video:https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Pluto TV Esportes}",
+            "action": "video:https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:UFC}",
+            "action": "video:https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Sport TV (1080p)}",
+            "action": "video:http://media1.skifnet.by/sporttv/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:UFC (720p)}",
+            "action": "video:https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Willow Sports (720p)}",
+            "action": "video:https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Stingray Euro Hits (1080p)}",
+            "action": "video:https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:My Cinema Europe}",
+            "action": "video:https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:TNT Sports Premium ArgentinaHD (1080p)}",
+            "action": "video:http://181.78.79.131:8000/play/a0q9",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:CRTV Sports and Entertainment (360p)}",
+            "action": "video:https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:CCTV-4 Europe}",
+            "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:CCTV-Golf & Tennis (1080p)}",
+            "action": "video:http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:CCTV-Storm Football (1080p)}",
+            "action": "video:http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
+            "action": "video:http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
+            "action": "video:http://181.78.12.119:16123/play/ch18/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Win+ Futbol (1080p)}",
+            "action": "video:http://190.61.42.218:9000/play/a01s/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ČT Sport (720p)}",
+            "action": "video:http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Eurosport 4K Czechia}",
+            "action": "video:http://88.212.15.50/live/esp_4k_atk/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Prima Sport Czechia}",
+            "action": "video:http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Sport1}",
+            "action": "video:http://88.212.15.50/live/test_sport1_25p/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Sport1 HD}",
+            "action": "video:http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Sport2}",
+            "action": "video:http://88.212.15.50/live/test_sport_2/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Sport2 HD}",
+            "action": "video:http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:More Than Sports TV (1080p)}",
+            "action": "video:https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Sport1 (540p)}",
+            "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Auto Motor Sport}",
+            "action": "video:https://jmp2.uk/plu-5f760c3d41aa2d0007bfde19.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Dyn Sport Mix (720p)}",
+            "action": "video:https://jmp2.uk/plu-6866525c8a412a0e95c438b4.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Euronews (720p)}",
+            "action": "video:https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Tennis Channel}",
+            "action": "video:https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Tennis Channel Germany (720p)}",
+            "action": "video:https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
