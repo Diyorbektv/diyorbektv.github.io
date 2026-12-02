@@ -954,7 +954,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:FON TV (1080p)}",
-            "action": "video:https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8",
+            "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
