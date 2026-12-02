@@ -28,8 +28,6 @@ RU = (
 )
 FOOT = ("setanta", "сетанта", "futbol", "футбол", "football", "sport tv", "матч", "match", "real madrid", "laliga", "uefa", "fifa")
 HIDE = ("xxx", "porn", "18+", "[geo-blocked]", "[not 24/7]")
-
-# Тез ўчадиган ёки обуна сўрайдиган вақтинчалик токенли ҳаволаларни фильтрлаш
 BAD_URL = ("token=", "wmsauthsign=", "auth=", "session=", "expired=", "cinerama.uz", "ottclub", "edem", "ilook", "shara")
 
 
@@ -42,6 +40,9 @@ def get_txt(u):
 
 def is_stable_url(u):
     low = u.lower()
+    # webOS браузери http:// оқимларни блоклагани учун фақат https:// олинади
+    if not low.startswith("https://"):
+        return False
     return not any(b in low for b in BAD_URL)
 
 
@@ -80,9 +81,8 @@ def act(u):
     l = u.lower()
     if ".mpd" in l:
         return "video:plugin:dashjs:" + u
-    if any(e in l for e in (".mp4", ".mkv", ".webm")):
-        return "video:" + u
-    return "video:plugin:hlsjs:" + u
+    # LG / Avalon webOS ички плеери учун тўғридан-тўғри video: энг барқарор ишлайди
+    return "video:" + u
 
 
 def urls():
@@ -116,7 +116,7 @@ def main():
                 n = None
 
     for n, l in parse("msx/channels.m3u"):
-        if l not in seen:
+        if l not in seen and l.lower().startswith("https://"):
             seen.add(l)
             my_uz.append({"title": big(n), "action": act(l)})
 
