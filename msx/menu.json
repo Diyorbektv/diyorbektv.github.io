@@ -1597,6 +1597,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:ITV Music}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:FightBox HD}",
             "action": "video:https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
             "player": "html5",
@@ -1914,10 +1925,6 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Шеф}",
-            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/rewind-240.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
