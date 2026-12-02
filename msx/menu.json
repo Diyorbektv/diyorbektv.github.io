@@ -757,6 +757,17 @@
             "action": "video:plugin:hlsjs:http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8"
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
             "action": "video:https://streaming.thestream.cyou/live/38.m3u8",
             "player": "html5",
@@ -1479,17 +1490,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Cinema}",
             "action": "video:http://185.46.16.239:8000/Cinema",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Кинокомедия}",
-            "action": "video:http://185.46.16.239:8000/Fox_HD",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2251,6 +2251,10 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:T Sports (720p)}",
+            "action": "video:plugin:hlsjs:https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Euronews Bulgaria}",
             "action": "video:http://213.91.179.28:8000/play/a05e",
             "player": "html5",
@@ -2297,6 +2301,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Max Sport 4}",
             "action": "video:http://213.91.179.28:8000/play/a05n",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Band Sports (720p)}",
+            "action": "video:http://170.83.16.50/BAND_SPORTS/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2616,28 +2631,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
             "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Euronews English (720p)}",
-            "action": "video:https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Pluto TV Sport}",
-            "action": "video:https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
