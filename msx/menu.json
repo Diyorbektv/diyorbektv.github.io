@@ -883,17 +883,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Мосфильм. Золотая коллекция}",
-            "action": "video:http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Кинопоказ HD}",
             "action": "video:http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
@@ -1497,6 +1486,17 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Киномикс}",
+            "action": "video:http://185.46.16.239:8000/Fox_Life_HD",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
           }
         ]
       }
@@ -1588,6 +1588,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:VB Российские сериалы}",
             "action": "video:https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ITV Music}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2030,11 +2041,6 @@
             "title": "{col:msx-white}{txt:msx-large:Птицы 4K}",
             "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/EY_ivJMbJ6Y-Km5ecSDnDQ/1796492797/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1",
             "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Breathtaking landscape 4K}",
-            "action": "video:https://river-4-418.rtbcdn.ru/hls-vod/vjiwIninaEVnlmct9Wj-uA/1796492797/1885/0x5000c500e53be6fc/abada6c634ff488db2e1b0dd9a2b9b3e.mp4.m3u8?i=3840x2160_24551&streams=v1a1",
-            "player": "html5"
           }
         ]
       }
@@ -2454,17 +2460,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
-            "action": "video:http://181.78.12.119:16123/play/ch18/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Win+ Futbol (1080p)}",
             "action": "video:http://190.61.42.218:9000/play/a01s/index.m3u8",
             "player": "html5",
@@ -2632,6 +2627,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
             "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Euronews English (720p)}",
+            "action": "video:https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
