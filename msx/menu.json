@@ -6,7 +6,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (3)}",
+      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (9)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Ўзбек ТВ}",
@@ -25,6 +25,46 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:BIZ Cinema (1080p)}",
+            "action": "video:https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:BIZ Music (1080p)}",
+            "action": "video:https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:BIZ TV (1080p)}",
+            "action": "video:https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Cheksiz TV}",
+            "action": "video:https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:MiMi TV (720p)}",
+            "action": "video:https://fl.biztv.media/MiMiTV_720/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Balapan TV}",
             "action": "video:https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8",
             "player": "html5",
@@ -35,6 +75,14 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Qazaqstan}",
             "action": "video:https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:QazSport}",
+            "action": "video:http://stream.mcquack.net/72/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -209,6 +257,14 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:5 minut tishiny (1080p)}",
+            "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:360° (1080p)}",
             "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
             "player": "html5",
@@ -283,6 +339,14 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Channel One Europa (480p)}",
             "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:FON TV (1080p)}",
+            "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -515,22 +579,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Rossiya 1 Vainah (576i)}",
             "action": "video:https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:RT Balkan (1080p)}",
-            "action": "video:https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:RT Balkan (1080p)}",
-            "action": "video:https://rt-srb.rttv.com/live/rtbalkan/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
@@ -857,14 +905,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
-            "action": "video:http://181.78.12.119:16123/play/ch18/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Win+ Futbol (1080p)}",
             "action": "video:http://190.61.42.218:9000/play/a01s/index.m3u8",
             "player": "html5",
@@ -979,6 +1019,14 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Tennis Channel Germany (720p)}",
             "action": "video:https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
+            "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL"
