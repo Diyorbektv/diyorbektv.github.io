@@ -26,9 +26,15 @@ RU = (
     "national geographic", "моя планета", "наука", "galaxy", "приключения",
     "travel", "охота", "нст", "киноужас", "шокирующее", "россия 24", "рбк", "известия", "мир 24"
 )
-FOOT = ("setanta", "сетанта", "futbol", "футбол", "football", "sport tv", "матч", "match", "real madrid", "laliga", "uefa", "fifa")
-HIDE = ("xxx", "porn", "18+", "[geo-blocked]", "[not 24/7]")
-BAD_URL = ("token=", "wmsauthsign=", "auth=", "session=", "expired=", "cinerama.uz", "ottclub", "edem", "ilook", "shara")
+FOOT = ("futbol", "футбол", "football", "sport tv", "матч", "match", "real madrid", "laliga", "uefa")
+HIDE = ("xxx", "porn", "18+", "[geo-blocked]", "[not 24/7]", "pluto", "rakuten", "samsung")
+
+# Вақтинчалик токенлар ва Ўзбекистонда тўхтаб реклама/чеклов қўядиган FAST-серверларни фильтрлаш
+BAD_URL = (
+    "token=", "wmsauthsign=", "auth=", "session=", "expired=",
+    "cinerama.uz", "ottclub", "edem", "ilook", "shara",
+    "pluto.tv", "wurl.tv", "rakuten", "samsung", "plex.tv", "xumo", "amagi", "stirr"
+)
 
 
 def get_txt(u):
@@ -38,18 +44,17 @@ def get_txt(u):
     return urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
 
 
-def is_stable_url(u):
+def is_stable_url(u, is_setanta=False):
     low = u.lower()
-    # webOS браузери http:// оқимларни блоклагани учун фақат https:// олинади
-    if not low.startswith("https://"):
+    if any(b in low for b in BAD_URL):
         return False
-    return not any(b in low for b in BAD_URL)
+    if is_setanta:
+        return low.startswith("http://") or low.startswith("https://")
+    return low.startswith("https://")
 
 
 def alive(it):
     u = it["action"].replace("video:plugin:hlsjs:", "").replace("video:plugin:dashjs:", "").replace("video:", "")
-    if not is_stable_url(u):
-        return None
     try:
         req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=6) as r:
@@ -81,7 +86,8 @@ def act(u):
     l = u.lower()
     if ".mpd" in l:
         return "video:plugin:dashjs:" + u
-    # LG / Avalon webOS ички плеери учун тўғридан-тўғри video: энг барқарор ишлайди
+    if l.startswith("http://"):
+        return "video:plugin:hlsjs:" + u
     return "video:" + u
 
 
@@ -116,7 +122,7 @@ def main():
                 n = None
 
     for n, l in parse("msx/channels.m3u"):
-        if l not in seen and l.lower().startswith("https://"):
+        if l not in seen:
             seen.add(l)
             my_uz.append({"title": big(n), "action": act(l)})
 
@@ -135,13 +141,14 @@ def main():
     for u in urls():
         for n, l in parse(u):
             low = n.lower()
-            if l not in seen and is_stable_url(l) and not any(h in low for h in HIDE):
-                if "setanta" in low or "сетанта" in low:
+            if l not in seen and not any(h in low for h in HIDE):
+                is_st = "setanta" in low or "сетанта" in low
+                if is_st and is_stable_url(l, is_setanta=True):
                     seen.add(l)
                     it = {"title": big(n), "action": act(l)}
                     st.append(it)
                     ua.append(it)
-                elif any(f in low for f in FOOT) and len(ft) < 100:
+                elif any(f in low for f in FOOT) and is_stable_url(l) and len(ft) < 100:
                     seen.add(l)
                     ft.append({"title": big(n), "action": act(l)})
 
@@ -149,7 +156,8 @@ def main():
         ("Ўзбек ТВ", my_uz + clean_list(uz)),
         ("Рус ТВ", clean_list(ru)[:50]),
         ("Украина ТВ", clean_list(ua)),
-        ("Спорт", clean_list(st + ft)[:50]),
+        ("Setanta", clean_list(st)),
+        ("Спорт", clean_list(ft)[:50]),
     ])
 
     menu = [{"type": "button", "icon": "folder", "label": big(f"{t} ({len(i)})"), "data": page(t, i)} for t, i in folders.items() if i]
