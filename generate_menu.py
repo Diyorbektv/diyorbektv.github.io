@@ -4,7 +4,7 @@ from collections import OrderedDict
 from concurrent.futures import ThreadPoolExecutor
 
 IPTV = "https://raw.githubusercontent." + "com/iptv-org/iptv/master/streams"
-API = "https://api.github." + "com/repos/iptv-org/iptv/contents/streams"
+FREETV = "https://raw.githubusercontent." + "com/Free-TV/IPTV/master/playlists"
 ROOT = "https://diyorbektv.github." + "io"
 SITE = ROOT + "/msx"
 
@@ -19,22 +19,8 @@ def img(names, default):
 BG = img(["msx/bg.png", "msx/bg.jpg", "bg.png", "bg.jpg"], SITE + "/bg.png")
 LOGO = img(["msx/logo.png", "msx/logo.jpg", "logo.png", "logo.jpg"], None)
 
-RU = (
-    "кинохит", "кинопремьера", "киносемья", "киномикс", "кинокомедия",
-    "tv1000", "тв1000", "hollywood", "fox", "vip ", "amedia",
-    "дом кино", "мосфильм", "русский роман", "discovery", "nat geo",
-    "national geographic", "моя планета", "наука", "galaxy", "приключения",
-    "travel", "охота", "нст", "киноужас", "шокирующее", "россия 24", "рбк", "известия", "мир 24"
-)
-FOOT = ("futbol", "футбол", "football", "sport tv", "матч", "match", "real madrid", "laliga", "uefa")
-HIDE = ("xxx", "porn", "18+", "[geo-blocked]", "[not 24/7]", "pluto", "rakuten", "samsung")
-
-# Вақтинчалик токенлар ва Ўзбекистонда тўхтаб реклама/чеклов қўядиган FAST-серверларни фильтрлаш
-BAD_URL = (
-    "token=", "wmsauthsign=", "auth=", "session=", "expired=",
-    "cinerama.uz", "ottclub", "edem", "ilook", "shara",
-    "pluto.tv", "wurl.tv", "rakuten", "samsung", "plex.tv", "xumo", "amagi", "stirr"
-)
+HIDE = ("xxx", "porn", "18+", "[geo-blocked]", "[not 24/7]")
+BAD_URL = ("token=", "wmsauthsign=", "auth=", "session=", "expired=", "cinerama.uz", "ottclub", "edem", "ilook", "shara")
 
 
 def get_txt(u):
@@ -44,17 +30,17 @@ def get_txt(u):
     return urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
 
 
-def is_stable_url(u, is_setanta=False):
+def is_stable_url(u, allow_http=False):
     low = u.lower()
     if any(b in low for b in BAD_URL):
         return False
-    if is_setanta:
+    if allow_http:
         return low.startswith("http://") or low.startswith("https://")
     return low.startswith("https://")
 
 
 def alive(it):
-    u = it["action"].replace("video:plugin:hlsjs:", "").replace("video:plugin:dashjs:", "").replace("video:", "")
+    u = it["action"].replace("video:plugin:hlsjs:", "").replace("video:", "")
     try:
         req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=6) as r:
@@ -63,7 +49,7 @@ def alive(it):
             body = r.read(2048).decode("utf-8", "ignore")
             if ".m3u8" in u.lower() and "#EXTM3U" not in body:
                 return None
-            if "subscribe" in body.lower() or "blocked" in body.lower() or "error" in body.lower():
+            if any(w in body.lower() for w in ("subscribe", "blocked", "error", "forbidden")):
                 return None
             return it
     except Exception:
@@ -82,30 +68,33 @@ def big(t):
     return "{col:msx-white}{txt:msx-large:" + t.replace("{", "(").replace("}", ")") + "}"
 
 
-def act(u):
-    l = u.lower()
-    if ".mpd" in l:
-        return "video:plugin:dashjs:" + u
-    if l.startswith("http://"):
-        return "video:plugin:hlsjs:" + u
-    return "video:" + u
-
-
-def urls():
-    base = [IPTV + "/int.m3u", IPTV + "/ua.m3u", IPTV + "/kz.m3u", IPTV + "/by.m3u", IPTV + "/ge.m3u", IPTV + "/md.m3u"]
-    try:
-        data = json.loads(get_txt(API))
-        return base + [f["download_url"] for f in data if f.get("name", "").endswith(".m3u") and f.get("download_url") not in base]
-    except Exception:
-        return base
+def make_item(title, u):
+    # Avalon / LG webOS ички плеери CORS блокисиз очиши учун махсус формат
+    return {
+        "title": big(title),
+        "action": "video:" + u,
+        "player": "html5",
+        "properties": {
+            "video:type": "application/x-mpegURL"
+        }
+    }
 
 
 def page(t, it):
-    return {"type": "pages", "headline": big(t), "template": {"type": "control", "layout": "0,0,12,1", "color": "msx-glass"}, "items": it}
+    return {
+        "type": "pages",
+        "headline": big(t),
+        "template": {
+            "type": "control",
+            "layout": "0,0,12,1",
+            "color": "msx-glass"
+        },
+        "items": it
+    }
 
 
 def main():
-    my_uz, uz, ru, ua, st, ft, seen = [], [], [], [], [], [], set()
+    my_uz, uz, ru, st, ft, seen = [], [], [], [], [], set()
 
     def parse(u):
         n = None
@@ -121,41 +110,49 @@ def main():
                 yield n, s
                 n = None
 
+    # 1. Шахсий channels.m3u
     for n, l in parse("msx/channels.m3u"):
         if l not in seen:
             seen.add(l)
-            my_uz.append({"title": big(n), "action": act(l)})
+            my_uz.append(make_item(n, l))
 
-    for u in [IPTV + "/uz.m3u", IPTV + "/kg.m3u"]:
+    # 2. Ўзбекистон ва Қозоғистон очиқ каналлари (Free-TV + iptv-org)
+    for u in [FREETV + "/playlist_uzbekistan.m3u8", IPTV + "/uz.m3u", FREETV + "/playlist_kazakhstan.m3u8"]:
         for n, l in parse(u):
             if l not in seen and is_stable_url(l) and not any(h in n.lower() for h in HIDE):
                 seen.add(l)
-                uz.append({"title": big(n), "action": act(l)})
+                uz.append(make_item(n, l))
 
-    for n, l in parse(IPTV + "/ru.m3u"):
-        low = n.lower()
-        if l not in seen and is_stable_url(l) and not any(h in low for h in HIDE) and any(k in low for k in RU):
-            seen.add(l)
-            ru.append({"title": big(n), "action": act(l)})
+    # 3. Рус ТВ (Free-TV токенсиз ишлайдиган каналлар базаси)
+    for u in [FREETV + "/playlist_russia.m3u8", IPTV + "/ru.m3u"]:
+        for n, l in parse(u):
+            low = n.lower()
+            if l not in seen and is_stable_url(l) and not any(h in low for h in HIDE):
+                seen.add(l)
+                ru.append(make_item(n, l))
 
-    for u in urls():
+    # 4. Setanta ва Спорт каналлари
+    sport_sources = [
+        IPTV + "/ua.m3u", IPTV + "/kz.m3u", IPTV + "/ge.m3u",
+        IPTV + "/md.m3u", IPTV + "/int.m3u", FREETV + "/playlist_ukraine.m3u8"
+    ]
+    sport_kw = ("futbol", "футбол", "football", "sport", "спорт", "матч", "match", "euro", "boxing", "ufc")
+
+    for u in sport_sources:
         for n, l in parse(u):
             low = n.lower()
             if l not in seen and not any(h in low for h in HIDE):
-                is_st = "setanta" in low or "сетанта" in low
-                if is_st and is_stable_url(l, is_setanta=True):
+                if "setanta" in low or "сетанта" in low:
+                    if is_stable_url(l, allow_http=True):
+                        seen.add(l)
+                        st.append(make_item(n, l))
+                elif any(k in low for k in sport_kw) and is_stable_url(l):
                     seen.add(l)
-                    it = {"title": big(n), "action": act(l)}
-                    st.append(it)
-                    ua.append(it)
-                elif any(f in low for f in FOOT) and is_stable_url(l) and len(ft) < 100:
-                    seen.add(l)
-                    ft.append({"title": big(n), "action": act(l)})
+                    ft.append(make_item(n, l))
 
     folders = OrderedDict([
         ("Ўзбек ТВ", my_uz + clean_list(uz)),
-        ("Рус ТВ", clean_list(ru)[:50]),
-        ("Украина ТВ", clean_list(ua)),
+        ("Рус ТВ", clean_list(ru)[:60]),
         ("Setanta", clean_list(st)),
         ("Спорт", clean_list(ft)[:50]),
     ])
