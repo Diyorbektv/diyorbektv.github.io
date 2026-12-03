@@ -927,6 +927,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Star cinema}",
+            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:СТС HD}",
             "action": "video:http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
@@ -1486,17 +1497,6 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Кинокомедия}",
-            "action": "video:http://185.46.16.239:8000/Fox_HD",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
           }
         ]
       }
@@ -1927,6 +1927,10 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Первый отдел}",
+            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/rewind-240.ts.m3u8"
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
             "action": "video:https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8",
             "player": "html5",
@@ -2035,11 +2039,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Невероятная Красота 4K}",
             "action": "video:https://river-6-604.rtbcdn.ru/hls-vod/7EsKN6fgOE5XAecBDSm9tw/1796492796/2676/0x5000039ce8401a35/556a1a55f7d541ac9aecbe8f1378f025.mp4.m3u8?i=3840x2160_17089&streams=v1a1",
-            "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Птицы 4K}",
-            "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/EY_ivJMbJ6Y-Km5ecSDnDQ/1796492797/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1",
             "player": "html5"
           }
         ]
@@ -2301,6 +2300,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Max Sport 4}",
             "action": "video:http://213.91.179.28:8000/play/a05n",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Diema Sport (1080p)}",
+            "action": "video:https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2620,17 +2630,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Tennis Channel Germany (720p)}",
             "action": "video:https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
-            "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
