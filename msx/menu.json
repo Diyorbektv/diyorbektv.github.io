@@ -1927,6 +1927,14 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Невский}",
+            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/rewind-240.ts.m3u8"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Пять минут тишины}",
+            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8"
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
             "action": "video:https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8",
             "player": "html5",
@@ -2030,16 +2038,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:FLYING OVER SEYCHELLES}",
             "action": "video:https://river-4-419.rtbcdn.ru/hls-vod/sR8sA158NsCXJodZ2IwtbQ/1796492796/2706/0x5000039ce8635efd/c648587aa98147a3a5f9d4f98d8592e0.mp4.m3u8?i=3840x2160_19507&streams=v1a1",
-            "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Невероятная Красота 4K}",
-            "action": "video:https://river-6-604.rtbcdn.ru/hls-vod/7EsKN6fgOE5XAecBDSm9tw/1796492796/2676/0x5000039ce8401a35/556a1a55f7d541ac9aecbe8f1378f025.mp4.m3u8?i=3840x2160_17089&streams=v1a1",
-            "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Птицы 4K}",
-            "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/EY_ivJMbJ6Y-Km5ecSDnDQ/1796492797/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1",
             "player": "html5"
           }
         ]
@@ -2471,17 +2469,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Win+ Futbol (1080p)}",
-            "action": "video:http://190.61.42.218:9000/play/a01s/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:ČT Sport (720p)}",
             "action": "video:http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8",
             "player": "html5",
@@ -2638,6 +2625,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
             "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Euronews English (720p)}",
+            "action": "video:https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
