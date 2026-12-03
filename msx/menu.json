@@ -1927,8 +1927,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Первый отдел}",
-            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/rewind-240.ts.m3u8"
+            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Невский}",
+            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/rewind-240.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
