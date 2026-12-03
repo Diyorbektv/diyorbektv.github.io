@@ -1597,17 +1597,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ITV Music}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:FightBox HD}",
             "action": "video:https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
             "player": "html5",
@@ -1927,8 +1916,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Невский}",
-            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/rewind-240.ts.m3u8"
+            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Скорая помощь}",
+            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
@@ -2039,6 +2028,11 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Невероятная Красота 4K}",
             "action": "video:https://river-6-604.rtbcdn.ru/hls-vod/7EsKN6fgOE5XAecBDSm9tw/1796492796/2676/0x5000039ce8401a35/556a1a55f7d541ac9aecbe8f1378f025.mp4.m3u8?i=3840x2160_17089&streams=v1a1",
+            "player": "html5"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Птицы 4K}",
+            "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/EY_ivJMbJ6Y-Km5ecSDnDQ/1796492797/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1",
             "player": "html5"
           }
         ]
@@ -2248,10 +2242,6 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:T Sports (720p)}",
-            "action": "video:plugin:hlsjs:https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews Bulgaria}",
@@ -2630,6 +2620,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Tennis Channel Germany (720p)}",
             "action": "video:https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
+            "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
