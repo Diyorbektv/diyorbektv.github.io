@@ -1191,17 +1191,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Кинозалы 5}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 6}",
             "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8",
             "player": "html5",
@@ -1259,17 +1248,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 11}",
             "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Кинозалы 12}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1444,17 +1422,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ANTENNA Кино 80-х}",
-            "action": "video:https://live.antenna-tv.com/80s/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Детское кино}",
             "action": "video:https://live.antenna-tv.com/detskoe/index.m3u8",
             "player": "html5",
@@ -1490,6 +1457,39 @@
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Монстры и зомби}",
             "action": "video:https://live.antenna-tv.com/monstry/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Мультфильмы}",
+            "action": "video:https://live.antenna-tv.com/multfilmy/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Немецкое кино}",
+            "action": "video:https://live.antenna-tv.com/nemeckoe/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Новогоднее кино}",
+            "action": "video:https://live.antenna-tv.com/novogodnee/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2185,17 +2185,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:TyC Sports}",
-            "action": "video:https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:TyC Sports USA}",
             "action": "video:http://45.170.130.224:8000/play/a020/index.m3u8",
             "player": "html5",
@@ -2631,6 +2620,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:TVE Internacional Europe (576p)}",
             "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Euronews Spanish (720p)}",
+            "action": "video:https://jmp2.uk/plu-60d3583ef310610007fb02b1.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
