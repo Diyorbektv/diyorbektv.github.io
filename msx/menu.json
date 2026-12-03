@@ -757,17 +757,6 @@
             "action": "video:plugin:hlsjs:http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8"
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
             "action": "video:https://streaming.thestream.cyou/live/38.m3u8",
             "player": "html5",
@@ -918,6 +907,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Русский роман}",
             "action": "video:http://185.76.10.53:8080/srv5/rus_roman_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Star cinema}",
+            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1597,6 +1597,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:ITV Music}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:FightBox HD}",
             "action": "video:https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
             "player": "html5",
@@ -1914,10 +1925,6 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Скорая помощь}",
-            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
