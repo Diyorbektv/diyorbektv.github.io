@@ -916,17 +916,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Star cinema}",
-            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:СТС HD}",
             "action": "video:http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
@@ -1497,6 +1486,17 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Киномикс}",
+            "action": "video:http://185.46.16.239:8000/Fox_Life_HD",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
           }
         ]
       }
@@ -1927,10 +1927,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Невский}",
-            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/rewind-240.ts.m3u8"
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Пять минут тишины}",
             "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8"
           },
@@ -2038,6 +2034,11 @@
           {
             "title": "{col:msx-white}{txt:msx-large:FLYING OVER SEYCHELLES}",
             "action": "video:https://river-4-419.rtbcdn.ru/hls-vod/sR8sA158NsCXJodZ2IwtbQ/1796492796/2706/0x5000039ce8635efd/c648587aa98147a3a5f9d4f98d8592e0.mp4.m3u8?i=3840x2160_19507&streams=v1a1",
+            "player": "html5"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Невероятная Красота 4K}",
+            "action": "video:https://river-6-604.rtbcdn.ru/hls-vod/7EsKN6fgOE5XAecBDSm9tw/1796492796/2676/0x5000039ce8401a35/556a1a55f7d541ac9aecbe8f1378f025.mp4.m3u8?i=3840x2160_17089&streams=v1a1",
             "player": "html5"
           }
         ]
@@ -2249,70 +2250,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Euronews Bulgaria}",
-            "action": "video:http://213.91.179.28:8000/play/a05e",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Max Sport 1 (720p)}",
-            "action": "video:http://213.91.179.28:8000/play/a0as",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Max Sport 2 (720p)}",
-            "action": "video:http://213.91.179.28:8000/play/a0at",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Max Sport 3 (720p)}",
-            "action": "video:http://213.91.179.28:8000/play/a0ar",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Max Sport 4}",
-            "action": "video:http://213.91.179.28:8000/play/a05n",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Diema Sport (1080p)}",
-            "action": "video:https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
+            "title": "{col:msx-white}{txt:msx-large:T Sports (720p)}",
+            "action": "video:plugin:hlsjs:https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Band Sports (720p)}",
@@ -2460,6 +2399,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
             "action": "video:http://181.78.12.119:16123/play/ch18/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Win+ Futbol (1080p)}",
+            "action": "video:http://190.61.42.218:9000/play/a01s/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2636,6 +2586,50 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews English (720p)}",
             "action": "video:https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Pluto TV Sport}",
+            "action": "video:https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Retake E-sport Live (720p)}",
+            "action": "video:https://jmp2.uk/plu-66fd1338ec9d6d00081e0443.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:UFC}",
+            "action": "video:https://jmp2.uk/plu-6792044b680721c77c5b9ba2.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Galicia TV Europa (720p)}",
+            "action": "video:https://crtvg-europa.flumotion.cloud/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
