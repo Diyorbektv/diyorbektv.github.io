@@ -757,6 +757,17 @@
             "action": "video:plugin:hlsjs:http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8"
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
             "action": "video:https://streaming.thestream.cyou/live/38.m3u8",
             "player": "html5",
@@ -916,6 +927,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Star cinema}",
+            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:СТС HD}",
             "action": "video:http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
@@ -951,402 +973,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:ТВ-3 HD}",
             "action": "video:http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ТНТ}",
-            "action": "video:http://195.64.140.147:10020/9920",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ТНТ4}",
-            "action": "video:http://195.64.140.147:10034/34",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:СТС}",
-            "action": "video:http://195.64.140.147:10013/9913",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ТВ3}",
-            "action": "video:http://195.64.140.147:10014/9914",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Че!}",
-            "action": "video:http://195.64.140.147:10022/22",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Киносемья}",
-            "action": "video:http://195.64.140.147:10042/42",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Киноужас}",
-            "action": "video:http://195.64.140.147:10043/43",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Киномикс}",
-            "action": "video:http://195.64.140.147:10044/44",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Киносвидание}",
-            "action": "video:http://195.64.140.147:10045/45",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Кинохит}",
-            "action": "video:http://195.64.140.147:10046/46",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Кинокомедия}",
-            "action": "video:http://195.64.140.147:10047/47",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Киносерия}",
-            "action": "video:http://195.64.140.147:10048/48",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Индийское Кино}",
-            "action": "video:http://195.64.140.147:10049/49",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Мужское Кино}",
-            "action": "video:http://195.64.140.147:10051/51",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Родное Кино}",
-            "action": "video:http://195.64.140.147:10052/52",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Наше Новое Кино}",
-            "action": "video:http://195.64.140.147:10053/53",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Настоящее Страшное ТВ}",
-            "action": "video:http://195.64.140.147:10054/54",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Дом Кино}",
-            "action": "video:http://195.64.140.147:10057/57",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Киносат}",
-            "action": "video:http://195.64.140.147:10058/58",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Amedia 1}",
-            "action": "video:http://195.64.140.147:10059/59",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Amedia 2}",
-            "action": "video:http://195.64.140.147:10060/60",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Классика Кино}",
-            "action": "video:http://195.64.140.147:10061/61",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Amedia Premium}",
-            "action": "video:http://195.64.140.147:10062/62",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:TV1000}",
-            "action": "video:http://195.64.140.147:10067/67",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:TV1000 Русское Кино}",
-            "action": "video:http://195.64.140.147:10069/69",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Русский Бестселлер}",
-            "action": "video:http://195.64.140.147:10075/75",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Русский Роман}",
-            "action": "video:http://195.64.140.147:10076/9976",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Мосфильм. Золотая коллекция}",
-            "action": "video:http://195.64.140.147:10078/78",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:HollyWood HD}",
-            "action": "video:http://195.64.140.147:10079/79",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Дом Кино Премиум}",
-            "action": "video:http://195.64.140.147:10081/81",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Кинопремьера HD}",
-            "action": "video:http://195.64.140.147:10084/84",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ЕвроКино}",
-            "action": "video:http://195.64.140.147:10088/88",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Любимое Кино}",
-            "action": "video:http://195.64.140.147:10091/91",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:СТС Love}",
-            "action": "video:http://195.64.140.147:10140/140",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ТНТ Music}",
-            "action": "video:http://195.64.140.147:10201/201",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:СТС Kids}",
-            "action": "video:http://195.64.140.147:10129/129",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1490,6 +1116,380 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Киномикс}",
             "action": "video:http://185.46.16.239:8000/Fox_Life_HD",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ТНТ Music}",
+            "action": "video:http://185.46.16.239:8000/Nashe_TV",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Мультфильмы}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 1}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba82/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 2}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 3}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 4}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 5}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 6}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 7}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 8}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 9}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 10}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 11}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 12}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 13}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 14}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Retrovision Кинопанорама}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ТНТ4}",
+            "action": "video:http://176.113.48.221:8986/65",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Дом Кино}",
+            "action": "video:http://176.113.48.221:8986/36",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Русский Бестселлер}",
+            "action": "video:http://176.113.48.221:8986/44",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ИНДИЙСКОЕ КИНО}",
+            "action": "video:http://176.113.48.221:8986/85",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Мужское кино}",
+            "action": "video:http://176.113.48.221:8986/136",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:КИНОМИКС HD}",
+            "action": "video:http://176.113.48.221:8986/67",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:КИНОКОМЕДИЯ}",
+            "action": "video:http://176.113.48.221:8986/113",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Родное Кино}",
+            "action": "video:http://176.113.48.221:8986/33",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Amedia 2}",
+            "action": "video:http://176.113.48.221:8986/128",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Любимое Кино}",
+            "action": "video:http://176.113.48.221:8986/129",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Кино 2000-х}",
+            "action": "video:https://live.antenna-tv.com/2000s/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Кино 70-х}",
+            "action": "video:https://live.antenna-tv.com/70s/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Кино 80-х}",
+            "action": "video:https://live.antenna-tv.com/80s/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Детское кино}",
+            "action": "video:https://live.antenna-tv.com/detskoe/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Фильмы-катастрофы}",
+            "action": "video:https://live.antenna-tv.com/katastrofy/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Корейское кино}",
+            "action": "video:https://live.antenna-tv.com/koreyskoe/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Монстры и зомби}",
+            "action": "video:https://live.antenna-tv.com/monstry/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1927,10 +1927,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Пять минут тишины}",
-            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8"
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
             "action": "video:https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8",
             "player": "html5",
@@ -2039,6 +2035,11 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Невероятная Красота 4K}",
             "action": "video:https://river-6-604.rtbcdn.ru/hls-vod/7EsKN6fgOE5XAecBDSm9tw/1796492796/2676/0x5000039ce8401a35/556a1a55f7d541ac9aecbe8f1378f025.mp4.m3u8?i=3840x2160_17089&streams=v1a1",
+            "player": "html5"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Птицы 4K}",
+            "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/EY_ivJMbJ6Y-Km5ecSDnDQ/1796492797/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1",
             "player": "html5"
           }
         ]
@@ -2252,17 +2253,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:T Sports (720p)}",
             "action": "video:plugin:hlsjs:https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Band Sports (720p)}",
-            "action": "video:http://170.83.16.50/BAND_SPORTS/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews Portuguese (720p)}",
@@ -2630,6 +2620,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Galicia TV Europa (720p)}",
             "action": "video:https://crtvg-europa.flumotion.cloud/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:TVE Internacional Europe (576p)}",
+            "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
