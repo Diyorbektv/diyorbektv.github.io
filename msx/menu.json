@@ -972,39 +972,6 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
-            "action": "video:http://31.131.141.195:8000/play/2090/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:СТС}",
-            "action": "video:http://31.131.141.195:8000/play/2030/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ТВ3}",
-            "action": "video:http://31.131.141.195:8000/play/a002/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ТНТ}",
             "action": "video:http://185.46.16.239:8000/TNT",
             "player": "html5",
             "properties": {
@@ -1497,6 +1464,39 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Индийское кино}",
+            "action": "video:https://live.antenna-tv.com/indiyskoe/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:КАДР Кино}",
+            "action": "video:https://live.antenna-tv.com/kadr-kino/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ТНТ4}",
+            "action": "video:https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
           }
         ]
       }
@@ -1872,15 +1872,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY УЖАСТИК HD}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3916.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
+            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Пять минут тишины}",
+            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
