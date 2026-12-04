@@ -927,6 +927,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Star cinema}",
+            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:СТС HD}",
             "action": "video:http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
@@ -1180,6 +1191,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 5}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 6}",
             "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8",
             "player": "html5",
@@ -1202,8 +1224,30 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 8}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 9}",
             "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 10}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1453,50 +1497,6 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ANTENNA Советское кино}",
-            "action": "video:https://live.antenna-tv.com/sovetskoe/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ANTENNA Индийское кино}",
-            "action": "video:https://live.antenna-tv.com/indiyskoe/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:КАДР Кино}",
-            "action": "video:https://live.antenna-tv.com/kadr-kino/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ТНТ4}",
-            "action": "video:https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
           }
         ]
       }
@@ -1588,6 +1588,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:VB Российские сериалы}",
             "action": "video:https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ITV Music}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1861,52 +1872,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ИНТЕРНЫ}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3917.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:IPTVPLAY Великая Отечественная HD}",
             "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3918.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ФАНТАСТИКА HD}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3914.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ПАМЯТЬ HD}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3915.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY УЖАСТИК HD}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3916.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2035,6 +2002,21 @@
             "title": "{col:msx-white}{txt:msx-large:Breathtaking landscape 4K}",
             "action": "video:https://river-4-418.rtbcdn.ru/hls-vod/vjiwIninaEVnlmct9Wj-uA/1796492797/1885/0x5000c500e53be6fc/abada6c634ff488db2e1b0dd9a2b9b3e.mp4.m3u8?i=3840x2160_24551&streams=v1a1",
             "player": "html5"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Mind Blowing 4K}",
+            "action": "video:https://river-4-422.rtbcdn.ru/hls-vod/iqdNzxT-iSzsPBEF7E9mxw/1796492797/1780/0x5000c500db534d37/f677cdd74de344c7ad26a748f42e912f.mp4.m3u8?i=3840x2160_22813&streams=v1a1",
+            "player": "html5"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Швейцария Железная дорога Кур–Ароза}",
+            "action": "video:https://river-4-421.rtbcdn.ru/hls-vod/RFwuAiRrleyq5TxxfqANYA/1796492798/2470/0x5000c500e8840cd6/e236a89398014141b0076380d02f05a4.mp4.m3u8?i=2560x1440_46799&streams=v1a1",
+            "player": "html5"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Каттегат в 4К С Музыкой Викингов}",
+            "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/6VswOlWFrQ4W7DswKUisgg/1796492798/3298/0x5000c500e9ce2371/2b992c6cdb9d4df1ab6935813e352b05.mp4.m3u8?i=3840x2160_16049&streams=v1a1",
+            "player": "html5"
           }
         ]
       }
@@ -2042,7 +2024,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Setanta (6)}",
+      "label": "{col:msx-white}{txt:msx-large:Setanta (2)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Setanta}",
@@ -2052,39 +2034,6 @@
           "color": "msx-glass"
         },
         "items": [
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports (1080p)}",
-            "action": "video:http://stream.mcquack.net/313/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 1 Eurasia (1080p)}",
-            "action": "video:http://stream.mcquack.net/234/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 2 Eurasia (1080p)}",
-            "action": "video:http://stream.mcquack.net/235/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 3 (1080p)}",
             "action": "video:http://85.117.61.84/setanta3/index.m3u8",
@@ -2099,17 +2048,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Georgia (1080p)}",
             "action": "video:http://85.117.61.84/setanta2/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Ukraine (1080p)}",
-            "action": "video:http://stream.mcquack.net/390/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2276,10 +2214,6 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:T Sports (720p)}",
-            "action": "video:plugin:hlsjs:https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews Bulgaria}",
@@ -2669,6 +2603,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
             "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Euronews English (720p)}",
+            "action": "video:https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
