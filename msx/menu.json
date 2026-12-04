@@ -757,17 +757,6 @@
             "action": "video:plugin:hlsjs:http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8"
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
             "action": "video:https://streaming.thestream.cyou/live/38.m3u8",
             "player": "html5",
@@ -846,7 +835,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:4K 60fps COLORFUL WORLD - TRUE CINEMATIC}",
-            "action": "video:https://river-4-419.rtbcdn.ru/hls-vod/bgmaIBzduulNaayqctie6A/1796492792/2520/0x5000039ce8697ff9/faab509f8cc443a5a9677823f8d38df9.mp4.m3u8?i=3840x2160_16577&streams=v1a1",
+            "action": "video:https://river-4-453.rtbcdn.ru/hls-vod/AuA3iE3Y5N28hgCHP4IaFA/1797018802/2520/0x5000039ce8697ff9/faab509f8cc443a5a9677823f8d38df9.mp4.m3u8?i=3840x2160_16577&streams=v1a1",
             "player": "html5"
           },
           {
@@ -1497,6 +1486,17 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Подростковое кино}",
+            "action": "video:https://live.antenna-tv.com/podrostki/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
           }
         ]
       }
@@ -1884,132 +1884,132 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:4K UHD релакс}",
-            "action": "video:https://river-4-416.rtbcdn.ru/hls-vod/War8odyyOf4eHWOOjBlLWw/1796492789/3554/0x5000c500fad6b32c/11f5bc786dcf44b78243cfe33fb891ae.mp4.m3u8?i=3840x2160_30861&streams=v1a1",
+            "action": "video:https://river-4-451.rtbcdn.ru/hls-vod/Uorc1rarrgINNzMqqGvBZA/1797018793/3554/0x5000c500fad6b32c/11f5bc786dcf44b78243cfe33fb891ae.mp4.m3u8?i=3840x2160_30861&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Завораживающие пейзажи мира}",
-            "action": "video:https://river-4-472.rtbcdn.ru/hls-vod/U6E3NHELpis2qk_53vLX2g/1796492789/1780/0x5000c500dc5d5c75/0e11c0a92a8b47bcae4bdb5c7fa184f7.mp4.m3u8?i=2560x1440_17757&streams=v1a1",
+            "action": "video:https://river-4-455.rtbcdn.ru/hls-vod/V79zyZjWOvorGdYuNte2FQ/1797018794/1780/0x5000c500dc5d5c75/0e11c0a92a8b47bcae4bdb5c7fa184f7.mp4.m3u8?i=2560x1440_17757&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Земля без слов 4K}",
-            "action": "video:https://river-4-436.rtbcdn.ru/hls-vod/M-RER8zg5XC9g9z_YjRKww/1796492789/2520/0x5000039ce869a19d/ca3c0ee693564a7ab67f62467123ddf3.mp4.m3u8?i=3840x2160_20896&streams=v1a1",
+            "action": "video:https://river-4-436.rtbcdn.ru/hls-vod/tIeNZ13p9p3YSd7f_4IjQA/1797018793/2520/0x5000039ce869a19d/ca3c0ee693564a7ab67f62467123ddf3.mp4.m3u8?i=3840x2160_20896&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:4K красота: закаты леса и мегаполисы}",
-            "action": "video:https://river-4-425.rtbcdn.ru/hls-vod/DBIpGhx0Pw0OIVTB1naXnw/1796492790/2474/0x5000c500e883a2b6/b6d409e4e0d94fd4aa77677c9299d645.mp4.m3u8?i=2560x1440_18930&streams=v1a1",
+            "action": "video:https://river-4-425.rtbcdn.ru/hls-vod/I47cSHaC1UnF2ovorGi7Rw/1797018795/2474/0x5000c500e883a2b6/b6d409e4e0d94fd4aa77677c9299d645.mp4.m3u8?i=2560x1440_18930&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Камин}",
-            "action": "video:https://river-4-421.rtbcdn.ru/hls-vod/zacwjUqaaJde5SLNsk5Wnw/1796492790/1899/0x5000c500e511570c/8311ad94048f47808d4e72cc32aa7238.mp4.m3u8?i=3840x2160_6480&streams=v1a1",
+            "action": "video:https://river-4-421.rtbcdn.ru/hls-vod/EJkD9VheTRBPZPv_6CsMwA/1797018796/3264/0x5000c500e9ebe935/8311ad94048f47808d4e72cc32aa7238.mp4.m3u8?i=3840x2160_6480&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:4K Video ULTRA HD 60 FPS}",
-            "action": "video:https://river-3-348.rtbcdn.ru/hls-vod/o2XnHUvIXMPO10hVKBZteA/1796492791/3310/0x5000c50074475c42/ad4bc68202d64fecb39ff4fdf05f3bfe.mp4.m3u8?i=3840x2160_18272&streams=v1a1",
+            "action": "video:https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/JHWN3excd2IfmFgW-Jw7Vw/1797018796/3310/0x5000c50074475c42/ad4bc68202d64fecb39ff4fdf05f3bfe.mp4.m3u8?i=3840x2160_18272&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:DOLBY VISION OLED Test Video (2024)}",
-            "action": "video:https://river-3-348.rtbcdn.ru/hls-vod/BdHMSCIRajcDkwn8K0Njtg/1796492790/3260/0x5000c500e9d37d2a/a64c9366549b468689cbd47702889ec8.mp4.m3u8?i=3840x2160_19668&streams=v1a1",
+            "action": "video:https://river-3-343.rtbcdn.ru/hls-vod/uZEzvNlKg1bm81Y9IsUT1g/1797018797/3260/0x5000c500e9d37d2a/a64c9366549b468689cbd47702889ec8.mp4.m3u8?i=3840x2160_19668&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:4K ULTRA HD}",
-            "action": "video:https://river-4-422.rtbcdn.ru/hls-vod/ONTNX7V3ZrPem2iR1NQUag/1796492791/1796/0x5000c5007443177b/8baceb688d3548c0a29a40f3980bceea.mp4.m3u8?i=3840x2160_24688&streams=v1a1",
+            "action": "video:https://river-4-422.rtbcdn.ru/hls-vod/KTf_HIWAiYtynx3rN8YwOA/1797018798/3380/0x5000c500fa77bca6/8baceb688d3548c0a29a40f3980bceea.mp4.m3u8?i=3840x2160_24688&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:COLORFUL WORLD ANIMALS - ANIMALS SOUNDS}",
-            "action": "video:https://river-4-417.rtbcdn.ru/hls-vod/mhMkTEW5PDe679yisdBjpA/1796492792/2602/0x5000039ce86865d1/ce40366bbe4e400bad9e69ba72ea21af.mp4.m3u8?i=3840x2160_19145&streams=v1a1",
+            "action": "video:https://river-4-442.rtbcdn.ru/hls-vod/AKEMhOz-cSvNrLdSIRnaMw/1797018800/2602/0x5000039ce86865d1/ce40366bbe4e400bad9e69ba72ea21af.mp4.m3u8?i=3840x2160_19145&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:4K 60fps}",
-            "action": "video:https://river-4-427.rtbcdn.ru/hls-vod/EEQiFpbjlax4sjWKjPRBBA/1796492792/1802/0x5000c500db111d72/fc85c4ba867d442f8c3161a0ff3045fe.mp4.m3u8?i=3840x2160_20911&streams=v1a1",
+            "action": "video:https://river-4-428.rtbcdn.ru/hls-vod/aHCx_3Ox_1nybdWspvVZlw/1797018801/1802/0x5000c500db111d72/fc85c4ba867d442f8c3161a0ff3045fe.mp4.m3u8?i=3840x2160_20911&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:4K Удивительные животные}",
-            "action": "video:https://river-6-606.rtbcdn.ru/hls-vod/GlQRgplqoQtc7GYpKqgZHw/1796492793/3304/0x5000c500e9d36635/80e76c2d86c74a98a6d49b3d3f5abf97.mp4.m3u8?i=3840x2160_11616&streams=v1a1",
+            "action": "video:https://river-6-606.rtbcdn.ru/hls-vod/bSRs1Yu661RQzUY4g25Wiw/1797018802/1772/0x5000c500db80bc6a/80e76c2d86c74a98a6d49b3d3f5abf97.mp4.m3u8?i=3840x2160_11616&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:THE MOST BEAUTIFUL 4K 60fps}",
-            "action": "video:https://river-4-419.rtbcdn.ru/hls-vod/cFH7xZLy4Sq4P-VKfu3M-Q/1796492793/2708/0x5000039ce8380695/d1161bd4d16d4ca1b492d440494f597e.mp4.m3u8?i=3840x2160_17738&streams=v1a1",
+            "action": "video:https://river-4-453.rtbcdn.ru/hls-vod/mRLiRkmrNd_0Mgaj5I0Zag/1797018803/2708/0x5000039ce8380695/d1161bd4d16d4ca1b492d440494f597e.mp4.m3u8?i=3840x2160_17738&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Razer Sharp 60 fps 4K}",
-            "action": "video:https://river-4-425.rtbcdn.ru/hls-vod/C-DVbc3MkPLJZtIeq-i5Mw/1796492793/2652/0x5000039ce8703151/0e29af94ffe3489d83504c1f5a3d12fc.mp4.m3u8?i=3840x2160_14068&streams=v1a1",
+            "action": "video:https://river-4-438.rtbcdn.ru/hls-vod/f_HzByBR2t04P9xbiDMpHA/1797018804/2652/0x5000039ce8703151/0e29af94ffe3489d83504c1f5a3d12fc.mp4.m3u8?i=3840x2160_14068&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:100 000 ЗАХВАТЫВАЮЩИХ ПЕЙЗАЖЕЙ}",
-            "action": "video:https://river-4-475.rtbcdn.ru/hls-vod/zCktYN1-OEBUAbOaxnRrOw/1796492794/1897/0x5000c500e4a15fac/15684d4035e5453dac85c2650f8e6dbd.mp4.m3u8?i=3840x2160_32513&streams=v1a1",
+            "action": "video:https://river-4-452.rtbcdn.ru/hls-vod/B_pESVp73FcgaekZPi7IRQ/1797018807/1897/0x5000c500e4a15fac/15684d4035e5453dac85c2650f8e6dbd.mp4.m3u8?i=3840x2160_32513&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:World of Animals 4K}",
-            "action": "video:https://river-4-477.rtbcdn.ru/hls-vod/FAvDCxqkR-6rQMMv9CSvWw/1796492795/1780/0x5000c500c3527c11/cad2b76eaaa84797b8543b7cae4ac2f1.mp4.m3u8?i=3840x2160_26198&streams=v1a1",
+            "action": "video:https://river-4-411.rtbcdn.ru/hls-vod/yNvGPa1zdxk4sgogU9-bng/1797018808/1780/0x5000c500c3527c11/cad2b76eaaa84797b8543b7cae4ac2f1.mp4.m3u8?i=3840x2160_26198&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:РАЙСКИЕ МЕСТА НА ЗЕМЛЕ 4K 60fps}",
-            "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/t5WFSw10hXplDZF3VlveGA/1796492795/1778/0x5000c500c8ca1f99/ce1ba50a90b24925a689493496d705d4.mp4.m3u8?i=3840x2160_12559&streams=v1a1",
+            "action": "video:https://river-4-437.rtbcdn.ru/hls-vod/4wIIKbqpYXbgRLLMUluovw/1797018807/1778/0x5000c500c8ca1f99/ce1ba50a90b24925a689493496d705d4.mp4.m3u8?i=3840x2160_12559&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Высококачественное видео}",
-            "action": "video:https://river-4-477.rtbcdn.ru/hls-vod/ekij05YE7P4895jK0VCQKQ/1796492795/3314/0x5000c500e9c56efe/6f56967b122f447096b17b390a342bb9.mp4.m3u8?i=3840x2160_22125&streams=v1a1",
+            "action": "video:https://river-4-454.rtbcdn.ru/hls-vod/zJoC-KpZx9QMxa6erDT1Xg/1797018809/3314/0x5000c500e9c56efe/6f56967b122f447096b17b390a342bb9.mp4.m3u8?i=3840x2160_22125&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:PARADISE ON EARTH Best Travel}",
-            "action": "video:https://river-4-425.rtbcdn.ru/hls-vod/r256Uykx2qF0hC4lyg-dtQ/1796492796/2508/0x5000039ce8686d6d/9a66fdbba8824627bbef6ad970ea7274.mp4.m3u8?i=2560x1440_17635&streams=v1a1",
+            "action": "video:https://river-4-425.rtbcdn.ru/hls-vod/xHo7CiA3fCVwiVgYmsJlAA/1797018809/2508/0x5000039ce8686d6d/9a66fdbba8824627bbef6ad970ea7274.mp4.m3u8?i=2560x1440_17635&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:FLYING OVER SEYCHELLES}",
-            "action": "video:https://river-4-419.rtbcdn.ru/hls-vod/sR8sA158NsCXJodZ2IwtbQ/1796492796/2706/0x5000039ce8635efd/c648587aa98147a3a5f9d4f98d8592e0.mp4.m3u8?i=3840x2160_19507&streams=v1a1",
+            "action": "video:https://river-4-481.rtbcdn.ru/hls-vod/j7ONlviaJqVjnWIELhmCEQ/1797018811/2706/0x5000039ce8635efd/c648587aa98147a3a5f9d4f98d8592e0.mp4.m3u8?i=3840x2160_19507&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Невероятная Красота 4K}",
-            "action": "video:https://river-6-604.rtbcdn.ru/hls-vod/7EsKN6fgOE5XAecBDSm9tw/1796492796/2676/0x5000039ce8401a35/556a1a55f7d541ac9aecbe8f1378f025.mp4.m3u8?i=3840x2160_17089&streams=v1a1",
+            "action": "video:https://river-6-604.rtbcdn.ru/hls-vod/Ge9P--ZiTnyQ14LgFkfq_A/1797018810/2676/0x5000039ce8401a35/556a1a55f7d541ac9aecbe8f1378f025.mp4.m3u8?i=3840x2160_17089&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Птицы 4K}",
-            "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/EY_ivJMbJ6Y-Km5ecSDnDQ/1796492797/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1",
+            "action": "video:https://river-4-437.rtbcdn.ru/hls-vod/e1c_M9RUjaByRwr3_yoE3A/1797018810/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Breathtaking landscape 4K}",
-            "action": "video:https://river-4-418.rtbcdn.ru/hls-vod/vjiwIninaEVnlmct9Wj-uA/1796492797/1885/0x5000c500e53be6fc/abada6c634ff488db2e1b0dd9a2b9b3e.mp4.m3u8?i=3840x2160_24551&streams=v1a1",
+            "action": "video:https://river-4-484.rtbcdn.ru/hls-vod/mZGltsqNAVVB34yJ_ybsXw/1797018813/1885/0x5000c500e53be6fc/abada6c634ff488db2e1b0dd9a2b9b3e.mp4.m3u8?i=3840x2160_24551&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Mind Blowing 4K}",
-            "action": "video:https://river-4-422.rtbcdn.ru/hls-vod/iqdNzxT-iSzsPBEF7E9mxw/1796492797/1780/0x5000c500db534d37/f677cdd74de344c7ad26a748f42e912f.mp4.m3u8?i=3840x2160_22813&streams=v1a1",
+            "action": "video:https://river-4-472.rtbcdn.ru/hls-vod/nM_keCbdwx_4VFtRW1R6tA/1797018812/1774/0x5000c500dc5d11c3/f677cdd74de344c7ad26a748f42e912f.mp4.m3u8?i=3840x2160_22813&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Швейцария Железная дорога Кур–Ароза}",
-            "action": "video:https://river-4-421.rtbcdn.ru/hls-vod/RFwuAiRrleyq5TxxfqANYA/1796492798/2470/0x5000c500e8840cd6/e236a89398014141b0076380d02f05a4.mp4.m3u8?i=2560x1440_46799&streams=v1a1",
+            "action": "video:https://river-4-428.rtbcdn.ru/hls-vod/1PoUuDq2jIRWVUXgfDCk5Q/1797018813/2470/0x5000c500e8840cd6/e236a89398014141b0076380d02f05a4.mp4.m3u8?i=2560x1440_46799&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Каттегат в 4К С Музыкой Викингов}",
-            "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/6VswOlWFrQ4W7DswKUisgg/1796492798/3298/0x5000c500e9ce2371/2b992c6cdb9d4df1ab6935813e352b05.mp4.m3u8?i=3840x2160_16049&streams=v1a1",
+            "action": "video:https://river-4-456.rtbcdn.ru/hls-vod/wQBRnIY56Qlzxr5Ibje1SA/1797018814/3298/0x5000c500e9ce2371/2b992c6cdb9d4df1ab6935813e352b05.mp4.m3u8?i=3840x2160_16049&streams=v1a1",
             "player": "html5"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Коста Рика 4K 60fps}",
-            "action": "video:https://river-4-427.rtbcdn.ru/hls-vod/pAu3-W4XoG_pneY2BOzSmw/1796492798/1865/0x5000c500e537c2c8/ba01d890ec944bdcb082cffe9bbdf1b2.mp4.m3u8?i=3840x2160_27042&streams=v1a1",
+            "action": "video:https://river-4-428.rtbcdn.ru/hls-vod/rOuMFINROHfuYl9va1F3cw/1797018815/3372/0x5000c500fa775ff7/ba01d890ec944bdcb082cffe9bbdf1b2.mp4.m3u8?i=3840x2160_27042&streams=v1a1",
             "player": "html5"
           }
         ]
@@ -2256,17 +2256,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Max Sport 4}",
             "action": "video:http://213.91.179.28:8000/play/a05n",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Diema Sport (1080p)}",
-            "action": "video:https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2608,6 +2597,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Pluto TV Sport}",
             "action": "video:https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Retake E-sport Live (720p)}",
+            "action": "video:https://jmp2.uk/plu-66fd1338ec9d6d00081e0443.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
