@@ -757,17 +757,6 @@
             "action": "video:plugin:hlsjs:http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8"
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
             "action": "video:https://streaming.thestream.cyou/live/38.m3u8",
             "player": "html5",
@@ -1497,6 +1486,17 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Советское кино}",
+            "action": "video:https://live.antenna-tv.com/sovetskoe/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
           }
         ]
       }
@@ -1588,17 +1588,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:VB Российские сериалы}",
             "action": "video:https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ITV Music}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1874,6 +1863,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:IPTVPLAY Великая Отечественная HD}",
             "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3918.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY УЖАСТИК HD}",
+            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3916.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2282,17 +2282,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Band Sports (720p)}",
-            "action": "video:http://170.83.16.50/BAND_SPORTS/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Euronews Portuguese (720p)}",
             "action": "video:https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
             "player": "html5",
@@ -2614,6 +2603,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews English (720p)}",
             "action": "video:https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Pluto TV Sport}",
+            "action": "video:https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
