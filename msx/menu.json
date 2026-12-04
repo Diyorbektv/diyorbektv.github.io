@@ -1597,17 +1597,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ITV Music}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:FightBox HD}",
             "action": "video:https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
             "player": "html5",
@@ -2016,6 +2005,11 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Каттегат в 4К С Музыкой Викингов}",
             "action": "video:https://river-4-424.rtbcdn.ru/hls-vod/6VswOlWFrQ4W7DswKUisgg/1796492798/3298/0x5000c500e9ce2371/2b992c6cdb9d4df1ab6935813e352b05.mp4.m3u8?i=3840x2160_16049&streams=v1a1",
+            "player": "html5"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Коста Рика 4K 60fps}",
+            "action": "video:https://river-4-427.rtbcdn.ru/hls-vod/pAu3-W4XoG_pneY2BOzSmw/1796492798/1865/0x5000c500e537c2c8/ba01d890ec944bdcb082cffe9bbdf1b2.mp4.m3u8?i=3840x2160_27042&streams=v1a1",
             "player": "html5"
           }
         ]
