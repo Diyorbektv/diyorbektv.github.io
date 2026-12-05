@@ -1169,6 +1169,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 8}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 9}",
             "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8",
             "player": "html5",
@@ -1486,17 +1497,6 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ANTENNA Шпионское кино}",
-            "action": "video:https://live.antenna-tv.com/shpionskoe/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
           }
         ]
       }
@@ -1588,6 +1588,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:VB Российские сериалы}",
             "action": "video:https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ITV Music}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2029,11 +2040,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Птицы 4K}",
             "action": "video:https://river-4-437.rtbcdn.ru/hls-vod/e1c_M9RUjaByRwr3_yoE3A/1797018810/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1",
-            "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Breathtaking landscape 4K}",
-            "action": "video:https://river-4-484.rtbcdn.ru/hls-vod/mZGltsqNAVVB34yJ_ybsXw/1797018813/1885/0x5000c500e53be6fc/abada6c634ff488db2e1b0dd9a2b9b3e.mp4.m3u8?i=3840x2160_24551&streams=v1a1",
             "player": "html5"
           }
         ]
