@@ -457,6 +457,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Qazaqstan HD (KZ)}",
+            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1897/stream.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 1 HD}",
             "action": "video:http://vod.splay.uz/live_splay/original/Setanta1HD/tracks-v1a1/mono.m3u8",
             "player": "html5",
@@ -675,17 +686,6 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:BIZ TV (1080p)}",
-            "action": "video:https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
           }
         ]
       }
@@ -755,17 +755,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Киномикс}",
             "action": "video:plugin:hlsjs:http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
@@ -1497,6 +1486,17 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Подростковое кино}",
+            "action": "video:https://live.antenna-tv.com/podrostki/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
           }
         ]
       }
@@ -1872,8 +1872,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3988.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ИНТЕРНЫ}",
+            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3917.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1885,6 +1885,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:IPTVPLAY Великая Отечественная HD}",
             "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3918.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ПАМЯТЬ HD}",
+            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3915.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2018,11 +2029,6 @@
             "title": "{col:msx-white}{txt:msx-large:Mind Blowing 4K}",
             "action": "video:https://river-4-472.rtbcdn.ru/hls-vod/nM_keCbdwx_4VFtRW1R6tA/1797018812/1774/0x5000c500dc5d11c3/f677cdd74de344c7ad26a748f42e912f.mp4.m3u8?i=3840x2160_22813&streams=v1a1",
             "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Швейцария Железная дорога Кур–Ароза}",
-            "action": "video:https://river-4-428.rtbcdn.ru/hls-vod/1PoUuDq2jIRWVUXgfDCk5Q/1797018813/2470/0x5000c500e8840cd6/e236a89398014141b0076380d02f05a4.mp4.m3u8?i=2560x1440_46799&streams=v1a1",
-            "player": "html5"
           }
         ]
       }
@@ -2030,7 +2036,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Setanta (6)}",
+      "label": "{col:msx-white}{txt:msx-large:Setanta (2)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Setanta}",
@@ -2040,39 +2046,6 @@
           "color": "msx-glass"
         },
         "items": [
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports (1080p)}",
-            "action": "video:http://stream.mcquack.net/313/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 1 Eurasia (1080p)}",
-            "action": "video:http://stream.mcquack.net/234/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 2 Eurasia (1080p)}",
-            "action": "video:http://stream.mcquack.net/235/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 3 (1080p)}",
             "action": "video:http://85.117.61.84/setanta3/index.m3u8",
@@ -2087,17 +2060,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Georgia (1080p)}",
             "action": "video:http://85.117.61.84/setanta2/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Ukraine (1080p)}",
-            "action": "video:http://stream.mcquack.net/390/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2264,6 +2226,10 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:T Sports (720p)}",
+            "action": "video:plugin:hlsjs:https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews Bulgaria}",
@@ -2653,17 +2619,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews (720p)}",
             "action": "video:https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Tennis Channel}",
-            "action": "video:https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
