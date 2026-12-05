@@ -757,17 +757,6 @@
             "action": "video:plugin:hlsjs:http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8"
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
             "action": "video:https://streaming.thestream.cyou/live/38.m3u8",
             "player": "html5",
@@ -918,6 +907,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Русский роман}",
             "action": "video:http://185.76.10.53:8080/srv5/rus_roman_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Star cinema}",
+            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1883,8 +1883,41 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ИНТЕРНЫ}",
+            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3917.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:IPTVPLAY Великая Отечественная HD}",
             "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3918.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ФАНТАСТИКА HD}",
+            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3914.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ПАМЯТЬ HD}",
+            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3915.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2007,21 +2040,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Птицы 4K}",
             "action": "video:https://river-4-437.rtbcdn.ru/hls-vod/e1c_M9RUjaByRwr3_yoE3A/1797018810/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1",
-            "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Breathtaking landscape 4K}",
-            "action": "video:https://river-4-484.rtbcdn.ru/hls-vod/mZGltsqNAVVB34yJ_ybsXw/1797018813/1885/0x5000c500e53be6fc/abada6c634ff488db2e1b0dd9a2b9b3e.mp4.m3u8?i=3840x2160_24551&streams=v1a1",
-            "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Mind Blowing 4K}",
-            "action": "video:https://river-4-472.rtbcdn.ru/hls-vod/nM_keCbdwx_4VFtRW1R6tA/1797018812/1774/0x5000c500dc5d11c3/f677cdd74de344c7ad26a748f42e912f.mp4.m3u8?i=3840x2160_22813&streams=v1a1",
-            "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Швейцария Железная дорога Кур–Ароза}",
-            "action": "video:https://river-4-428.rtbcdn.ru/hls-vod/1PoUuDq2jIRWVUXgfDCk5Q/1797018813/2470/0x5000c500e8840cd6/e236a89398014141b0076380d02f05a4.mp4.m3u8?i=2560x1440_46799&streams=v1a1",
             "player": "html5"
           }
         ]
