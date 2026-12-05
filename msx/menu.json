@@ -18,673 +18,856 @@
         "items": [
           {
             "title": "{col:msx-white}{txt:msx-large:BIZ TV}",
-            "action": "video:https://biztv.media",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://biztv.media",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Первый канал HD}",
-            "action": "video:https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=lmXcLXuG86134J5a9fUHtQ&e=2068506931&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=lmXcLXuG86134J5a9fUHtQ&e=2068506931&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Первый канал (+2)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/40/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/40/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:НТВ HD}",
-            "action": "video:https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=E5FB6LF5iVXO3ikWKlv1NA&e=2068506931&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=E5FB6LF5iVXO3ikWKlv1NA&e=2068506931&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Россия 1 (+2)}",
-            "action": "video:http://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/russia1-hd/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/russia1-hd/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТВЦ (+2)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/668/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/668/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ HD}",
-            "action": "video:https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=LTSrgtYBpE8r2aujUZ81LA&e=2068506931&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=LTSrgtYBpE8r2aujUZ81LA&e=2068506931&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ4 HD}",
-            "action": "video:https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=gSfZr_b1wBE3aUNAD0mlXA&e=2068506932&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=gSfZr_b1wBE3aUNAD0mlXA&e=2068506932&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Домашний (+2)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1493/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1493/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ (+2)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/42/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/42/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Че}",
-            "action": "video:http://178.212.71.253:8002/play/a00s/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://178.212.71.253:8002/play/a00s/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Суббота}",
-            "action": "video:https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=K5qwXPiww7h9EIwodnvrAQ&e=2068506935&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=K5qwXPiww7h9EIwodnvrAQ&e=2068506935&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Шансон ТВ}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/219/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/219/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Discovery Channel HD}",
-            "action": "video:http://5.188.159.128:8070/DiscoveryChannel/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://5.188.159.128:8070/DiscoveryChannel/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:National Geographic HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/91/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/91/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Nat Geo Wild HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/95/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/95/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Дождь HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/268/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/268/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:РБК HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1183/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1183/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТВ3 HD}",
-            "action": "video:https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=BiEIkoge8H3wZmTBLfwgpw&e=2075674717&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=BiEIkoge8H3wZmTBLfwgpw&e=2075674717&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:МИР (+2)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/351/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/351/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ4 HD}",
-            "action": "video:https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=kUSdOuI4XghLic68Vvw1ig&e=1752089015&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=kUSdOuI4XghLic68Vvw1ig&e=1752089015&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:2x2}",
-            "action": "video:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=hwyoufQp4n4DEevoTh79AQ&e=2068506934&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=hwyoufQp4n4DEevoTh79AQ&e=2068506934&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Пятница!}",
-            "action": "video:https://vod.tuva.ru/friday/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://vod.tuva.ru/friday/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Ю}",
-            "action": "video:https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=JTAW4J-xV9JKMAUbJmgmIQ&e=2068506966&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=JTAW4J-xV9JKMAUbJmgmIQ&e=2068506966&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:MIXM}",
-            "action": "video:https://bl.rutube.ru/livestream/88eba514854a55d87a4b66b66b1977e7/index.m3u8?s=627TjzA4VCXicgJ7x1Zncg&e=2068506966&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/88eba514854a55d87a4b66b66b1977e7/index.m3u8?s=627TjzA4VCXicgJ7x1Zncg&e=2068506966&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Megogo Music (UA)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2997/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2997/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Bridge TV Delux HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/205/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/205/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:VIVA Russia HD}",
-            "action": "video:https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=huO81WRGvesnVMCCPmNTRQ&e=2068506970&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=huO81WRGvesnVMCCPmNTRQ&e=2068506970&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Bridge TV}",
-            "action": "video:http://31148.rafail1982.uz/Bridge_TV/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://31148.rafail1982.uz/Bridge_TV/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Dance TV HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2728/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2728/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:MCM Top Russia}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/670/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/670/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:RU.TV}",
-            "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=z8iI3jVMag-witLRIH5zVg&e=2068506966&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=z8iI3jVMag-witLRIH5zVg&e=2068506966&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Музыка Первого}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/214/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/214/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ViP Megahit HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/136/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/136/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ViP Premiere HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/135/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/135/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ViP Serial HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/138/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/138/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Viju TV1000 Action HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/893/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/893/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Viju TV1000 HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/574/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/574/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Окко.Прайм Спорт HD}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/158/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/158/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Матч ТВ HD}",
-            "action": "video:https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=dmUCxHrffLTIK5v-vKhGXQ&e=2068506970&scheme=https",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=dmUCxHrffLTIK5v-vKhGXQ&e=2068506970&scheme=https",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Setanta Qazaqstan HD (KZ)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1897/stream.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 1 HD}",
-            "action": "video:http://vod.splay.uz/live_splay/original/Setanta1HD/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://vod.splay.uz/live_splay/original/Setanta1HD/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 1 Lietuva HD (LV)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2857/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2857/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 2 HD}",
-            "action": "video:http://vod.splay.uz/live_splay/original/Setanta2HD/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://vod.splay.uz/live_splay/original/Setanta2HD/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 2 Lietuva HD (LV)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2868/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2868/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 3 HD (GE)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2891/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/2891/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports HD (MD)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1898/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/1898/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports HD (UA)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/186/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/186/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Zor TV HD}",
-            "action": "video:https://s83.rafail1982.uz/7016/tracks-v3a1/mono.m3u8?token=v4U6uf8YTXmmSw7yoWLPCMK47hgfW8fpvgHwWyFGPHWbfwPsluQDW-2PY50zgkCBiBuNujfR38yL5c7PCikw_ub137_-GciyFlJ2GjfXB0qrx1WuyF53jB4eLR5t_II-TwxWZQe_tm4riTS-bHUxtcLf3WvAqk6jQTaic1Ta4C7BbCJWu6jemtVNxaK3JUHXL2KYvb5mZ4xqn0X7CpgtOjW_GV2Dvdybqc21TizRLRHONhj6c8t53GEtpj-vln9oCBRNwV8SMqkUtY-U1YZ4koIoJMdkdpx-0hzfl6OrgMnkgtvm88XcENFhnE6QVoemsgb5xebhAjSXNt1Eo8ngL3yoLq8fCzD0xvYT73MbKjM",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://s83.rafail1982.uz/7016/tracks-v3a1/mono.m3u8?token=v4U6uf8YTXmmSw7yoWLPCMK47hgfW8fpvgHwWyFGPHWbfwPsluQDW-2PY50zgkCBiBuNujfR38yL5c7PCikw_ub137_-GciyFlJ2GjfXB0qrx1WuyF53jB4eLR5t_II-TwxWZQe_tm4riTS-bHUxtcLf3WvAqk6jQTaic1Ta4C7BbCJWu6jemtVNxaK3JUHXL2KYvb5mZ4xqn0X7CpgtOjW_GV2Dvdybqc21TizRLRHONhj6c8t53GEtpj-vln9oCBRNwV8SMqkUtY-U1YZ4koIoJMdkdpx-0hzfl6OrgMnkgtvm88XcENFhnE6QVoemsgb5xebhAjSXNt1Eo8ngL3yoLq8fCzD0xvYT73MbKjM",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ HD (UA)}",
-            "action": "video:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/187/stream.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://streamer.enchart.one/42/0e726e493958c2963d5bf914a4afa32f286b4427/187/stream.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Toshkent UZ}",
-            "action": "video:http://s8.rafail1982.uz/1003/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://s8.rafail1982.uz/1003/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:My5 UZ}",
-            "action": "video:http://s8.rafail1982.uz/1012/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://s8.rafail1982.uz/1012/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Milliy TV UZ}",
-            "action": "video:http://s8.rafail1982.uz/1014/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://s8.rafail1982.uz/1014/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Sevimli UZ}",
-            "action": "video:http://s8.rafail1982.uz/1017/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://s8.rafail1982.uz/1017/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:LuxTV UZ}",
-            "action": "video:http://s8.rafail1982.uz/1210/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://s8.rafail1982.uz/1210/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Aqlvoy (1080p)}",
-            "action": "video:https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:BIZ Cinema (1080p)}",
-            "action": "video:https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:BIZ Cinema (1080p)}",
-            "action": "video:https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:BIZ Music (1080p)}",
-            "action": "video:https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:BIZ Music (1080p)}",
-            "action": "video:https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:BIZ TV (1080p)}",
-            "action": "video:https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:BIZ TV (1080p)}",
+            "action": "video:plugin:hlsjs:https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8",
+            "properties": {
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           }
         ]
@@ -705,24 +888,30 @@
         "items": [
           {
             "title": "{col:msx-white}{txt:msx-large:Макка Жонли (Масжидул Ҳаром - Quran TV)}",
-            "action": "video:https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Мадина Жонли (Масжидун Набавий - Sunnah TV)}",
-            "action": "video:https://akamaized.net",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://akamaized.net",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           }
         ]
@@ -743,13 +932,16 @@
         "items": [
           {
             "title": "{col:msx-white}{txt:msx-large:СоюзМультфильм}",
-            "action": "video:http://194.26.229.213/souzmultfilm/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://194.26.229.213/souzmultfilm/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
@@ -758,90 +950,114 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
-            "action": "video:https://streaming.thestream.cyou/live/38.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://streaming.thestream.cyou/live/38.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Дом кино}",
-            "action": "video:https://streaming.thestream.cyou/live/44.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://streaming.thestream.cyou/live/44.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:СТС}",
-            "action": "video:https://streaming.thestream.cyou/live/296.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://streaming.thestream.cyou/live/296.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Киносерия}",
-            "action": "video:https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Киномикс}",
-            "action": "video:http://93.170.254.17/Kinomiks/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://93.170.254.17/Kinomiks/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Русский Роман}",
-            "action": "video:http://vod.tuva.ru/rusroman/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://vod.tuva.ru/rusroman/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:НСТ}",
-            "action": "video:http://vod.tuva.ru/nst/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://vod.tuva.ru/nst/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
@@ -851,651 +1067,828 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ HD}",
-            "action": "video:http://185.76.10.53:8080/srv5/tnt_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/tnt_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ4 HD}",
-            "action": "video:http://185.76.10.53:8080/srv5/tnt4_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/tnt4_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Дом кино премиум}",
-            "action": "video:http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Мужское кино}",
-            "action": "video:http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Мосфильм. Золотая коллекция}",
-            "action": "video:http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинопоказ HD}",
-            "action": "video:http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Русский роман}",
-            "action": "video:http://185.76.10.53:8080/srv5/rus_roman_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/rus_roman_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Star cinema}",
-            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:СТС HD}",
-            "action": "video:http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:СТС Love}",
-            "action": "video:http://185.76.10.53:8080/srv5/sts_love/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/sts_love/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Советская Киноклассика}",
-            "action": "video:http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТВ-3 HD}",
-            "action": "video:http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ}",
-            "action": "video:http://185.46.16.239:8000/TNT",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/TNT",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТВ3}",
-            "action": "video:http://185.46.16.239:8000/TV3",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/TV3",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:СТС}",
-            "action": "video:http://185.46.16.239:8000/STS",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/STS",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кино ТВ}",
-            "action": "video:http://185.46.16.239:8000/Kino_TV",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/Kino_TV",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Еврокино}",
-            "action": "video:http://185.46.16.239:8000/Yevrokino",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/Yevrokino",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:НАШЕ НОВОЕ КИНО}",
-            "action": "video:http://185.46.16.239:8000/Nickelodeon",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/Nickelodeon",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Русский роман}",
-            "action": "video:http://185.46.16.239:8000/Russkiy_roman",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/Russkiy_roman",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Cinema}",
-            "action": "video:http://185.46.16.239:8000/Cinema",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/Cinema",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинокомедия}",
-            "action": "video:http://185.46.16.239:8000/Fox_HD",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/Fox_HD",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Киномикс}",
-            "action": "video:http://185.46.16.239:8000/Fox_Life_HD",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/Fox_Life_HD",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ Music}",
-            "action": "video:http://185.46.16.239:8000/Nashe_TV",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://185.46.16.239:8000/Nashe_TV",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Мультфильмы}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 1}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba82/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba82/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 2}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 3}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 4}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 5}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 6}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 7}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 8}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 9}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 10}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 11}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 12}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 13}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 14}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Retrovision Кинопанорама}",
-            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ТНТ4}",
-            "action": "video:http://176.113.48.221:8986/65",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/65",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Дом Кино}",
-            "action": "video:http://176.113.48.221:8986/36",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/36",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Русский Бестселлер}",
-            "action": "video:http://176.113.48.221:8986/44",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/44",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ИНДИЙСКОЕ КИНО}",
-            "action": "video:http://176.113.48.221:8986/85",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/85",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Мужское кино}",
-            "action": "video:http://176.113.48.221:8986/136",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/136",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:КИНОМИКС HD}",
-            "action": "video:http://176.113.48.221:8986/67",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/67",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:КИНОКОМЕДИЯ}",
-            "action": "video:http://176.113.48.221:8986/113",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/113",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Родное Кино}",
-            "action": "video:http://176.113.48.221:8986/33",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/33",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Amedia 2}",
-            "action": "video:http://176.113.48.221:8986/128",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/128",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Любимое Кино}",
-            "action": "video:http://176.113.48.221:8986/129",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://176.113.48.221:8986/129",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Кино 2000-х}",
-            "action": "video:https://live.antenna-tv.com/2000s/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/2000s/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Кино 70-х}",
-            "action": "video:https://live.antenna-tv.com/70s/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/70s/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Кино 80-х}",
-            "action": "video:https://live.antenna-tv.com/80s/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/80s/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Детское кино}",
-            "action": "video:https://live.antenna-tv.com/detskoe/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/detskoe/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Фильмы-катастрофы}",
-            "action": "video:https://live.antenna-tv.com/katastrofy/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/katastrofy/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Корейское кино}",
-            "action": "video:https://live.antenna-tv.com/koreyskoe/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/koreyskoe/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Монстры и зомби}",
-            "action": "video:https://live.antenna-tv.com/monstry/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/monstry/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Мультфильмы}",
-            "action": "video:https://live.antenna-tv.com/multfilmy/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/multfilmy/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Немецкое кино}",
-            "action": "video:https://live.antenna-tv.com/nemeckoe/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/nemeckoe/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Новогоднее кино}",
-            "action": "video:https://live.antenna-tv.com/novogodnee/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live.antenna-tv.com/novogodnee/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           }
         ]
@@ -1521,380 +1914,492 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Big Bug Bunny}",
-            "action": "video:https://video1.getstreamhosting.com:1936/8006/8006/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://video1.getstreamhosting.com:1936/8006/8006/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Tom and Jerry}",
-            "action": "video:https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ЗОВ ТВ}",
-            "action": "video:https://183.giatvcdn.com/giatv/giatv-tvzovlivestream/tvzovlivestream/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://183.giatvcdn.com/giatv/giatv-tvzovlivestream/tvzovlivestream/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ЗОВ ТВ Black}",
-            "action": "video:https://183.giatvcdn.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://183.giatvcdn.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ЗОВ ТВ RED}",
-            "action": "video:https://183.giatvcdn.com/giatv/giatv-tvzov%20RED/tvzov%20RED/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://183.giatvcdn.com/giatv/giatv-tvzov%20RED/tvzov%20RED/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:CyberTV}",
-            "action": "video:https://183.giatvcdn.com/ssh101/ssh101/cybertv/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://183.giatvcdn.com/ssh101/ssh101/cybertv/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:VB Российские сериалы}",
-            "action": "video:https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ITV Music}",
+            "action": "video:plugin:hlsjs:https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8",
+            "properties": {
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:FightBox HD}",
-            "action": "video:https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:CGTN Русский}",
-            "action": "video:https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:1+1 International UA}",
-            "action": "video:https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Київ HD}",
-            "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:5 Канал HD}",
-            "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Еспресо HD}",
-            "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Deutsche Welle}",
-            "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742360.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://api-tv.ipnet.ua/api/v1/manifest/2118742360.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:France 24}",
-            "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/1311962630.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://api-tv.ipnet.ua/api/v1/manifest/1311962630.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Рада}",
-            "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:UA: ПЕРШИЙ HD}",
-            "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:МИ - УКРАЇНА HD}",
-            "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Армія ТБ}",
-            "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:CW Presents WWE NXT}",
-            "action": "video:https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:tvN 환혼 4K}",
-            "action": "video:https://jmp2.uk/stvp-KRBC4500001A5",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/stvp-KRBC4500001A5",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Love Nature 4K}",
-            "action": "video:https://jmp2.uk/stvp-USBA3400003IP",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/stvp-USBA3400003IP",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Bloomberg TV+ UHD}",
-            "action": "video:https://jmp2.uk/stvp-KRBB500039Y5",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/stvp-KRBB500039Y5",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:IRIB UHD}",
-            "action": "video:https://ncdn.telewebion.ir/faratar/live/2160p/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://ncdn.telewebion.ir/faratar/live/2160p/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Первый канал}",
-            "action": "video:https://streaming.thestream.cyou/live/210.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://streaming.thestream.cyou/live/210.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Россия РТР}",
-            "action": "video:https://streaming.thestream.cyou/live/211.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://streaming.thestream.cyou/live/211.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Россия 24}",
-            "action": "video:https://streaming.thestream.cyou/live/30.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://streaming.thestream.cyou/live/30.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:НТВ-Мир}",
-            "action": "video:https://streaming.thestream.cyou/live/213.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://streaming.thestream.cyou/live/213.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Победа}",
-            "action": "video:https://streaming.thestream.cyou/live/43.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://streaming.thestream.cyou/live/43.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Карусель}",
-            "action": "video:https://streaming.thestream.cyou/live/232.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://streaming.thestream.cyou/live/232.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ВЕДЬМАК}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3919.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3919.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3988.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3988.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:IPTVPLAY Великая Отечественная HD}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3918.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3918.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Пять минут тишины}",
-            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8"
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
-            "action": "video:https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
@@ -2035,24 +2540,30 @@
         "items": [
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 3 (1080p)}",
-            "action": "video:http://85.117.61.84/setanta3/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://85.117.61.84/setanta3/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Georgia (1080p)}",
-            "action": "video:http://85.117.61.84/setanta2/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://85.117.61.84/setanta2/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           }
         ]
@@ -2073,552 +2584,692 @@
         "items": [
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews Georgia}",
-            "action": "video:http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Canal Showsport (720p)}",
-            "action": "video:https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Europa Europa (1080p)}",
-            "action": "video:http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Europa Europa (1080p)}",
-            "action": "video:https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Fox Sports HD}",
-            "action": "video:http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:TNT Sports}",
-            "action": "video:http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:TNT Sports SD (576p)}",
-            "action": "video:http://181.78.79.131:8000/play/a0mo",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://181.78.79.131:8000/play/a0mo",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:TyC Sports (1080p)}",
-            "action": "video:https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:TyC Sports USA}",
-            "action": "video:http://45.170.130.224:8000/play/a020/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://45.170.130.224:8000/play/a020/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ORF Sport+}",
-            "action": "video:https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Fox Sports News (1080p)}",
-            "action": "video:https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Leaderboard Sports News (1080p)}",
-            "action": "video:https://amg02703-amg02703c20-samsung-au-9093.playouts.now.amagi.tv/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://amg02703-amg02703c20-samsung-au-9093.playouts.now.amagi.tv/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Trace Sport Stars (Australia) (1080p)}",
-            "action": "video:https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:T Sports (720p)}",
+            "action": "video:plugin:hlsjs:https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Euronews Bulgaria}",
-            "action": "video:http://213.91.179.28:8000/play/a05e",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://213.91.179.28:8000/play/a05e",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Max Sport 1 (720p)}",
-            "action": "video:http://213.91.179.28:8000/play/a0as",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://213.91.179.28:8000/play/a0as",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Max Sport 2 (720p)}",
-            "action": "video:http://213.91.179.28:8000/play/a0at",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://213.91.179.28:8000/play/a0at",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Max Sport 3 (720p)}",
-            "action": "video:http://213.91.179.28:8000/play/a0ar",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://213.91.179.28:8000/play/a0ar",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Max Sport 4}",
-            "action": "video:http://213.91.179.28:8000/play/a05n",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://213.91.179.28:8000/play/a05n",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Diema Sport (1080p)}",
-            "action": "video:https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Tigo Sports (1080p)}",
-            "action": "video:http://186.33.57.100:8000/play/a27r/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://186.33.57.100:8000/play/a27r/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Tigo Sports (1080p)}",
-            "action": "video:http://186.33.57.100:8000/play/a1vl/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://186.33.57.100:8000/play/a1vl/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Tigo Sports (1080p)}",
-            "action": "video:http://186.33.57.100:8000/play/a2dt/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://186.33.57.100:8000/play/a2dt/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Band Sports (720p)}",
-            "action": "video:http://170.83.16.50/BAND_SPORTS/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://170.83.16.50/BAND_SPORTS/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews Portuguese (720p)}",
-            "action": "video:https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Pluto TV Esportes}",
-            "action": "video:https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:UFC}",
-            "action": "video:https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Sport TV (1080p)}",
-            "action": "video:http://media1.skifnet.by/sporttv/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://media1.skifnet.by/sporttv/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:UFC (720p)}",
-            "action": "video:https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Willow Sports (720p)}",
-            "action": "video:https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Stingray Euro Hits (1080p)}",
-            "action": "video:https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:My Cinema Europe}",
-            "action": "video:https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:TNT Sports Premium ArgentinaHD (1080p)}",
-            "action": "video:http://181.78.79.131:8000/play/a0q9",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://181.78.79.131:8000/play/a0q9",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:CRTV Sports and Entertainment (360p)}",
-            "action": "video:https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:CCTV-4 Europe}",
-            "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
-            "action": "video:http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
-            "action": "video:http://181.78.12.119:16123/play/ch18/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://181.78.12.119:16123/play/ch18/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Win+ Futbol (1080p)}",
-            "action": "video:http://190.61.42.218:9000/play/a01s/index.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://190.61.42.218:9000/play/a01s/index.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:ČT Sport (720p)}",
-            "action": "video:http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Eurosport 4K Czechia}",
-            "action": "video:http://88.212.15.50/live/esp_4k_atk/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://88.212.15.50/live/esp_4k_atk/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Prima Sport Czechia}",
-            "action": "video:http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Sport1}",
-            "action": "video:http://88.212.15.50/live/test_sport1_25p/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://88.212.15.50/live/test_sport1_25p/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Sport1 HD}",
-            "action": "video:http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Sport2}",
-            "action": "video:http://88.212.15.50/live/test_sport_2/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://88.212.15.50/live/test_sport_2/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Sport2 HD}",
-            "action": "video:http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:More Than Sports TV (1080p)}",
-            "action": "video:https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Sport1 (540p)}",
-            "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Auto Motor Sport}",
-            "action": "video:https://jmp2.uk/plu-5f760c3d41aa2d0007bfde19.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/plu-5f760c3d41aa2d0007bfde19.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Dyn Sport Mix (720p)}",
-            "action": "video:https://jmp2.uk/plu-6866525c8a412a0e95c438b4.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/plu-6866525c8a412a0e95c438b4.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews (720p)}",
-            "action": "video:https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8",
-            "player": "html5",
+            "action": "video:plugin:hlsjs:https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8",
             "properties": {
-              "video:type": "application/x-mpegURL",
               "hlsjs:startLevel": "-1",
               "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Tennis Channel}",
-            "action": "video:https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
+              "hlsjs:maxBufferLength": "60",
+              "hlsjs:maxMaxBufferLength": "120",
+              "hlsjs:manifestLoadingMaxRetry": "10",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "10",
+              "hlsjs:fragLoadingMaxRetry": "10"
             }
           }
         ]
