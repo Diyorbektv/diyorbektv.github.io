@@ -927,6 +927,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Star cinema}",
+            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:СТС HD}",
             "action": "video:http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
@@ -1114,6 +1125,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 2}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 3}",
             "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8",
             "player": "html5",
@@ -1136,6 +1158,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 5}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 6}",
             "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8",
             "player": "html5",
@@ -1149,6 +1182,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Кинозалы 7}",
             "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Кинозалы 8}",
+            "action": "video:https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1446,50 +1490,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:ANTENNA Новогоднее кино}",
             "action": "video:https://live.antenna-tv.com/novogodnee/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ANTENNA Подростковое кино}",
-            "action": "video:https://live.antenna-tv.com/podrostki/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ANTENNA Российское кино}",
-            "action": "video:https://live.antenna-tv.com/rossiyskoe/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ANTENNA Шпионское кино}",
-            "action": "video:https://live.antenna-tv.com/shpionskoe/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:ANTENNA Скандинавское кино}",
-            "action": "video:https://live.antenna-tv.com/skandinavskoe/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2299,6 +2299,50 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Diema Sport (1080p)}",
+            "action": "video:https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Tigo Sports (1080p)}",
+            "action": "video:http://186.33.57.100:8000/play/a27r/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Tigo Sports (1080p)}",
+            "action": "video:http://186.33.57.100:8000/play/a1vl/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Tigo Sports (1080p)}",
+            "action": "video:http://186.33.57.100:8000/play/a2dt/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Band Sports (720p)}",
             "action": "video:http://170.83.16.50/BAND_SPORTS/index.m3u8",
             "player": "html5",
@@ -2442,6 +2486,17 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Win Sports (1080p)}",
+            "action": "video:http://181.78.12.119:16123/play/ch18/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Win+ Futbol (1080p)}",
             "action": "video:http://190.61.42.218:9000/play/a01s/index.m3u8",
             "player": "html5",
@@ -2576,61 +2631,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Euronews (720p)}",
             "action": "video:https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Tennis Channel}",
-            "action": "video:https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Tennis Channel Germany (720p)}",
-            "action": "video:https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:World of Freesports (1080p)}",
-            "action": "video:https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Euronews English (720p)}",
-            "action": "video:https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Pluto TV Sport}",
-            "action": "video:https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
