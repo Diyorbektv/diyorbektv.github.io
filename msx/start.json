@@ -1,5 +1,5 @@
 {
   "name": "DIYORBEK TV",
   "version": "2.0.0",
-  "parameter": "menu:https://workers.dev"
+  "parameter": "menu:https://tv.diyorbek.workers.dev/msx/menu.json"
 }
