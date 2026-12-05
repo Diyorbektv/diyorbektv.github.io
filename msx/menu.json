@@ -916,17 +916,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Star cinema}",
-            "action": "video:http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:СТС HD}",
             "action": "video:http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
             "player": "html5",
@@ -1497,6 +1486,17 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ANTENNA Российское кино}",
+            "action": "video:https://live.antenna-tv.com/rossiyskoe/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
           }
         ]
       }
@@ -1883,17 +1883,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:IPTVPLAY ИНТЕРНЫ}",
-            "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3917.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "false",
-              "hlsjs:maxBufferLength": "30"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:IPTVPLAY Великая Отечественная HD}",
             "action": "video:https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3918.m3u8",
             "player": "html5",
@@ -1925,6 +1914,14 @@
               "hlsjs:capLevelToPlayerSize": "false",
               "hlsjs:maxBufferLength": "30"
             }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Пёс}",
+            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8"
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:НТВ Сериалы Пять минут тишины}",
+            "action": "video:plugin:hlsjs:https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8"
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Arirang Korea}",
@@ -1975,11 +1972,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:4K ULTRA HD}",
             "action": "video:https://river-4-422.rtbcdn.ru/hls-vod/KTf_HIWAiYtynx3rN8YwOA/1797018798/3380/0x5000c500fa77bca6/8baceb688d3548c0a29a40f3980bceea.mp4.m3u8?i=3840x2160_24688&streams=v1a1",
-            "player": "html5"
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:COLORFUL WORLD ANIMALS - ANIMALS SOUNDS}",
-            "action": "video:https://river-4-442.rtbcdn.ru/hls-vod/AKEMhOz-cSvNrLdSIRnaMw/1797018800/2602/0x5000039ce86865d1/ce40366bbe4e400bad9e69ba72ea21af.mp4.m3u8?i=3840x2160_19145&streams=v1a1",
             "player": "html5"
           },
           {
@@ -2048,7 +2040,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Setanta (2)}",
+      "label": "{col:msx-white}{txt:msx-large:Setanta (6)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Setanta}",
@@ -2058,6 +2050,39 @@
           "color": "msx-glass"
         },
         "items": [
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports (1080p)}",
+            "action": "video:http://stream.mcquack.net/313/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 1 Eurasia (1080p)}",
+            "action": "video:http://stream.mcquack.net/234/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports 2 Eurasia (1080p)}",
+            "action": "video:http://stream.mcquack.net/235/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports 3 (1080p)}",
             "action": "video:http://85.117.61.84/setanta3/index.m3u8",
@@ -2072,6 +2097,17 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Georgia (1080p)}",
             "action": "video:http://85.117.61.84/setanta2/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "false",
+              "hlsjs:maxBufferLength": "30"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Setanta Sports+ Ukraine (1080p)}",
+            "action": "video:http://stream.mcquack.net/390/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
