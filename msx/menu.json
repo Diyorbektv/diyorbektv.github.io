@@ -89,6 +89,30 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:ITV Cinema · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "true",
+              "hlsjs:maxBufferLength": "20",
+              "hlsjs:maxMaxBufferLength": "30",
+              "hlsjs:maxBufferSize": "30000000",
+              "hlsjs:backBufferLength": "10",
+              "hlsjs:liveSyncDurationCount": "3",
+              "hlsjs:liveMaxLatencyDurationCount": "8",
+              "hlsjs:manifestLoadingMaxRetry": "6",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "6",
+              "hlsjs:levelLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetry": "6",
+              "hlsjs:fragLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
+              "hlsjs:nudgeMaxRetry": "10"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:BIZ Cinema}",
             "action": "video:https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8",
             "player": "html5",
@@ -281,8 +305,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Milliy SD · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/uZFa0LLWZT1AiE5JmTpbUQ/e/1796631911/1216/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:Milliy TV HD}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/qV8sZ3v27469OdvyQJbLbg/e/1796631910/1014/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -881,8 +905,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Kinoteatr HD · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/yxicgstH18Y-BxOXBW6Pcg/e/1796631927/1009/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:Kinoteatr (576p) · 2}",
+            "action": "video:http://185.121.1.163:8083/Kinoteatr/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -907,30 +931,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Bolajon (576p)}",
             "action": "video:https://stream8.cinerama.uz/1007/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Bolajon · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/0ZP-uOw74V7VBsNNFR8eRw/e/1796631922/1007/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
