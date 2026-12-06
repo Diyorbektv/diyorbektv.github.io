@@ -6,7 +6,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (63)}",
+      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (62)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Ўзбек ТВ}",
@@ -66,7 +66,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:iTV Cinema}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/d20CyoLo1J3pRPQP2XSOkQ/e/1796631894/4000/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/sjmVv3_JU2pitOcnqssBzg/e/1796673830/4000/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -186,7 +186,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Aqlvoy · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/6kBf2UKDHfS6dGm956fX0w/e/1796631923/1205/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/MR6X02ny4AmuhdX-5leQbg/e/1796673849/1205/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -209,32 +209,32 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ZO'R TV FHD}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/qlDDm5pPOVNRuJwfW8oG2w/e/1796631908/1286/index.m3u8?ip=2.59.161.252",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Zo'r TV (576p) · 2}",
+            "title": "{col:msx-white}{txt:msx-large:Zo'r TV (576p)}",
             "action": "video:https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "true",
+              "hlsjs:maxBufferLength": "20",
+              "hlsjs:maxMaxBufferLength": "30",
+              "hlsjs:maxBufferSize": "30000000",
+              "hlsjs:backBufferLength": "10",
+              "hlsjs:liveSyncDurationCount": "3",
+              "hlsjs:liveMaxLatencyDurationCount": "8",
+              "hlsjs:manifestLoadingMaxRetry": "6",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "6",
+              "hlsjs:levelLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetry": "6",
+              "hlsjs:fragLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
+              "hlsjs:nudgeMaxRetry": "10"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:ZO'R TV FHD · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/Xe66C78-_K8qUSGunPGhUw/e/1796673838/1286/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -281,8 +281,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Milliy SD}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/uZFa0LLWZT1AiE5JmTpbUQ/e/1796631911/1216/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:Milliy (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -305,8 +305,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Milliy (1080p) · 2}",
-            "action": "video:https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:Milliy SD · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/oFLCNx8mFvqwilnxSI8Xqw/e/1796673841/1216/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -354,7 +354,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:MY5 HD · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/0g6fYkBnkyhHOetxCpjmJQ/e/1796631913/1012/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/HMBKK932pDdzVKcebShWaQ/e/1796673842/1012/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -425,8 +425,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:O'zbekiston 24 HD}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/KUuE3euADKJsBv6pGLTA_w/e/1796631907/1011/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:O'zbekiston 24 (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -449,8 +449,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:O'zbekiston 24 (1080p) · 2}",
-            "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:O'zbekiston 24 HD · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/HwDh7kr3ZgZOX5NWYSUzqQ/e/1796673838/1011/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -522,7 +522,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:O'zbekiston tarixi FHD · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/g92qBDCNs3UhKHQxVaG9yA/e/1796631928/1209/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/MEgFXLLeu2PGrONm13CpVQ/e/1796673854/1209/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -618,7 +618,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Mahalla · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Y5Mkqo4Nw8JLfxYnG5kRTQ/e/1796631926/1013/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/m6VpswpoPEAJM79XMcBtBg/e/1796673852/1013/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -666,7 +666,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Dunyo bo`ylab · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/22SM4-pkmxZGzVnfvgLY0g/e/1796631929/1006/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/5f8bGZXtyRhk_rBNnlYaUQ/e/1796673856/1006/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -689,32 +689,32 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Madaniyat va Marifat}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/aujAUaFatPz4Q3hrVla0SA/e/1796631925/1005/index.m3u8?ip=2.59.161.252",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Madaniyat va ma'rifat (576p) · 2}",
+            "title": "{col:msx-white}{txt:msx-large:Madaniyat va ma'rifat (576p)}",
             "action": "video:https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "true",
+              "hlsjs:maxBufferLength": "20",
+              "hlsjs:maxMaxBufferLength": "30",
+              "hlsjs:maxBufferSize": "30000000",
+              "hlsjs:backBufferLength": "10",
+              "hlsjs:liveSyncDurationCount": "3",
+              "hlsjs:liveMaxLatencyDurationCount": "8",
+              "hlsjs:manifestLoadingMaxRetry": "6",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "6",
+              "hlsjs:levelLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetry": "6",
+              "hlsjs:fragLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
+              "hlsjs:nudgeMaxRetry": "10"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Madaniyat va Marifat · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/d8qjWvdPefT2rOxOyrscUQ/e/1796673851/1005/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -762,7 +762,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Navo · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/8ist0_hHG2Om9sOUGh5Vgg/e/1796631924/1008/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/6wyWW43T5_abZAcFnrfsuw/e/1796673850/1008/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -786,7 +786,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Navoi}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/NFEvT5AcQhVB2rLMLJly5A/e/1796631936/1460/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/fcGQpYIsCyRr7N-3wQYKTQ/e/1796673863/1460/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -834,7 +834,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Uzreport HD}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/cSrH2uGUN1LS3G6QPxPJNw/e/1796631930/1015/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/IkRUQOKp8bq6SkT8ZaI1fQ/e/1796673856/1015/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -906,7 +906,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Kinoteatr HD · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/yxicgstH18Y-BxOXBW6Pcg/e/1796631927/1009/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/8XMaDXk2KtvhvHMZmp9t-A/e/1796673853/1009/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -954,7 +954,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Bolajon · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/0ZP-uOw74V7VBsNNFR8eRw/e/1796631922/1007/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/S6FVxAwtyoYQZxFY6kxcnw/e/1796673848/1007/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1002,7 +1002,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:DasturxonTV · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/iw9ypGS_0u_b775oXMpvRQ/e/1796631922/1206/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/8QbM0J89EoTqw8z4CUn6bg/e/1796673847/1206/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1027,30 +1027,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Taraqqiyot TV}",
             "action": "video:https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Taraqqiyot TV · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/J-OvbmWHb8CRH9EZLSYskw/e/1796631931/1204/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1146,7 +1122,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Nurafshon TV · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/DsT5phkG5e1Q4iudYpE-sg/e/1796631933/1220/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/XMgyG68UMBhqeWdr0zoIbQ/e/1796673860/1220/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1194,7 +1170,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:MakonTV HD · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Yjh_BCqnK5nM7E3EpKW3BA/e/1796631959/1497/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/jVzx5HsP2ltc7lhi6CBSAQ/e/1796673888/1497/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1242,7 +1218,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Qaraqalpaqstan · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/5U25ovuzLAjO5tu0fT9vmg/e/1796631942/1467/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/6ZSURrRBMp5AQc3JKuXx_A/e/1796673869/1467/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1290,7 +1266,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Jizzax}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/0kFTWcgzHMIOeM_aO2ZV1A/e/1796631940/1465/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/MgaVabpmi7-EHYRP20eOZQ/e/1796673867/1465/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1314,7 +1290,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Jizzax TV}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/f7uqg9B8pqkabNxCBr0yQw/e/1796631951/1488/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/dQwBGBZ4-eRlsgFAyKvpBA/e/1796673878/1488/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1338,7 +1314,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Namangan}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/UGvtFu7EerNSEOc8v3Kgfg/e/1796631941/1466/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/sk4PG_9UmYcr3CmbNirdeQ/e/1796673868/1466/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1362,7 +1338,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Surxondaryo MTRK}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/VtB1-24m495NnZ1KtZs_tw/e/1796631938/1463/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/UWo5BGlDEg_DGx6GMT64nw/e/1796673866/1463/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1386,7 +1362,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Xorazm MTRK}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/UxFDdlvJ5bj0_bzqN1KCgw/e/1796631939/1464/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/YO93lh7q-PpnDK7te3j6qw/e/1796673867/1464/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1410,7 +1386,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Sirdaryo}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/NjQWnYN-l47KE8GNGuphCw/e/1796631937/1462/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/vYvaHHwiJZh5E7molnE3hg/e/1796673865/1462/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1434,7 +1410,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Fergana MTRK}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/XHt5ZPsf-0n9HH9lB0ztYg/e/1796631935/1458/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/jOqa7gwC5Skt0_dLVJuq7w/e/1796673862/1458/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1506,7 +1482,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Узбекистан}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/CyQ8Gq2Zxv6XHbxG41N-1g/e/1796631902/1001/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/p6eS1XhBV6UiD69hrJUlng/e/1796673833/1001/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1718,7 +1694,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Футбол (16)}",
+      "label": "{col:msx-white}{txt:msx-large:Футбол (17)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Футбол}",
@@ -1802,7 +1778,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Nasaf TV}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/-hsJZ1OA8aDTbBxGCqSJkA/e/1796631957/1492/index.m3u8?ip=2.59.161.252",
+            "action": "video:https://iptv.itv.uz/hls/live/t/rIesrVzuc5ppXyA-P6uEbA/e/1796673885/1492/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1947,6 +1923,30 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Real Madrid TV English}",
             "action": "video:http://88.212.15.50/live/real_madrid_tv/index.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "true",
+              "hlsjs:maxBufferLength": "20",
+              "hlsjs:maxMaxBufferLength": "30",
+              "hlsjs:maxBufferSize": "30000000",
+              "hlsjs:backBufferLength": "10",
+              "hlsjs:liveSyncDurationCount": "3",
+              "hlsjs:liveMaxLatencyDurationCount": "8",
+              "hlsjs:manifestLoadingMaxRetry": "6",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "6",
+              "hlsjs:levelLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetry": "6",
+              "hlsjs:fragLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
+              "hlsjs:nudgeMaxRetry": "10"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Sky Sports Premier League}",
+            "action": "video:https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=3RAd3UaRolLt239mtEJUow&e=2096587603&scheme=https",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
