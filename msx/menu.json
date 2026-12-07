@@ -6,7 +6,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (64)}",
+      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (60)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Ўзбек ТВ}",
@@ -41,8 +41,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:iTV Cinema}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/ka4DpKj1A_qi8SuF5H73Bw/e/1796760290/4000/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -65,8 +65,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ITV Cinema · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:iTV Cinema · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/ka4DpKj1A_qi8SuF5H73Bw/e/1796760290/4000/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -281,30 +281,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Milliy SD · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/GfSDDeQiyPjs4oQsBqAbQQ/e/1796760304/1216/index.m3u8?ip=2.59.161.252",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Milliy TV HD}",
             "action": "video:https://iptv.itv.uz/hls/live/t/M7E7ffxsieWlC1Ld-xsotA/e/1796760302/1014/index.m3u8?ip=2.59.161.252",
             "player": "html5",
@@ -353,8 +329,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:MY5 SD · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/MHB4QfUz0-dNjAcTFeZcOg/e/1796760306/1217/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:MY5 HD · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/_wjhnyDwtZOtroEUhzZeGw/e/1796760305/1012/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -665,30 +641,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Dunyo bo`ylab · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/ajhld23IAxyuG3YNd8ftVw/e/1796760323/1006/index.m3u8?ip=2.59.161.252",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Madaniyat va ma'rifat (576p)}",
             "action": "video:https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8",
             "player": "html5",
@@ -761,8 +713,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Navo · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/C8OqprvGtcWTerCi2XgkqA/e/1796760319/1008/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:Navo (576p) · 2}",
+            "action": "video:http://185.121.1.163:8083/Navo/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1169,30 +1121,6 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Nurafshon TV · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/riTbwb-I1NlcqGCM4VEB_Q/e/1796760327/1220/index.m3u8?ip=2.59.161.252",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
             "title": "{col:msx-white}{txt:msx-large:Makon TV (576i)}",
             "action": "video:https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8",
             "player": "html5",
@@ -1243,30 +1171,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Qaraqalpaqstan (720p)}",
             "action": "video:https://stream8.cinerama.uz/1467/playlist.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Qaraqalpaqstan · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/VC1YZrZnRbuL30pawzwHuQ/e/1796760336/1467/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1618,7 +1522,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Al Quran Al Kareem TV (720p)}",
-            "action": "video:http://m.live.net.sa:1935/live/quran/playlist.m3u8",
+            "action": "video:http://m.live.net.sa:1935/live/quran/gmswf.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1642,7 +1546,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Al Sunnah Al Nabawiyah TV (720p)}",
-            "action": "video:http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8",
+            "action": "video:http://m.live.net.sa:1935/live/sunnah/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2217,8 +2121,8 @@
         },
         "items": [
           {
-            "title": "{col:msx-white}{txt:msx-large:iTV Cinema}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/ka4DpKj1A_qi8SuF5H73Bw/e/1796760290/4000/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:ITV Cinema}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2241,8 +2145,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:ITV Cinema · 2}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:iTV Cinema · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/ka4DpKj1A_qi8SuF5H73Bw/e/1796760290/4000/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2354,7 +2258,7 @@
         "items": [
           {
             "title": "{col:msx-white}{txt:msx-large:Animal Planet}",
-            "action": "video:http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8",
+            "action": "video:http://88.212.7.14/live/animal_hun/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2617,8 +2521,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:History Hit (1080p)}",
-            "action": "video:https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:History Hit (720p)}",
+            "action": "video:https://timeline-samsung-uk.amagi.tv/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2642,7 +2546,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:History Hunters (1080p)}",
-            "action": "video:https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8",
+            "action": "video:https://amg00841-amg00841c9-samsung-gb-3032.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhunterssamsung-samsunggb/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2665,8 +2569,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:INTRAVEL (1080p)}",
-            "action": "video:https://amg00861-terncloud-amg00861c10-samsung-gb-2298.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-samsunggb/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:InTravel (1080p)}",
+            "action": "video:https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2739,6 +2643,30 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Italian Fishing TV (1080p)}",
             "action": "video:https://fms.premio.link/fishingtv/playlist.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "true",
+              "hlsjs:maxBufferLength": "20",
+              "hlsjs:maxMaxBufferLength": "30",
+              "hlsjs:maxBufferSize": "30000000",
+              "hlsjs:backBufferLength": "10",
+              "hlsjs:liveSyncDurationCount": "3",
+              "hlsjs:liveMaxLatencyDurationCount": "8",
+              "hlsjs:manifestLoadingMaxRetry": "6",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "6",
+              "hlsjs:levelLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetry": "6",
+              "hlsjs:fragLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
+              "hlsjs:nudgeMaxRetry": "10"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Just.fishing}",
+            "action": "video:https://jmp2.uk/plu-61b33085897b9d000702b72e.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2881,8 +2809,32 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:NatureTime (1080p)}",
-            "action": "video:https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:Naturescape (720p)}",
+            "action": "video:https://jmp2.uk/plu-610a9ebe8c2ac2000734776e.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "true",
+              "hlsjs:maxBufferLength": "20",
+              "hlsjs:maxMaxBufferLength": "30",
+              "hlsjs:maxBufferSize": "30000000",
+              "hlsjs:backBufferLength": "10",
+              "hlsjs:liveSyncDurationCount": "3",
+              "hlsjs:liveMaxLatencyDurationCount": "8",
+              "hlsjs:manifestLoadingMaxRetry": "6",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "6",
+              "hlsjs:levelLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetry": "6",
+              "hlsjs:fragLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
+              "hlsjs:nudgeMaxRetry": "10"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Nature Time (1080p)}",
+            "action": "video:https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -3026,7 +2978,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Pluto TV History}",
-            "action": "video:https://jmp2.uk/plu-5d767b1c126c65d0a307355f.m3u8",
+            "action": "video:https://jmp2.uk/plu-5d4af1803e7983b391d73b13.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -3074,7 +3026,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:Pluto TV Science}",
-            "action": "video:https://jmp2.uk/plu-5d767b4889bca2ce7b73ef2e.m3u8",
+            "action": "video:https://jmp2.uk/plu-5d9492c77ea6f99188738ff1.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -3147,30 +3099,6 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Polsat Viasat History (1080p)}",
             "action": "video:http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:Polsat Viasat Nature}",
-            "action": "video:http://92.114.85.87:8016/play/a004/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -3313,8 +3241,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:The Fishing & Hunting Channel HD}",
-            "action": "video:http://88.212.7.14/live/fishing_hun/index.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:The Fishing & Hunting Channel}",
+            "action": "video:http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -3361,8 +3289,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Travel Channel (576i)}",
-            "action": "video:http://92.114.85.87:8011/play/a00d/index.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:Travel Channel}",
+            "action": "video:http://88.212.7.14/live/travel_hun/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -3697,8 +3625,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:КАДР История}",
-            "action": "video:https://live.antenna-tv.com/kadr-istoriya/index.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:История}",
+            "action": "video:http://185.46.16.239:8000/Istoriya",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -3721,32 +3649,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:КАДР Наука}",
-            "action": "video:https://live.antenna-tv.com/kadr-nauka/index.m3u8",
-            "player": "html5",
-            "properties": {
-              "video:type": "application/x-mpegURL",
-              "hlsjs:startLevel": "-1",
-              "hlsjs:capLevelToPlayerSize": "true",
-              "hlsjs:maxBufferLength": "20",
-              "hlsjs:maxMaxBufferLength": "30",
-              "hlsjs:maxBufferSize": "30000000",
-              "hlsjs:backBufferLength": "10",
-              "hlsjs:liveSyncDurationCount": "3",
-              "hlsjs:liveMaxLatencyDurationCount": "8",
-              "hlsjs:manifestLoadingMaxRetry": "6",
-              "hlsjs:manifestLoadingRetryDelay": "1000",
-              "hlsjs:levelLoadingMaxRetry": "6",
-              "hlsjs:levelLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetry": "6",
-              "hlsjs:fragLoadingRetryDelay": "1000",
-              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
-              "hlsjs:nudgeMaxRetry": "10"
-            }
-          },
-          {
-            "title": "{col:msx-white}{txt:msx-large:КАДР Природа}",
-            "action": "video:https://live.antenna-tv.com/kadr-priroda/index.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:Наука (576p)}",
+            "action": "video:https://vod.tuva.ru/nauka2/index.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
