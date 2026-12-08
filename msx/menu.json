@@ -6,7 +6,7 @@
     {
       "type": "button",
       "icon": "folder",
-      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (60)}",
+      "label": "{col:msx-white}{txt:msx-large:Ўзбек ТВ (63)}",
       "data": {
         "type": "pages",
         "headline": "{col:msx-white}{txt:msx-large:Ўзбек ТВ}",
@@ -281,6 +281,30 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Milliy SD · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/en6G6IODKUNQQOcbU2nrPg/e/1796846489/1216/index.m3u8?ip=2.59.161.252",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "true",
+              "hlsjs:maxBufferLength": "20",
+              "hlsjs:maxMaxBufferLength": "30",
+              "hlsjs:maxBufferSize": "30000000",
+              "hlsjs:backBufferLength": "10",
+              "hlsjs:liveSyncDurationCount": "3",
+              "hlsjs:liveMaxLatencyDurationCount": "8",
+              "hlsjs:manifestLoadingMaxRetry": "6",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "6",
+              "hlsjs:levelLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetry": "6",
+              "hlsjs:fragLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
+              "hlsjs:nudgeMaxRetry": "10"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Milliy TV HD}",
             "action": "video:https://iptv.itv.uz/hls/live/t/_SGyyxcQ3Fx775iscSE5-A/e/1796846488/1014/index.m3u8?ip=2.59.161.252",
             "player": "html5",
@@ -401,8 +425,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:O'zbekiston 24 HD}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/19g-KSp3u0gw4JzCQVIALw/e/1796846485/1011/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:O'zbekiston 24 (1080p)}",
+            "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -425,8 +449,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:O'zbekiston 24 (1080p) · 2}",
-            "action": "video:https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:O'zbekiston 24 HD · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/19g-KSp3u0gw4JzCQVIALw/e/1796846485/1011/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1073,6 +1097,30 @@
             }
           },
           {
+            "title": "{col:msx-white}{txt:msx-large:Renessans TV · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/-_TTZOyFNsTocyKh5_iQpQ/e/1796846497/1221/index.m3u8?ip=2.59.161.252",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "true",
+              "hlsjs:maxBufferLength": "20",
+              "hlsjs:maxMaxBufferLength": "30",
+              "hlsjs:maxBufferSize": "30000000",
+              "hlsjs:backBufferLength": "10",
+              "hlsjs:liveSyncDurationCount": "3",
+              "hlsjs:liveMaxLatencyDurationCount": "8",
+              "hlsjs:manifestLoadingMaxRetry": "6",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "6",
+              "hlsjs:levelLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetry": "6",
+              "hlsjs:fragLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
+              "hlsjs:nudgeMaxRetry": "10"
+            }
+          },
+          {
             "title": "{col:msx-white}{txt:msx-large:Toshkent (576p)}",
             "action": "video:https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8",
             "player": "html5",
@@ -1193,8 +1241,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Qaraqalpaqstan}",
-            "action": "video:https://iptv.itv.uz/hls/live/t/2BiwK_zgM21rX3h2lbJiFw/e/1796846522/1467/index.m3u8?ip=2.59.161.252",
+            "title": "{col:msx-white}{txt:msx-large:Qaraqalpaqstan (720p)}",
+            "action": "video:https://stream8.cinerama.uz/1467/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1217,8 +1265,8 @@
             }
           },
           {
-            "title": "{col:msx-white}{txt:msx-large:Qaraqalpaqstan (720p) · 2}",
-            "action": "video:https://stream8.cinerama.uz/1467/playlist.m3u8",
+            "title": "{col:msx-white}{txt:msx-large:Qaraqalpaqstan · 2}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/2BiwK_zgM21rX3h2lbJiFw/e/1796846522/1467/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -1435,6 +1483,30 @@
           {
             "title": "{col:msx-white}{txt:msx-large:Sport}",
             "action": "video:https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8",
+            "player": "html5",
+            "properties": {
+              "video:type": "application/x-mpegURL",
+              "hlsjs:startLevel": "-1",
+              "hlsjs:capLevelToPlayerSize": "true",
+              "hlsjs:maxBufferLength": "20",
+              "hlsjs:maxMaxBufferLength": "30",
+              "hlsjs:maxBufferSize": "30000000",
+              "hlsjs:backBufferLength": "10",
+              "hlsjs:liveSyncDurationCount": "3",
+              "hlsjs:liveMaxLatencyDurationCount": "8",
+              "hlsjs:manifestLoadingMaxRetry": "6",
+              "hlsjs:manifestLoadingRetryDelay": "1000",
+              "hlsjs:levelLoadingMaxRetry": "6",
+              "hlsjs:levelLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetry": "6",
+              "hlsjs:fragLoadingRetryDelay": "1000",
+              "hlsjs:fragLoadingMaxRetryTimeout": "8000",
+              "hlsjs:nudgeMaxRetry": "10"
+            }
+          },
+          {
+            "title": "{col:msx-white}{txt:msx-large:Узбекистан}",
+            "action": "video:https://iptv.itv.uz/hls/live/t/HLK41uvQQuYeSy-YZcmvRA/e/1796846481/1001/index.m3u8?ip=2.59.161.252",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
@@ -2330,7 +2402,7 @@
           },
           {
             "title": "{col:msx-white}{txt:msx-large:CraftsyTV (1080p)}",
-            "action": "video:https://d2lgb18e46c3by.cloudfront.net/playlist.m3u8",
+            "action": "video:https://linear-492.frequency.stream/dist/xumo/492/hls/master/playlist.m3u8",
             "player": "html5",
             "properties": {
               "video:type": "application/x-mpegURL",
