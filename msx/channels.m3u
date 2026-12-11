@@ -1,5 +1,5 @@
 #EXTM3U
-# Автоматик янгиланган: 2026-12-11 17:25 UTC (generate_menu.py)
+# Автоматик янгиланган: 2026-12-11 21:04 UTC (generate_menu.py)
 #EXTINF:-1 group-title="Ўзбекистон",BIZ TV
 https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",BIZ Cinema
@@ -8,8 +8,6 @@ https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Aqlvoy
 https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Ўзбекистон",Zo'r TV (576p)
-https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Sevimli TV (1080p)
 https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Milliy (1080p)
@@ -26,8 +24,6 @@ https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8
 https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Muz TV Uzbekistan
 https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Ўзбекистон",Yoshlar (1080p)
-https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Mahalla (576p)
 https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Dunyo bo'ylab (1080p)
@@ -46,8 +42,6 @@ https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
 https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Kinoteatr (576p)
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
-#EXTINF:-1 group-title="Ўзбекистон",Bolajon (576p)
-https://stream8.cinerama.uz/1007/playlist.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Dasturxon TV (576p)
 https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Taraqqiyot TV
@@ -56,8 +50,6 @@ https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Toshkent (576p)
 https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Ўзбекистон",Nurafshon TV
-https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Makon TV (576i)
 https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ўзбекистон",Qaraqalpaqstan (720p)
